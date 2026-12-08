@@ -1,0 +1,44 @@
+CUDA: True NVIDIA GeForce RTX 3050 Ti Laptop GPU
+{
+  "config_data_dir": "data/gop_3_bo",
+  "output_dir": "artifacts/cross_encoder/gop_3_bo",
+  "best_model_dir": "artifacts/cross_encoder/gop_3_bo/best",
+  "reports_dir": "reports/gop_3_bo",
+  "train_samples_effective": 30287,
+  "dev_samples": 1986,
+  "weighted_train_groups": {
+    "ai__double_neg_neg (w=1.5)": 240,
+    "ai__double_neg_pos (w=1.5)": 240,
+    "np__role_permutation (w=1.4)": 2780,
+    "vianli__contra_neg (w=1.5)": 1000,
+    "vianli__equiv (w=1.5)": 200,
+    "viqp__pos_neg (w=1.4)": 474
+  },
+  "test_splits": {
+    "test.json": {
+      "n_samples": 2328,
+      "label_1": 1092,
+      "label_0": 1236
+    },
+    "test_viepaws.json": {
+      "n_samples": 1096,
+      "label_1": 546,
+      "label_0": 550
+    },
+    "test_viqp.json": {
+      "n_samples": 1000,
+      "label_1": 500,
+      "label_0": 500
+    },
+    "test_vianli.json": {
+      "n_samples": 160,
+      "label_1": 10,
+      "label_0": 150
+    },
+    "test_double_neg.json": {
+      "n_samples": 72,
+      "label_1": 36,
+      "label_0": 36
+    }
+  }
+}

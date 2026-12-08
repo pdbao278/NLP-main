@@ -1,0 +1,56 @@
+[GOP_3_BO] Thiết bị: cuda (fp16=True, grad_ckpt=True) | Train=30287 (bidirectional=True) | Dev=1986 | label_smoothing=0.05 | type_weights={'np__role_permutation': 1.4, 'viqp__pos_neg': 1.4, 'vianli__contra_neg': 1.5, 'vianli__equiv': 1.5, 'ai__double_neg_pos': 1.5, 'ai__double_neg_neg': 1.5}
+httpx.HTTPStatusError: Client error '401 Unauthorized' for url 'https://huggingface.co/vinai/phobert-base-v2/resolve/main/tokenizer_config.json'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/401
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Bao\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\transformers\utils\hub.py", line 437, in cached_files
+    hf_hub_download(
+  File "E:\NLP-main\.venv\Lib\site-packages\huggingface_hub\utils\_validators.py", line 89, in _inner_fn
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "E:\NLP-main\.venv\Lib\site-packages\huggingface_hub\utils\_http.py", line 266, in _inner
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "E:\NLP-main\.venv\Lib\site-packages\huggingface_hub\file_download.py", line 1047, in hf_hub_download
+    return _hf_hub_download_to_cache_dir(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\NLP-main\.venv\Lib\site-packages\huggingface_hub\file_download.py", line 1194, in _hf_hub_download_to_cache_dir
+    _raise_on_head_call_error(head_call_error, force_download, local_files_only)
+  File "E:\NLP-main\.venv\Lib\site-packages\huggingface_hub\file_download.py", line 1953, in _raise_on_head_call_error
+    raise head_call_error
+huggingface_hub.errors.GatedRepoError: 401 Client Error. (Request ID: Root=1-6b180a3a-45e23f7019b4daa115ae85d5;b3c7bc4d-23c2-46f0-b87f-ac648eb0335b)
+
+Cannot access gated repo for url https://huggingface.co/vinai/phobert-base-v2/resolve/main/tokenizer_config.json.
+Access to model vinai/phobert-base-v2 is restricted. You must have access to it and be authenticated to access it. Please log in.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "E:\NLP-main\src\train_cross_encoder_gop_3_bo.py", line 622, in <module>
+    main()
+  File "E:\NLP-main\src\train_cross_encoder_gop_3_bo.py", line 618, in main
+    train_and_evaluate_gop3(cfg)
+  File "E:\NLP-main\src\train_cross_encoder_gop_3_bo.py", line 260, in train_and_evaluate_gop3
+    tokenizer = AutoTokenizer.from_pretrained(base.backbone_name)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bao\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\transformers\models\auto\tokenization_auto.py", line 773, in from_pretrained
+    return tokenizer_class.from_pretrained(pretrained_model_name_or_path, *inputs, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bao\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\transformers\tokenization_utils_base.py", line 1643, in from_pretrained
+    resolved_config_file = cached_file(
+                           ^^^^^^^^^^^^
+  File "C:\Users\Bao\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\transformers\utils\hub.py", line 293, in cached_file
+    file = cached_files(path_or_repo_id=path_or_repo_id, filenames=[filename], **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bao\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\transformers\utils\hub.py", line 503, in cached_files
+    raise OSError(
+OSError: You are trying to access a gated repo.
+Make sure to have access to it at https://huggingface.co/vinai/phobert-base-v2.
+401 Client Error. (Request ID: Root=1-6b180a3a-45e23f7019b4daa115ae85d5;b3c7bc4d-23c2-46f0-b87f-ac648eb0335b)
+
+Cannot access gated repo for url https://huggingface.co/vinai/phobert-base-v2/resolve/main/tokenizer_config.json.
+Access to model vinai/phobert-base-v2 is restricted. You must have access to it and be authenticated to access it. Please log in.

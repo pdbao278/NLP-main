@@ -1,0 +1,93 @@
+{
+  "backbone_name": "vinai/phobert-base-v2",
+  "data_dir": "data/gop_3_bo",
+  "best_checkpoint_tag": "ep2_step3786",
+  "selection_metric": "roc_auc",
+  "best_selection_score": 0.9867,
+  "calibrated_temperature": 1.0839384624060673,
+  "bounded_threshold": 0.4082702398300171,
+  "bounded_dev_f1": 0.942999,
+  "fingerprint": "0d530f1944e414a671c7ca103c595d609be1fbfa89a40359e455a1b24660426f",
+  "train_elapsed_seconds": 2357.0,
+  "eval_elapsed_seconds": 38.78,
+  "note": "Epoch 4 dừng tại step ~5400/7572 do CUDA OOM; best checkpoint đã được lưu đầy đủ ở ep2_step3786 (roc_auc=0.9867).",
+  "history": [
+    {
+      "tag": "ep1_step3786",
+      "epoch": 1,
+      "step_in_epoch": 3786,
+      "epoch_progress": 0.5,
+      "train_loss": 0.4793,
+      "dev_roc_auc": 0.9769,
+      "dev_f1_05": 0.9139,
+      "dev_prec_05": 0.9027,
+      "dev_rec_05": 0.9254
+    },
+    {
+      "tag": "ep1_step7572",
+      "epoch": 1,
+      "step_in_epoch": 7572,
+      "epoch_progress": 1.0,
+      "train_loss": 0.3672,
+      "dev_roc_auc": 0.9854,
+      "dev_f1_05": 0.9334,
+      "dev_prec_05": 0.937,
+      "dev_rec_05": 0.9298
+    },
+    {
+      "tag": "ep2_step3786",
+      "epoch": 2,
+      "step_in_epoch": 3786,
+      "epoch_progress": 1.5,
+      "train_loss": 0.1862,
+      "dev_roc_auc": 0.9867,
+      "dev_f1_05": 0.9417,
+      "dev_prec_05": 0.9539,
+      "dev_rec_05": 0.9298
+    },
+    {
+      "tag": "ep2_step7572",
+      "epoch": 2,
+      "step_in_epoch": 7572,
+      "epoch_progress": 2.0,
+      "train_loss": 0.1816,
+      "dev_roc_auc": 0.9865,
+      "dev_f1_05": 0.944,
+      "dev_prec_05": 0.946,
+      "dev_rec_05": 0.9419
+    },
+    {
+      "tag": "ep3_step3786",
+      "epoch": 3,
+      "step_in_epoch": 3786,
+      "epoch_progress": 2.5,
+      "train_loss": 0.1459,
+      "dev_roc_auc": 0.9838,
+      "dev_f1_05": 0.9381,
+      "dev_prec_05": 0.9366,
+      "dev_rec_05": 0.9397
+    },
+    {
+      "tag": "ep3_step7572",
+      "epoch": 3,
+      "step_in_epoch": 7572,
+      "epoch_progress": 3.0,
+      "train_loss": 0.1416,
+      "dev_roc_auc": 0.9819,
+      "dev_f1_05": 0.9377,
+      "dev_prec_05": 0.9271,
+      "dev_rec_05": 0.9485
+    },
+    {
+      "tag": "ep4_step3786",
+      "epoch": 4,
+      "step_in_epoch": 3786,
+      "epoch_progress": 3.5,
+      "train_loss": 0.1274,
+      "dev_roc_auc": 0.9799,
+      "dev_f1_05": 0.9432,
+      "dev_prec_05": 0.9401,
+      "dev_rec_05": 0.9463
+    }
+  ]
+}
