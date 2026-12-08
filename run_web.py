@@ -88,6 +88,7 @@ def main() -> int:
 
     env = os.environ.copy()
     env["VIQP_API_URL"] = api_url
+    env.setdefault("HF_DEACTIVATE_ASYNC_LOAD", "1")
 
     print(f"Đang khởi động FastAPI backend tại {api_url} ...", flush=True)
     api_proc = subprocess.Popen(api_cmd, cwd=ROOT_DIR, env=env)

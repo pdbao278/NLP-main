@@ -463,6 +463,8 @@ class PhoBERTCrossEncoder:
                 "Weights, tokenizer, or preprocessing config changed."
             )
 
+        # Tránh xung đột bộ nhớ safetensors đa luồng trên Windows khi nạp nhiều checkpoint
+        os.environ.setdefault("HF_DEACTIVATE_ASYNC_LOAD", "1")
         tokenizer = AutoTokenizer.from_pretrained(str(ckpt))
         model = AutoModelForSequenceClassification.from_pretrained(str(ckpt))
         return cls(
