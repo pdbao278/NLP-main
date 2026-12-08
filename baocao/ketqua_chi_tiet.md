@@ -50,7 +50,7 @@ Bảng dưới đây đối chiếu trực tiếp độ chính xác (`Đúng / T
 
 ### 3.1. Phân rã 4 nhóm `type` trên `data/lan1/test.json` (`1.096` mẫu)
 
-> Nguồn: [comparison_report.md](file:///e:/NLP-main/reports/compare_lan1/comparison_report.md) · [lan0_report.md](file:///e:/NLP-main/reports/lan0/lan0_report.md)
+> Nguồn: [comparison_report.md](file:///e:/NLP-main/reports/lan1_viepaws/so_sanh_4_mo_hinh/comparison_report.md) · [lan0_report.md](file:///e:/NLP-main/reports/lan1_viepaws/phobert_goc/lan0_report.md)
 
 | Nhóm `type` | Nhãn | Tổng | `lan0` (PhoBERT gốc) | `TF-IDF + Cosine` | `Bi-Encoder (Zero-shot)` | `Bi-Encoder (Fine-tuned)` | **`Cross-Encoder (lan1_v2)`** |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -63,7 +63,7 @@ Bảng dưới đây đối chiếu trực tiếp độ chính xác (`Đúng / T
 
 ### 3.2. Kiểm thử Điểm yếu Ngoài miền `lan1_v2` trên `data/hard_pairs.json` (`138` cặp)
 
-> Nguồn: [reports/lan1_v2/diemyeu.md](file:///e:/NLP-main/reports/lan1_v2/diemyeu.md)
+> Nguồn: [diemyeu.md](file:///e:/NLP-main/reports/lan1_viepaws/cross_encoder_v2/diemyeu.md)
 
 | Nhóm bẫy (`category`) | Tổng cặp | Đúng (`@0.4269`) | Số lỗi | Đúng (`@0.5000`) | Ghi chú |
 | :--- | :---: | :---: | :---: | :---: | :--- |
@@ -87,20 +87,20 @@ Bảng dưới đây đối chiếu trực tiếp độ chính xác (`Đúng / T
 6. [06_so_sanh_truoc_sau.png](file:///e:/NLP-main/baocao/bieudo/dataset/06_so_sanh_truoc_sau.png) — So sánh Trước vs Sau gộp
 7. [07_bieu_do_ai_double_neg.png](file:///e:/NLP-main/baocao/bieudo/dataset/07_bieu_do_ai_double_neg.png) — Phân bố 3 chiều bộ `AI_DoubleNeg`
 
-### 4.2. Biểu đồ So sánh 4 Kiến trúc trên `ViePAWS` (`reports/compare_lan1/charts/` — 4 ảnh)
-1. [01_overall_metrics_comparison.png](file:///e:/NLP-main/reports/compare_lan1/charts/01_overall_metrics_comparison.png) — So sánh các chỉ số tổng thể
-2. [02_roc_pr_curves.png](file:///e:/NLP-main/reports/compare_lan1/charts/02_roc_pr_curves.png) — Đường cong ROC & Precision-Recall
-3. [03_type_breakdown_and_latency.png](file:///e:/NLP-main/reports/compare_lan1/charts/03_type_breakdown_and_latency.png) — Phân rã theo nhóm `type` và độ trễ
-4. [04_confusion_matrices.png](file:///e:/NLP-main/reports/compare_lan1/charts/04_confusion_matrices.png) — Ma trận nhầm lẫn 4 mô hình
+### 4.2. Biểu đồ So sánh 4 Kiến trúc trên `ViePAWS` (`reports/lan1_viepaws/so_sanh_4_mo_hinh/charts/` — 4 ảnh)
+1. [01_overall_metrics_comparison.png](file:///e:/NLP-main/reports/lan1_viepaws/so_sanh_4_mo_hinh/charts/01_overall_metrics_comparison.png) — So sánh các chỉ số tổng thể
+2. [02_roc_pr_curves.png](file:///e:/NLP-main/reports/lan1_viepaws/so_sanh_4_mo_hinh/charts/02_roc_pr_curves.png) — Đường cong ROC & Precision-Recall
+3. [03_type_breakdown_and_latency.png](file:///e:/NLP-main/reports/lan1_viepaws/so_sanh_4_mo_hinh/charts/03_type_breakdown_and_latency.png) — Phân rã theo nhóm `type` và độ trễ
+4. [04_confusion_matrices.png](file:///e:/NLP-main/reports/lan1_viepaws/so_sanh_4_mo_hinh/charts/04_confusion_matrices.png) — Ma trận nhầm lẫn 4 mô hình
 
-### 4.3. Biểu đồ Quá trình Train & Đánh giá `lan1_v2` (`reports/lan1_v2/charts/` — 5 ảnh)
-1. [01_training_curves.png](file:///e:/NLP-main/reports/lan1_v2/charts/01_training_curves.png) — Diễn biến loss & dev metrics
-2. [02_eval_confusion_calibration.png](file:///e:/NLP-main/reports/lan1_v2/charts/02_eval_confusion_calibration.png) — Ma trận nhầm lẫn & hiệu chuẩn TS
-3. [03_type_breakdown_and_errors.png](file:///e:/NLP-main/reports/lan1_v2/charts/03_type_breakdown_and_errors.png) — Phân rã `type` & cơ cấu lỗi
-4. [04_v1_vs_v2_comparison.png](file:///e:/NLP-main/reports/lan1_v2/charts/04_v1_vs_v2_comparison.png) — So sánh Cross-Encoder v1 vs v2
-5. [so_sanh_truoc_va_sau_tinh_chinh.png](file:///e:/NLP-main/reports/lan1_v2/charts/so_sanh_truoc_va_sau_tinh_chinh.png) — So sánh trước và sau tinh chỉnh
+### 4.3. Biểu đồ Quá trình Train & Đánh giá `lan1_v2` (`reports/lan1_viepaws/cross_encoder_v2/charts/` — 5 ảnh)
+1. [01_training_curves.png](file:///e:/NLP-main/reports/lan1_viepaws/cross_encoder_v2/charts/01_training_curves.png) — Diễn biến loss & dev metrics
+2. [02_eval_confusion_calibration.png](file:///e:/NLP-main/reports/lan1_viepaws/cross_encoder_v2/charts/02_eval_confusion_calibration.png) — Ma trận nhầm lẫn & hiệu chuẩn TS
+3. [03_type_breakdown_and_errors.png](file:///e:/NLP-main/reports/lan1_viepaws/cross_encoder_v2/charts/03_type_breakdown_and_errors.png) — Phân rã `type` & cơ cấu lỗi
+4. [04_v1_vs_v2_comparison.png](file:///e:/NLP-main/reports/lan1_viepaws/cross_encoder_v2/charts/04_v1_vs_v2_comparison.png) — So sánh Cross-Encoder v1 vs v2
+5. [so_sanh_truoc_va_sau_tinh_chinh.png](file:///e:/NLP-main/reports/lan1_viepaws/cross_encoder_v2/charts/so_sanh_truoc_va_sau_tinh_chinh.png) — So sánh trước và sau tinh chỉnh
 
-### 4.4. Biểu đồ Baseline `lan0` (`reports/lan0/charts/` — 3 ảnh)
-1. [01_eval_confusion_and_metrics.png](file:///e:/NLP-main/reports/lan0/charts/01_eval_confusion_and_metrics.png) — Ma trận nhầm lẫn & chỉ số `lan0`
-2. [02_type_breakdown_and_errors.png](file:///e:/NLP-main/reports/lan0/charts/02_type_breakdown_and_errors.png) — Phân rã `type` của `lan0`
-3. [03_lan0_vs_lan1_v2_comparison.png](file:///e:/NLP-main/reports/lan0/charts/03_lan0_vs_lan1_v2_comparison.png) — So sánh `lan0` vs `lan1_v2`
+### 4.4. Biểu đồ Baseline `lan0` (`reports/lan1_viepaws/phobert_goc/charts/` — 3 ảnh)
+1. [01_eval_confusion_and_metrics.png](file:///e:/NLP-main/reports/lan1_viepaws/phobert_goc/charts/01_eval_confusion_and_metrics.png) — Ma trận nhầm lẫn & chỉ số `lan0`
+2. [02_type_breakdown_and_errors.png](file:///e:/NLP-main/reports/lan1_viepaws/phobert_goc/charts/02_type_breakdown_and_errors.png) — Phân rã `type` của `lan0`
+3. [03_lan0_vs_lan1_v2_comparison.png](file:///e:/NLP-main/reports/lan1_viepaws/phobert_goc/charts/03_lan0_vs_lan1_v2_comparison.png) — So sánh `lan0` vs `lan1_v2`

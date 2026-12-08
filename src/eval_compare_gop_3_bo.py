@@ -138,19 +138,19 @@ def main() -> None:
     parser.add_argument(
         "--config",
         type=str,
-        default="configs/cross_encoder_gop_3_bo_config.yaml",
+        default="configs/gop_3_bo/cross_encoder.yaml",
         help="File YAML cấu hình của tập mới.",
     )
     parser.add_argument(
         "--old-model-dir",
         type=str,
-        default="artifacts/cross_encoder/lan1_v2/best",
+        default="artifacts/lan1_viepaws/cross_encoder_v2/best",
         help="Thư mục checkpoint mô hình cũ (`lan1_v2`).",
     )
     parser.add_argument(
         "--new-model-dir",
         type=str,
-        default="artifacts/cross_encoder/gop_3_bo/best",
+        default="artifacts/gop_3_bo/cross_encoder/best",
         help="Thư mục checkpoint mô hình mới (`gop_3_bo`).",
     )
     args = parser.parse_args()

@@ -383,7 +383,7 @@ def main() -> None:
     parser.add_argument(
         "--config",
         type=str,
-        default="configs/cross_encoder_config.yaml",
+        default="configs/lan1_viepaws/cross_encoder_v1.yaml",
         help="Đường dẫn tới file cấu hình YAML.",
     )
     args = parser.parse_args()

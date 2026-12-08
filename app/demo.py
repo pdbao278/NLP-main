@@ -14,7 +14,7 @@ if str(_PROJECT_ROOT) not in sys.path:
 from app.client import ApiClientError, DetectorApiClient  # noqa: E402
 
 DEFAULT_API_URL = os.getenv("VIQP_API_URL", "http://127.0.0.1:8000")
-DEFAULT_THRESHOLD = 0.4269
+DEFAULT_THRESHOLD = 0.4083
 
 
 def fetch_backend_health(client: DetectorApiClient) -> tuple[dict[str, Any] | None, str | None]:
@@ -56,11 +56,6 @@ def _render_sidebar(default_url: str) -> tuple[DetectorApiClient, float, str | N
             default_threshold = float(chosen_meta.get("threshold", DEFAULT_THRESHOLD))
             st.sidebar.caption(f"Backbone: `{chosen_meta.get('model_name', 'unknown')}`")
             st.sidebar.caption(f"Ngưỡng mặc định (τ*): `{default_threshold:.4f}`")
-            if "lan2_v2" not in model_map:
-                st.sidebar.info(
-                    "Chưa có checkpoint Lần 2 (`lan2_v2`). Sau khi train xong và khởi động lại web, "
-                    "mục chọn mô hình sẽ tự hiển thị thêm Lần 2."
-                )
         else:
             default_threshold = float(health_data.get("threshold", DEFAULT_THRESHOLD))
             selected_model_label = str(health_data.get("model_name", "unknown"))

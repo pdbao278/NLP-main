@@ -394,7 +394,7 @@ def main() -> None:
     parser.add_argument(
         "--config",
         type=str,
-        default="configs/lan0_gop_3_bo_config.yaml",
+        default="configs/gop_3_bo/phobert_goc.yaml",
         help="Đường dẫn tới file cấu hình YAML.",
     )
     parser.add_argument(

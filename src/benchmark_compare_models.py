@@ -1260,17 +1260,17 @@ def main() -> None:
     )
     parser.add_argument(
         "--config",
-        default="configs/cross_encoder_v2_config.yaml",
+        default="configs/lan1_viepaws/cross_encoder_v2.yaml",
         help="Đường dẫn cấu hình Cross-Encoder v2 (dùng chung data_dir và preprocessing).",
     )
     parser.add_argument(
         "--reports-dir",
-        default="reports/compare_lan1",
+        default="reports/lan1_viepaws/so_sanh_4_mo_hinh",
         help="Thư mục lưu JSON kết quả, báo cáo Markdown và biểu đồ.",
     )
     parser.add_argument(
         "--bi-output-dir",
-        default="artifacts/bi_encoder/lan1_v2",
+        default="artifacts/lan1_viepaws/bi_encoder",
         help="Thư mục lưu checkpoint Bi-Encoder sau khi fine-tune.",
     )
     parser.add_argument(

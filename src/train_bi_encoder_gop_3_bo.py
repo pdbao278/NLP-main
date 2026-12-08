@@ -456,7 +456,7 @@ def build_markdown_report(
         "",
         f"> **Mô hình nền tảng:** `{cfg.backbone_name}` (`max_length = {cfg.max_length}`, tách từ `pyvi`, `lowercase = {cfg.preprocessing.lowercase}`)",
         f"> **Checkpoint độc lập:** `{cfg.best_model_dir}` (`fingerprint`: `{summary['fingerprint']}`)",
-        f"> **Cấu hình:** `configs/bi_encoder_gop_3_bo_config.yaml` · **Script:** `src/train_bi_encoder_gop_3_bo.py`",
+        f"> **Cấu hình:** `configs/gop_3_bo/bi_encoder.yaml` · **Script:** `src/train_bi_encoder_gop_3_bo.py`",
         f"> **Siêu tham số:** `seed={cfg.seed}`, `epochs={cfg.epochs}`, `batch={cfg.batch_size}×{cfg.grad_accum_steps}` (`eff={cfg.batch_size * cfg.grad_accum_steps}`), `lr={cfg.learning_rate}`, `loss={cfg.loss}` (`margin={cfg.margin}`), `fp16={summary['fp16']}`, `device={summary['device']}`",
         f"> **Best checkpoint:** `{summary['best_checkpoint_tag']}` (`dev ROC-AUC = {summary['best_dev_roc_auc']:.4f}`) · **Thời gian huấn luyện:** `{summary['train_elapsed_seconds']:.2f}s` · **Ngưỡng tối ưu F1 trên `dev`:** `{thr:.4f}` (`dev F1 = {summary['dev_optimal_f1'] * 100:.2f}%`)",
         "",
@@ -967,7 +967,7 @@ def main(argv: list[str] | None = None) -> int:
     )
     parser.add_argument(
         "--config",
-        default="configs/bi_encoder_gop_3_bo_config.yaml",
+        default="configs/gop_3_bo/bi_encoder.yaml",
         help="Đường dẫn tệp cấu hình YAML.",
     )
     parser.add_argument(

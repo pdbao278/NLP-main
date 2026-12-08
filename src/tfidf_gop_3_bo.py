@@ -526,7 +526,7 @@ def main() -> None:
     parser.add_argument(
         "--config",
         type=str,
-        default="configs/tfidf_gop_3_bo_config.yaml",
+        default="configs/gop_3_bo/tfidf.yaml",
         help="Đường dẫn tệp YAML cấu hình TF-IDF cho tập mới.",
     )
     args = parser.parse_args()

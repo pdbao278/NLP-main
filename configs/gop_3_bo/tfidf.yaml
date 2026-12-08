@@ -25,5 +25,5 @@ data:
     - "test_double_neg.json"
 
 output:
-  artifacts_dir: "artifacts/tfidf_gop_3_bo"
-  reports_dir: "reports/tfidf_gop_3_bo"
+  artifacts_dir: "artifacts/gop_3_bo/tfidf"
+  reports_dir: "reports/gop_3_bo/tfidf"

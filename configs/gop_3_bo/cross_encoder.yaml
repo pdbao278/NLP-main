@@ -15,8 +15,8 @@ model:
   max_length: 256
   truncation: "longest_first"
   symmetry_mode: "bidirectional_avg"
-  output_dir: "artifacts/cross_encoder/gop_3_bo"
-  best_model_dir: "artifacts/cross_encoder/gop_3_bo/best"
+  output_dir: "artifacts/gop_3_bo/cross_encoder"
+  best_model_dir: "artifacts/gop_3_bo/cross_encoder/best"
 
 data:
   data_dir: "data/gop_3_bo"
@@ -51,7 +51,7 @@ calibration:
 
 evaluation:
   batch_size: 16
-  reports_dir: "reports/gop_3_bo"
+  reports_dir: "reports/gop_3_bo/cross_encoder"
   # 5 mặt cắt kiểm thử tách biệt: tổng hợp + từng nguồn độc lập
   test_splits:
     - "test.json"

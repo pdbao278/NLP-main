@@ -1,7 +1,7 @@
 # Tổng hợp Toàn bộ Kết quả Huấn luyện & Đánh giá Mô hình
 
 > **Mục lục tài liệu:** [baocao/README.md](file:///e:/NLP-main/baocao/README.md) · **Đối chiếu chi tiết từng nhóm `type`:** [ketqua_chi_tiet.md](file:///e:/NLP-main/baocao/ketqua_chi_tiet.md) · **Dữ liệu gộp:** [dataset.md](file:///e:/NLP-main/baocao/dataset.md)  
-> **Mô hình tốt nhất hiện tại:** `vinai/phobert-base-v2` Cross-Encoder trên bộ gộp (`gop_3_bo`) — Checkpoint: [artifacts/cross_encoder/gop_3_bo/best](file:///e:/NLP-main/artifacts/cross_encoder/gop_3_bo/best)
+> **Mô hình tốt nhất hiện tại:** `vinai/phobert-base-v2` Cross-Encoder trên bộ gộp (`gop_3_bo`) — Checkpoint: [artifacts/gop_3_bo/cross_encoder/best](file:///e:/NLP-main/artifacts/gop_3_bo/cross_encoder/best)
 
 ---
 
@@ -16,7 +16,7 @@
 
 ## 2. Giai đoạn 1: So sánh Các Kiến trúc trên Bộ Chuẩn `ViePAWS` (`data/lan1`, `1.096` mẫu)
 
-> **Nguồn số liệu:** [comparison_report.md](file:///e:/NLP-main/reports/compare_lan1/comparison_report.md) · [viepaws_v2_cross_encoder_report.md](file:///e:/NLP-main/reports/lan1_v2/viepaws_v2_cross_encoder_report.md) · [lan0_report.md](file:///e:/NLP-main/reports/lan0/lan0_report.md) · [lan0_v2_report.md](file:///e:/NLP-main/reports/lan0_v2/lan0_v2_report.md)
+> **Nguồn số liệu:** [comparison_report.md](file:///e:/NLP-main/reports/lan1_viepaws/so_sanh_4_mo_hinh/comparison_report.md) · [viepaws_v2_cross_encoder_report.md](file:///e:/NLP-main/reports/lan1_viepaws/cross_encoder_v2/viepaws_v2_cross_encoder_report.md) · [lan0_report.md](file:///e:/NLP-main/reports/lan1_viepaws/phobert_goc/lan0_report.md) · [lan0_v2_report.md](file:///e:/NLP-main/reports/lan1_viepaws/bi_encoder_goc/lan0_v2_report.md)
 
 ### 2.1. Bảng Tổng hợp Hiệu năng trên `data/lan1/test.json` (`1.096` cặp)
 
@@ -32,7 +32,7 @@
 | `Cross-Encoder v2 (lan1_v2)` *(mốc 0.5)* | Có | `0.5000` | `94.07%` | `92.12%` | `96.34%` | `94.18%` | `0.9813` | `0.9808` | `65` | `5.2316` *(CUDA)* |
 
 ### 2.2. Kiểm tra Điểm yếu Ngoài miền (`data/hard_pairs.json`, `138` cặp) — Lý do Nâng cấp Dữ liệu
-Khi đưa `lan1_v2` kiểm thử trên `data/hard_pairs.json` ([diemyeu.md](file:///e:/NLP-main/reports/lan1_v2/diemyeu.md)), Accuracy giảm từ `93.89%` xuống **`75.36%`** (`104/138` đúng, `34` lỗi tại ngưỡng `0.4269`):
+Khi đưa `lan1_v2` kiểm thử trên `data/hard_pairs.json` ([diemyeu.md](file:///e:/NLP-main/reports/lan1_viepaws/cross_encoder_v2/diemyeu.md)), Accuracy giảm từ `93.89%` xuống **`75.36%`** (`104/138` đúng, `34` lỗi tại ngưỡng `0.4269`):
 - Hai nhóm yếu nhất là **`time`** (`21/32 = 65.62%`) và **`negation`** (`31/44 = 70.45%`, bị lừa bởi phủ định kép/đơn); ngoài ra `lan1` gần như không có câu hỏi tự nhiên (`8` mẫu trong `train`).
 - Đây là cơ sở xây dựng tập gộp đa nguồn **`data/gop_3_bo/`** (`ViePAWS` + `ViQP` + `ViANLI` + `AI_DoubleNeg`).
 
@@ -40,7 +40,7 @@ Khi đưa `lan1_v2` kiểm thử trên `data/hard_pairs.json` ([diemyeu.md](file
 
 ## 3. Giai đoạn 2: Kết quả Toàn diện trên Tập Dữ liệu Gộp (`data/gop_3_bo/`)
 
-> **Nguồn số liệu:** [gop_3_bo_cross_encoder_report.md](file:///e:/NLP-main/reports/gop_3_bo/gop_3_bo_cross_encoder_report.md) · [bi_encoder_gop_3_bo_report.md](file:///e:/NLP-main/reports/bi_encoder_gop_3_bo/bi_encoder_gop_3_bo_report.md) · [so_sanh_lan1_v2_vs_gop_3_bo.md](file:///e:/NLP-main/reports/gop_3_bo/so_sanh_lan1_v2_vs_gop_3_bo.md) · [lan0_v2_on_gop_3_bo_report.md](file:///e:/NLP-main/reports/gop_3_bo/lan0_v2_on_gop_3_bo_report.md) · [tfidf_gop_3_bo_report.md](file:///e:/NLP-main/reports/tfidf_gop_3_bo/tfidf_gop_3_bo_report.md) · [lan0_gop_3_bo_report.md](file:///e:/NLP-main/reports/lan0_gop_3_bo/lan0_gop_3_bo_report.md)
+> **Nguồn số liệu:** [gop_3_bo_cross_encoder_report.md](file:///e:/NLP-main/reports/gop_3_bo/cross_encoder/gop_3_bo_cross_encoder_report.md) · [bi_encoder_gop_3_bo_report.md](file:///e:/NLP-main/reports/gop_3_bo/bi_encoder_ft/bi_encoder_gop_3_bo_report.md) · [so_sanh_lan1_v2_vs_gop_3_bo.md](file:///e:/NLP-main/reports/gop_3_bo/so_sanh_lan1_v2_vs_gop_3_bo/so_sanh_lan1_v2_vs_gop_3_bo.md) · [lan0_v2_on_gop_3_bo_report.md](file:///e:/NLP-main/reports/gop_3_bo/bi_encoder_goc/lan0_v2_on_gop_3_bo_report.md) · [tfidf_gop_3_bo_report.md](file:///e:/NLP-main/reports/gop_3_bo/tfidf/tfidf_gop_3_bo_report.md) · [lan0_gop_3_bo_report.md](file:///e:/NLP-main/reports/gop_3_bo/phobert_goc/lan0_gop_3_bo_report.md)
 
 ### 3.1. Cấu hình, Quá trình Huấn luyện & Hiệu chuẩn Mô hình Mới (`gop_3_bo`)
 - **Kiến trúc & tiền xử lý:** `vinai/phobert-base-v2` Cross-Encoder, tách từ `pyvi`, `lowercase: false`, `max_length = 256` (`longest_first`), đối xứng hóa 2 chiều (`bidirectional_augment: true` khi train → `30.287` mẫu từ `15.150` cặp gốc; `symmetry_mode: bidirectional_avg` khi suy luận).

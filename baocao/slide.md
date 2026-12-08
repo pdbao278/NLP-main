@@ -221,11 +221,11 @@
 | `Cross-Encoder v1` (`canonical`) | Có | `0.2411` | `93.16%` | `91.24%` | `95.42%` | `93.29%` | `0.9796` | `75` | — |
 | **`Cross-Encoder v2 (lan1_v2)`** | **Có** | `0.4269` | **`93.89%`** | **`91.80%`** | **`96.34%`** | **`94.01%`** | **`0.9813`** | **`67`** | `5.2316` *(GPU)* |
 
-- **Ví dụ thực tế Cross-Encoder thắng cả TF-IDF và Bi-Encoder Fine-tuned (trích [comparison_report.md](file:///e:/NLP-main/reports/compare_lan1/comparison_report.md)):**
+- **Ví dụ thực tế Cross-Encoder thắng cả TF-IDF và Bi-Encoder Fine-tuned (trích [comparison_report.md](file:///e:/NLP-main/reports/lan1_viepaws/so_sanh_4_mo_hinh/comparison_report.md)):**
   - *Đảo vai trò (`y=0`):* *"Bolsonaro phủ nhận đã nói **phụ nữ** nên nhận ít lương hơn **đàn ông**"* ↔ *"…**đàn ông** nên nhận ít lương hơn **phụ nữ**"* → `TF-IDF: 0.945` ❌ · `Bi-Enc (FT): 0.965` ❌ · **`Cross-Enc: 0.050` ✅**
   - *Đổi bối cảnh (`y=0`):* *"Sân bay Hoàng Hoa Trường Sa là trung tâm **khu vực**…"* ↔ *"…trung tâm **quốc tế**…"* → `TF-IDF: 0.880` ❌ · `Bi-Enc (FT): 0.939` ❌ · **`Cross-Enc: 0.067` ✅**
 - **Ghi chú ký hiệu trên slide:** `lan0` = PhoBERT gốc **chưa fine-tune** (mốc trước huấn luyện); `lan1` (`v1` / `lan1_v2`) = mô hình đã **fine-tune Giai đoạn 1 chỉ trên 1 bộ `ViePAWS`** (`v2` bổ sung `bidirectional_avg`, `label_smoothing`, trọng số `role_permutation`).
-- **Ảnh chèn slide:** [01_overall_metrics_comparison.png](file:///e:/NLP-main/reports/compare_lan1/charts/01_overall_metrics_comparison.png) · [03_type_breakdown_and_latency.png](file:///e:/NLP-main/reports/compare_lan1/charts/03_type_breakdown_and_latency.png)
+- **Ảnh chèn slide:** [01_overall_metrics_comparison.png](file:///e:/NLP-main/reports/lan1_viepaws/so_sanh_4_mo_hinh/charts/01_overall_metrics_comparison.png) · [03_type_breakdown_and_latency.png](file:///e:/NLP-main/reports/lan1_viepaws/so_sanh_4_mo_hinh/charts/03_type_breakdown_and_latency.png)
 
 ---
 

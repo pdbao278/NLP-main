@@ -11,8 +11,8 @@ model:
   max_length: 256
   truncation: "longest_first"
   symmetry_mode: "bidirectional_avg"
-  output_dir: "artifacts/cross_encoder/lan1_v2"
-  best_model_dir: "artifacts/cross_encoder/lan1_v2/best"
+  output_dir: "artifacts/lan1_viepaws/cross_encoder_v2"
+  best_model_dir: "artifacts/lan1_viepaws/cross_encoder_v2/best"
 
 data:
   data_dir: "data/lan1"
@@ -41,4 +41,4 @@ calibration:
 
 evaluation:
   batch_size: 16
-  reports_dir: "reports/lan1_v2"
+  reports_dir: "reports/lan1_viepaws/cross_encoder_v2"

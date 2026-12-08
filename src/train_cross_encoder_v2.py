@@ -76,7 +76,7 @@ class V2Config:
     threshold_min: float = 0.35
     threshold_max: float = 0.65
     eval_batch_size: int = 32
-    reports_dir: str = "reports/lan1_v2"
+    reports_dir: str = "reports/lan1_viepaws/cross_encoder_v2"
 
 
 def load_v2_config(path: str | Path) -> V2Config:
@@ -811,7 +811,7 @@ def main() -> None:
     parser.add_argument(
         "--config",
         type=str,
-        default="configs/cross_encoder_v2_config.yaml",
+        default="configs/lan1_viepaws/cross_encoder_v2.yaml",
         help="Đường dẫn tới file cấu hình YAML v2.",
     )
     args = parser.parse_args()

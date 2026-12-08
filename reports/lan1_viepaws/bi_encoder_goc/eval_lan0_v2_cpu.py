@@ -8,7 +8,7 @@ from pathlib import Path
 
 os.environ["CUDA_VISIBLE_DEVICES"] = ""
 
-_PROJECT_ROOT = Path(__file__).resolve().parent.parent
+_PROJECT_ROOT = Path(__file__).resolve().parent.parent.parent.parent
 if str(_PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(_PROJECT_ROOT))
 
@@ -73,7 +73,7 @@ class VietnameseBiEncoderEvaluator:
 
 def main() -> None:
     """Chạy đánh giá baseline Bi-Encoder trên CPU với bkai-foundation-models/vietnamese-bi-encoder."""
-    cfg = load_v2_config("configs/cross_encoder_v2_config.yaml")
+    cfg = load_v2_config("configs/lan1_viepaws/cross_encoder_v2.yaml")
     preprocessor = TextPreprocessor.from_config(cfg.preprocessing)
 
     print(f"Đang nạp mô hình {BI_ENCODER_MODEL} trên CPU...", flush=True)

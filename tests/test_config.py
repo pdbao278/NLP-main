@@ -280,7 +280,7 @@ def _base_cross_encoder_dict() -> dict[str, Any]:
 
 
 def test_load_project_cross_encoder_config_successfully() -> None:
-    cfg = load_cross_encoder_config("configs/cross_encoder_config.yaml")
+    cfg = load_cross_encoder_config("configs/lan1_viepaws/cross_encoder_v1.yaml")
 
     assert isinstance(cfg, CrossEncoderAppConfig)
     assert cfg.seed == 42
@@ -328,13 +328,19 @@ def test_load_cross_encoder_config_rejects_invalid_stage1_training(tmp_path: Pat
 
 
 def test_load_cross_encoder_runtime_config_supports_v1_and_v2() -> None:
-    v1_cfg = load_cross_encoder_runtime_config("configs/cross_encoder_config.yaml")
+    v1_cfg = load_cross_encoder_runtime_config("configs/lan1_viepaws/cross_encoder_v1.yaml")
     assert isinstance(v1_cfg, CrossEncoderRuntimeConfig)
     assert v1_cfg.symmetry_mode == "canonical_sort"
-    assert v1_cfg.best_model_dir == "artifacts/cross_encoder/best"
+    assert v1_cfg.best_model_dir == "artifacts/lan1_viepaws/cross_encoder_v1/best"
 
-    v2_cfg = load_cross_encoder_runtime_config("configs/cross_encoder_v2_config.yaml")
+    v2_cfg = load_cross_encoder_runtime_config("configs/lan1_viepaws/cross_encoder_v2.yaml")
     assert isinstance(v2_cfg, CrossEncoderRuntimeConfig)
     assert v2_cfg.symmetry_mode == "bidirectional_avg"
-    assert v2_cfg.best_model_dir == "artifacts/cross_encoder/lan1_v2/best"
+    assert v2_cfg.best_model_dir == "artifacts/lan1_viepaws/cross_encoder_v2/best"
     assert v2_cfg.fp16 is True
+
+    gop3_cfg = load_cross_encoder_runtime_config("configs/gop_3_bo/cross_encoder.yaml")
+    assert isinstance(gop3_cfg, CrossEncoderRuntimeConfig)
+    assert gop3_cfg.symmetry_mode == "bidirectional_avg"
+    assert gop3_cfg.best_model_dir == "artifacts/gop_3_bo/cross_encoder/best"
+    assert gop3_cfg.fp16 is True

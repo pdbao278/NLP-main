@@ -402,20 +402,26 @@ def load_cross_encoder_runtime_config(path: str | Path) -> CrossEncoderRuntimeCo
     if not isinstance(raw, dict):
         raise ValueError(f"Config root must be a mapping, got {type(raw).__name__}")
 
-    training_raw = _require_section(raw, "training")
-    if "stage1" in training_raw:
-        v1_cfg = load_cross_encoder_config(cfg_path)
-        return CrossEncoderRuntimeConfig(
-            preprocessing=v1_cfg.preprocessing,
-            best_model_dir=v1_cfg.model.best_model_dir,
-            max_length=v1_cfg.model.max_length,
-            truncation=v1_cfg.model.truncation,
-            symmetry_mode=v1_cfg.model.symmetry_mode,
-            fp16=v1_cfg.training.stage1.fp16,
-        )
+    model_raw = _require_section(raw, "model")
+    if "training" in raw:
+        training_raw = _require_section(raw, "training")
+        if "stage1" in training_raw:
+            v1_cfg = load_cross_encoder_config(cfg_path)
+            return CrossEncoderRuntimeConfig(
+                preprocessing=v1_cfg.preprocessing,
+                best_model_dir=v1_cfg.model.best_model_dir,
+                max_length=v1_cfg.model.max_length,
+                truncation=v1_cfg.model.truncation,
+                symmetry_mode=v1_cfg.model.symmetry_mode,
+                fp16=v1_cfg.training.stage1.fp16,
+            )
+        fp16_val = bool(training_raw.get("fp16", False))
+    elif int(model_raw.get("stage", -1)) == 0:
+        fp16_val = bool(model_raw.get("fp16", False))
+    else:
+        raise ValueError("Missing or invalid config section: 'training'")
 
     preprocessing = PreprocessingConfig(**_require_section(raw, "preprocessing"))
-    model_raw = _require_section(raw, "model")
     max_length = int(model_raw["max_length"])
     truncation = str(model_raw["truncation"])
     symmetry_mode = str(model_raw["symmetry_mode"])
@@ -439,7 +445,7 @@ def load_cross_encoder_runtime_config(path: str | Path) -> CrossEncoderRuntimeCo
         max_length=max_length,
         truncation=truncation,
         symmetry_mode=symmetry_mode,
-        fp16=bool(training_raw.get("fp16", False)),
+        fp16=fp16_val,
     )
 
 

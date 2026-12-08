@@ -52,7 +52,7 @@ class DuplicateDetector:
     @classmethod
     def from_config(
         cls,
-        config_path: str | Path = "configs/cross_encoder_v2_config.yaml",
+        config_path: str | Path = "configs/gop_3_bo/cross_encoder.yaml",
     ) -> DuplicateDetector:
         """Khởi tạo DuplicateDetector từ cấu hình Cross-Encoder (v1/v2) và checkpoint đã lưu."""
         import torch

@@ -11,9 +11,9 @@ model:
   max_length: 256
   truncation: "longest_first"
   symmetry_mode: "canonical_sort"  # "canonical_sort" hoặc "bidirectional_avg"
-  output_dir: "artifacts/cross_encoder"
-  stage1_dir: "artifacts/cross_encoder/stage1"
-  best_model_dir: "artifacts/cross_encoder/best"
+  output_dir: "artifacts/lan1_viepaws/cross_encoder_v1"
+  stage1_dir: "artifacts/lan1_viepaws/cross_encoder_v1/stage1"
+  best_model_dir: "artifacts/lan1_viepaws/cross_encoder_v1/best"
 
 data:
   viepaws_dir: "data/lan1"
@@ -37,7 +37,7 @@ training:
 
 evaluation:
   batch_size: 32
-  reports_dir: "reports"
+  reports_dir: "reports/lan1_viepaws/cross_encoder_v1"
   fit_temperature: true
 
 serving:

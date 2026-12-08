@@ -13,9 +13,10 @@ from src.config import load_cross_encoder_runtime_config
 from src.inference import DuplicateDetector
 
 DEFAULT_MODEL_SPECS: tuple[tuple[str, str, str], ...] = (
-    ("lan0", "Lần 0 (Baseline)", "configs/cross_encoder_config.yaml"),
-    ("lan1_v2", "Lần 1 (v2 — ViePAWS)", "configs/cross_encoder_v2_config.yaml"),
-    ("lan2_v2", "Lần 2 (v2 — ViePAWS + ViANLI)", "configs/cross_encoder_lan2_config.yaml"),
+    ("gop_3_bo", "Gộp 3 bộ (Cross-Encoder Mới — Khuyên dùng)", "configs/gop_3_bo/cross_encoder.yaml"),
+    ("lan1_v2", "Lần 1 v2 (Cross-Encoder — ViePAWS)", "configs/lan1_viepaws/cross_encoder_v2.yaml"),
+    ("lan1_v1", "Lần 1 v1 (Cross-Encoder — ViePAWS cũ)", "configs/lan1_viepaws/cross_encoder_v1.yaml"),
+    ("lan0_gop_3_bo", "PhoBERT gốc (Chưa fine-tune)", "configs/gop_3_bo/phobert_goc.yaml"),
 )
 
 
@@ -25,7 +26,7 @@ def _load_registered_detectors(
     """Nạp các mô hình khả dụng từ cấu hình mặc định và biến môi trường."""
     env_cfg = os.getenv("VIQP_CROSS_ENCODER_CONFIG")
     env_ckpt = os.getenv("VIQP_CROSS_ENCODER")
-    requested_cfg = Path(config_path or env_cfg or "configs/cross_encoder_v2_config.yaml")
+    requested_cfg = Path(config_path or env_cfg or "configs/gop_3_bo/cross_encoder.yaml")
     if config_path is not None and not requested_cfg.is_file():
         raise FileNotFoundError(f"Không tìm thấy tệp cấu hình: {requested_cfg}")
 

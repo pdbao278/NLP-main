@@ -180,12 +180,12 @@ def main() -> None:
     parser.add_argument(
         "--config",
         type=str,
-        default="configs/cross_encoder_config.yaml",
+        default="configs/lan1_viepaws/cross_encoder_v1.yaml",
     )
     parser.add_argument(
         "--output-json",
         type=str,
-        default="reports/viepaws_eval_results.json",
+        default="reports/lan1_viepaws/cross_encoder_v1/viepaws_eval_results.json",
     )
     args = parser.parse_args()
 

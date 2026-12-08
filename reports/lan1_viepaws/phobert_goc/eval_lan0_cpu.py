@@ -8,7 +8,7 @@ from pathlib import Path
 
 os.environ["CUDA_VISIBLE_DEVICES"] = ""
 
-_PROJECT_ROOT = Path(__file__).resolve().parent.parent
+_PROJECT_ROOT = Path(__file__).resolve().parent.parent.parent.parent
 if str(_PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(_PROJECT_ROOT))
 
@@ -23,7 +23,7 @@ from src.train_cross_encoder_v2 import load_v2_config  # noqa: E402
 
 def main() -> None:
     """Chạy đánh giá baseline trên CPU với PhoBERT gốc chưa fine-tune (lan0)."""
-    cfg = load_v2_config("configs/cross_encoder_v2_config.yaml")
+    cfg = load_v2_config("configs/lan1_viepaws/cross_encoder_v2.yaml")
     torch.manual_seed(cfg.seed)
 
     preprocessor = TextPreprocessor.from_config(cfg.preprocessing)

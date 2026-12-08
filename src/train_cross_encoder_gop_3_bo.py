@@ -602,7 +602,7 @@ def main() -> None:
     parser.add_argument(
         "--config",
         type=str,
-        default="configs/cross_encoder_gop_3_bo_config.yaml",
+        default="configs/gop_3_bo/cross_encoder.yaml",
         help="Đường dẫn tới file YAML cấu hình tập mới.",
     )
     parser.add_argument(

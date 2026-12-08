@@ -19,15 +19,15 @@ model:
   threshold: 0.5
   fp16: false
   local_files_only: true
-  output_dir: "artifacts/cross_encoder/lan0_gop_3_bo"
-  best_model_dir: "artifacts/cross_encoder/lan0_gop_3_bo/best"
+  output_dir: "artifacts/gop_3_bo/phobert_goc"
+  best_model_dir: "artifacts/gop_3_bo/phobert_goc/best"
 
 data:
   data_dir: "data/gop_3_bo"
 
 evaluation:
   batch_size: 16
-  reports_dir: "reports/lan0_gop_3_bo"
+  reports_dir: "reports/gop_3_bo/phobert_goc"
   test_splits:
     - "test.json"
     - "test_viepaws.json"
