@@ -19,7 +19,7 @@ from sklearn.metrics import (
     roc_auc_score,
 )
 
-from src.config import load_cross_encoder_config
+from src.config import load_cross_encoder_runtime_config
 from src.cross_encoder import PhoBERTCrossEncoder, logits_to_probs
 from src.preprocessing import TextPreprocessor
 
@@ -175,38 +175,42 @@ def evaluate_split(
 
 def main() -> None:
     parser = argparse.ArgumentParser(
-        description="Đánh giá PhoBERT Cross-Encoder trên ViePAWS dev & test."
+        description="Đánh giá PhoBERT Cross-Encoder v2 trên ViePAWS dev & test."
     )
     parser.add_argument(
         "--config",
         type=str,
-        default="configs/lan1_viepaws/cross_encoder_v1.yaml",
+        default="configs/lan1_viepaws/cross_encoder_v2.yaml",
     )
     parser.add_argument(
         "--output-json",
         type=str,
-        default="reports/lan1_viepaws/cross_encoder_v1/viepaws_eval_results.json",
+        default="reports/lan1_viepaws/cross_encoder_v2/viepaws_eval_results.json",
     )
     args = parser.parse_args()
 
-    cfg = load_cross_encoder_config(args.config)
+    import yaml
+
+    raw_cfg = yaml.safe_load(Path(args.config).read_text(encoding="utf-8"))
+    cfg = load_cross_encoder_runtime_config(args.config)
     preprocessor = TextPreprocessor.from_config(cfg.preprocessing)
     ce = PhoBERTCrossEncoder.load(
-        cfg.model.best_model_dir,
+        cfg.best_model_dir,
         preprocessor=preprocessor,
-        expected_max_length=cfg.model.max_length,
-        expected_truncation=cfg.model.truncation,
-        expected_symmetry_mode=cfg.model.symmetry_mode,
-        fp16=cfg.training.stage1.fp16,
+        expected_max_length=cfg.max_length,
+        expected_truncation=cfg.truncation,
+        expected_symmetry_mode=cfg.symmetry_mode,
+        fp16=cfg.fp16,
     )
 
-    viepaws_dir = Path(cfg.data.viepaws_dir)
-    dev_eval = evaluate_split(ce, viepaws_dir / "dev.json", cfg.evaluation.batch_size)
-    test_eval = evaluate_split(ce, viepaws_dir / "test.json", cfg.evaluation.batch_size)
+    viepaws_dir = Path(raw_cfg["data"]["data_dir"])
+    batch_size = int(raw_cfg.get("evaluation", {}).get("batch_size", 32))
+    dev_eval = evaluate_split(ce, viepaws_dir / "dev.json", batch_size)
+    test_eval = evaluate_split(ce, viepaws_dir / "test.json", batch_size)
 
     payload = {
-        "model_name": cfg.model.backbone_name,
-        "checkpoint_dir": cfg.model.best_model_dir,
+        "model_name": str(raw_cfg["model"]["backbone_name"]),
+        "checkpoint_dir": cfg.best_model_dir,
         "dev": dev_eval,
         "test": test_eval,
     }

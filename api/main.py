@@ -15,7 +15,6 @@ from src.inference import DuplicateDetector
 DEFAULT_MODEL_SPECS: tuple[tuple[str, str, str], ...] = (
     ("gop_3_bo", "Gộp 3 bộ (Cross-Encoder Mới — Khuyên dùng)", "configs/gop_3_bo/cross_encoder.yaml"),
     ("lan1_v2", "Lần 1 v2 (Cross-Encoder — ViePAWS)", "configs/lan1_viepaws/cross_encoder_v2.yaml"),
-    ("lan1_v1", "Lần 1 v1 (Cross-Encoder — ViePAWS cũ)", "configs/lan1_viepaws/cross_encoder_v1.yaml"),
     ("lan0_gop_3_bo", "PhoBERT gốc (Chưa fine-tune)", "configs/gop_3_bo/phobert_goc.yaml"),
 )
 

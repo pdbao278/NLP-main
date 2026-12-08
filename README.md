@@ -12,10 +12,10 @@ Hệ thống phát hiện cặp câu trùng lặp / đồng nghĩa tiếng Việ
   - `data/raw/` — 3 bộ gốc công khai + tập phủ định kép `AI_DoubleNeg`.
   - `data/hard_pairs.json` — Tập câu ngắn bẫy suy luận logic (chỉ dùng cho *out-of-domain stress test*, không đưa vào train).
 - `configs/` — Tệp cấu hình YAML chia theo 2 bộ dữ liệu:
-  - `configs/lan1_viepaws/` — `cross_encoder_v1.yaml`, `cross_encoder_v2.yaml`.
+  - `configs/lan1_viepaws/` — `cross_encoder_v2.yaml`.
   - `configs/gop_3_bo/` — `phobert_goc.yaml`, `tfidf.yaml`, `bi_encoder.yaml`, `cross_encoder.yaml` *(mô hình chính)*.
 - `artifacts/` — Checkpoint và trọng số đã huấn luyện chia theo `lan1_viepaws/` và `gop_3_bo/`:
-  - `artifacts/lan1_viepaws/` — `cross_encoder_v1/`, `cross_encoder_v2/`, `bi_encoder/`.
+  - `artifacts/lan1_viepaws/` — `cross_encoder_v2/`, `bi_encoder/`.
   - `artifacts/gop_3_bo/` — `phobert_goc/`, `tfidf/`, `bi_encoder/`, `cross_encoder/` *(mô hình mặc định của API/Demo)*.
 - `reports/` — Báo cáo đánh giá chi tiết, JSON gốc, log và biểu đồ chia theo `lan1_viepaws/` và `gop_3_bo/`.
 - `baocao/` — Tài liệu tổng hợp dễ đọc (`README.md`, `dataset.md`, `ketqua.md`, `ketqua_chi_tiet.md`, `slide.md`, `bieudo/dataset/`).
@@ -63,7 +63,7 @@ pip install -r requirements.txt
 .\.venv\Scripts\python.exe run_web.py
 ```
 
-Các mô hình mặc định được nạp trong `api/main.py`: `gop_3_bo` *(mặc định)*, `lan1_v2`, `lan1_v1`, `lan0_gop_3_bo`.
+Các mô hình mặc định được nạp trong `api/main.py`: `gop_3_bo` *(mặc định)*, `lan1_v2`, `lan0_gop_3_bo`.
 
 ---
 
