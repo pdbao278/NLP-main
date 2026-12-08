@@ -1,0 +1,1469 @@
+[
+  {
+    "id": "vianli_uit_Adver_1293_5_21_07",
+    "sentence1": "Cảnh sát lập biên bản xử phạt hành chính với chủ cơ sở kinh doanh karaoke vì để khách sử dụng ma túy tại cơ sở kinh doanh và không chấp hành việc tạm dừng hoạt động kinh doanh, dịch vụ trong thời gian phòng chống Covid-19.",
+    "sentence2": "Sau vụ việc, có người lại được thêm tiền.",
+    "label": 0,
+    "type": "vianli__contra_neg",
+    "source": "ViANLI",
+    "jac_score": 4.17
+  },
+  {
+    "id": "vianli_uit_Adver_1432_5_21_08",
+    "sentence1": "Ba ca này chưa được Bộ Y tế định mã số bệnh nhân, xem như ca nghi nhiễm.",
+    "sentence2": "Do bị nhiễm nên ba ca này chưa được Bộ Y tế định mã số bệnh nhân.",
+    "label": 0,
+    "type": "vianli__contra_neg",
+    "source": "ViANLI",
+    "jac_score": 70.0
+  },
+  {
+    "id": "vianli_uit_Adver_402_2_21_03",
+    "sentence1": "Theo khung kế hoạch thời gian năm học 2020-2021, năm học bắt đầu sớm nhất vào ngày 1/9, khai giảng ngày 5/9/2020.",
+    "sentence2": "Năm học 2020-2021 phải được bắt đầu không muộn hơn ngày 1/9.",
+    "label": 0,
+    "type": "vianli__contra_neg",
+    "source": "ViANLI",
+    "jac_score": 34.62
+  },
+  {
+    "id": "vianli_uit_Adver_1419_2_21_08",
+    "sentence1": "Các ca xuất viện gồm 3211, 3262, 3268, 3660, đều là nữ, kết quả xét nghiệm âm tính 4 lần, tỉnh táo, không sốt, không ho, phổi hai bên thông khí tốt.",
+    "sentence2": "Các bệnh nhân nữ đều trải qua các lần xét nghiệm âm tính thì sẽ được điều trị tiếp tục tại bệnh viện.",
+    "label": 0,
+    "type": "vianli__contra_neg",
+    "source": "ViANLI",
+    "jac_score": 20.93
+  },
+  {
+    "id": "vianli_uit_Adver_1910_5_21_10",
+    "sentence1": "\"Ronaldo dường như không tồn tại trước Milan.",
+    "sentence2": "Ronaldo đã biến mất hoàn toàn khỏi thành phố Milan, Ý.",
+    "label": 0,
+    "type": "vianli__contra_neg",
+    "source": "ViANLI",
+    "jac_score": 11.76
+  },
+  {
+    "id": "vianli_uit_Adver_236_1_21_02",
+    "sentence1": "Sau hai tháng đón khách, Hội An tạm dừng hoạt động phố dành cho người đi bộ, xe không động cơ.",
+    "sentence2": "Hội An tạm dừng hoạt động phố dành cho người đi bộ, xe không động cơ cho đến hai tháng sau.",
+    "label": 0,
+    "type": "vianli__contra_neg",
+    "source": "ViANLI",
+    "jac_score": 85.71
+  },
+  {
+    "id": "vianli_uit_Adver_1008_5_21_06",
+    "sentence1": "Sau thông tin này, giá Dogecoin đã tăng hơn 15% và hiện vượt 0,5 USD mỗi đồng, theo Coinmarket.",
+    "sentence2": "Mỗi đồng Dogecoin hiện có giá chưa lượt 0,5 USD.",
+    "label": 0,
+    "type": "vianli__contra_neg",
+    "source": "ViANLI",
+    "jac_score": 34.78
+  },
+  {
+    "id": "vianli_uit_Adver_1324_1_21_07",
+    "sentence1": "Tôi sẽ nghỉ sinh con vào đầu tháng 6, tuy nhiên, công ty gặp khó khăn về tài chính nên chưa đóng bảo hiểm xã hội đầy đủ cho tôi. (Thu Mây)",
+    "sentence2": "Chị Thu Mây đã bắt đầu mang thai vào đầu năm ngoái, dự sinh vào đầu tháng 6 năm nay.",
+    "label": 0,
+    "type": "vianli__contra_neg",
+    "source": "ViANLI",
+    "jac_score": 17.5
+  },
+  {
+    "id": "vianli_uit_Adver_224_1_21_02",
+    "sentence1": "Thực khách có thể thưởng thức bữa tối ngay gần 22 xác ướp Pharaoh và nữ hoàng Ai Cập.",
+    "sentence2": "Xác ướp Pharaoh và nữ hoàng không được trưng bày tại khu vực ăn uống.",
+    "label": 0,
+    "type": "vianli__contra_neg",
+    "source": "ViANLI",
+    "jac_score": 21.43
+  },
+  {
+    "id": "vianli_uit_Adver_2537_1_21_13",
+    "sentence1": "Bên trong căn hộ 68 m2 ở quận 8, khối hộp gỗ với xích đu và nhiều khoảng trống tạo nên không gian như sân chơi.",
+    "sentence2": "Ngôi nhà rộng 68 m2 được thiết kế với khu vực vui chơi với các khối hộp đá và xích đu bằng gỗ thích hợp cho trẻ em.",
+    "label": 0,
+    "type": "vianli__contra_neg",
+    "source": "ViANLI",
+    "jac_score": 23.26
+  },
+  {
+    "id": "vianli_uit_Adver_1872_3_21_10",
+    "sentence1": "Bên cạnh đó, ba cầu thủ chưa bình phục chấn thương, gồm Nguyễn Trọng Hoàng, Đoàn Văn Hậu và Lê Văn Xuân, cũng đang tập riêng cùng bác sĩ Choi Ji-young.",
+    "sentence2": "Các cầu thủ chưa bình phục đã tập cùng với các thành viên trong khác trên sân.",
+    "label": 0,
+    "type": "vianli__contra_neg",
+    "source": "ViANLI",
+    "jac_score": 17.5
+  },
+  {
+    "id": "vianli_uit_Adver_737_2_21_04",
+    "sentence1": "Trên Sanook, Napatcharin \"Ice\" Preedakul, con gái Kom Chauncheun, cho biết nghệ sĩ hôn mê từ 29/4, nhiều bộ phận cơ thể suy yếu, thuốc không còn tác dụng với ông.",
+    "sentence2": "Sau nhiều đêm hôn mê, con gái của ông Kom đã không còn nhận thức về thế giới xung quanh.",
+    "label": 0,
+    "type": "vianli__contra_neg",
+    "source": "ViANLI",
+    "jac_score": 20.93
+  },
+  {
+    "id": "vianli_uit_Adver_110_3_21_01",
+    "sentence1": "\"10 năm nữa ư, chắc là không\", Tim Cook đáp.",
+    "sentence2": "Ông Cook cho rằng nó sẽ diễn ra sau 10 năm.",
+    "label": 0,
+    "type": "vianli__contra_neg",
+    "source": "ViANLI",
+    "jac_score": 16.67
+  },
+  {
+    "id": "vianli_uit_Adver_750_4_21_04",
+    "sentence1": "Sina bình luận đây là mức cátxê \"không tưởng tượng nổi\", thậm chí lớn hơn lợi nhuận ròng một năm của 90% công ty phim ảnh được niêm yết.",
+    "sentence2": "Sina bình luận đây là mức cátxê \"không tưởng tượng nổi\", thậm chí lớn hơn lợi nhuận ròng một năm của các công ty phim ảnh được niêm yết.",
+    "label": 0,
+    "type": "vianli__contra_neg",
+    "source": "ViANLI",
+    "jac_score": 93.33
+  },
+  {
+    "id": "vianli_uit_Adver_402_1_21_03",
+    "sentence1": "Đến ngày 17/5, 18 tỉnh, thành cho học sinh nghỉ hè sớm 1-2 tuần so với kế hoạch. Riêng Hà Nội cho trẻ nghỉ hè dù chưa kiểm tra xong học kỳ II.",
+    "sentence2": "Đến ngày 17/5, có 18 tỉnh, thành đẩy nhanh tiến độ hoàn thành năm học để cho học sinh nghỉ hè sớm 1-2 tuần so với kế hoạch.",
+    "label": 0,
+    "type": "vianli__contra_neg",
+    "source": "ViANLI",
+    "jac_score": 51.28
+  },
+  {
+    "id": "vianli_uit_Adver_425_5_21_03",
+    "sentence1": "Hiện, một số tỉnh, thành chưa thể cho học sinh kiểm tra học kỳ II do nghỉ học từ ngay sau kỳ nghỉ lễ 30/4-1/5, như Vĩnh Phúc, Hà Nội, Hà Nam.",
+    "sentence2": "Các đã hoàn thành các công tác kiểm tra cho học sinh trước kỳ nghỉ lễ 30/4-1/5.",
+    "label": 0,
+    "type": "vianli__contra_neg",
+    "source": "ViANLI",
+    "jac_score": 36.11
+  },
+  {
+    "id": "vianli_uit_Adver_2143_1_21_11",
+    "sentence1": "Công nhân Võ Thị Ánh Vy, 38 tuổi, đang thi công đường Phạm Văn Đồng, TP Pleiku bị xe lu cán chết tại chỗ, sáng 18/5.",
+    "sentence2": "Võ Thị Ánh Vy đã không qua khỏi khi đang làm công việc của mình và bất ngờ gặp tai nạn.",
+    "label": 0,
+    "type": "vianli__contra_neg",
+    "source": "ViANLI",
+    "jac_score": 14.63
+  },
+  {
+    "id": "vianli_uit_Adver_723_4_21_04",
+    "sentence1": "Ông Phan Quốc Kiệt, giám đốc Nhà hát Trần Hữu Trang, cho biết thương đàn chị vì không thể tham gia khánh thành phòng triển lãm - chương trình bà tâm huyết.",
+    "sentence2": "Phòng triển lãm có thể sẽ được dời ngày khánh thành để bà được chứng kiến chương trình bà tâm huyết.",
+    "label": 0,
+    "type": "vianli__contra_neg",
+    "source": "ViANLI",
+    "jac_score": 28.21
+  },
+  {
+    "id": "vianli_uit_Adver_1798_4_21_09",
+    "sentence1": "\"Thảm kịch ở Ấn Độ không nhất thiết xảy ra ở châu Phi, nhưng chúng ta phải đặt cảnh báo ở mức cao nhất có thể\", Matshidiso Moeti, giám đốc khu vực châu Phi của WHO, nói.",
+    "sentence2": "Matshidiso Moeti cho rằng thảm kịch ở Ấn Độ chỉ xảy ra ở nước này sẽ không ảnh hướng đến Châu Phi, nhưng cần phải đặt cảnh báo ở mức cao nhất có thể.",
+    "label": 0,
+    "type": "vianli__contra_neg",
+    "source": "ViANLI",
+    "jac_score": 52.38
+  },
+  {
+    "id": "vianli_uit_Adver_1759_5_21_09",
+    "sentence1": "Rudy, nghị sĩ đại diện khu vực cử tri Saran, đã phản bác lại rằng xe cấp cứu nằm đắp chiếu vì thiếu tài xế.",
+    "sentence2": "Rudy không đồng tình với ý kiến rằng thiếu tài xế là lý do xe cấp cứu không hoạt động.",
+    "label": 0,
+    "type": "vianli__contra_neg",
+    "source": "ViANLI",
+    "jac_score": 22.22
+  },
+  {
+    "id": "vianli_uit_Adver_988_3_21_05",
+    "sentence1": "Pristimantis sira sống trên khu vực núi cao từ 1.550 đến 2.200 m so với mực nước biển trong khu bảo tồn El Sira ở miền trung Peru, thuộc rừng mưa nhiệt đới Amazon.",
+    "sentence2": "Khu rừng mưa nhiệt đới Amazon, nơi ẩn giấu nhiều loài vậy nguy hiểu chưa khám phá và có cả Pristimantis sira.",
+    "label": 0,
+    "type": "vianli__contra_neg",
+    "source": "ViANLI",
+    "jac_score": 16.67
+  },
+  {
+    "id": "vianli_uit_Adver_1898_1_21_10",
+    "sentence1": "Theo cựu tiền đạo Michael Owen, HLV Man Utd Ole Gunnar Solskjaer không tin tưởng để xếp Paul Pogba làm một trong hai tiền vệ trung tâm phía sau Bruno Fernandes.",
+    "sentence2": "HLV Man Utd Ole Gunnar Solskjaer để Paul Pogba đã ở vị trí tiền vệ trung tâm.",
+    "label": 0,
+    "type": "vianli__contra_neg",
+    "source": "ViANLI",
+    "jac_score": 38.24
+  },
+  {
+    "id": "vianli_uit_Adver_978_3_21_05",
+    "sentence1": "Phát hiện này khiến các nhà khoa học bối rối bởi khối lượng lớn của YSES 2b và khoảng cách giữa nó và ngôi sao chủ không phù hợp với các mô hình phổ biến nhất về sự hình thành hành tinh khí khổng lồ.",
+    "sentence2": "YSES 2b có khoảng cách xa ngôi sao chủ bởi vì đang giận nhau.",
+    "label": 0,
+    "type": "vianli__contra_neg",
+    "source": "ViANLI",
+    "jac_score": 16.67
+  },
+  {
+    "id": "vianli_uit_Adver_259_3_21_02",
+    "sentence1": "Không khí rộn ràng của ngày lễ cũng được hãng lan tỏa từ các phòng khách Bông Sen cho đến những chuyến bay trên toàn mạng nội địa trong các ngày cao điểm nhất.",
+    "sentence2": "Không khí của ngày lễ khách hàng chỉ có thể tìm thấy ở những chuyến bay nội địa.",
+    "label": 0,
+    "type": "vianli__contra_neg",
+    "source": "ViANLI",
+    "jac_score": 28.21
+  },
+  {
+    "id": "vianli_uit_Adver_1780_3_21_09",
+    "sentence1": "\"Nhóm Cố vấn Chiến lược gồm các chuyên gia tiêm chủng (SAGE) đã xem xét dữ liệu và khuyến nghị sử dụng vaccine hai mũi tiêm này cho người từ 18 tuổi trở lên\", Tedros nói.",
+    "sentence2": "\"SAGE đã xem xét dữ liệu và nói rằng sử dụng vaccine 2 mũi tiêm này cho người chưa được 18 tuổi.",
+    "label": 0,
+    "type": "vianli__contra_neg",
+    "source": "ViANLI",
+    "jac_score": 46.15
+  },
+  {
+    "id": "vianli_uit_Adver_168_3_21_01",
+    "sentence1": "Theo Wired, vài năm trước, người ta bắt đầu phát hiện ra những thông điệp, nội dung lạ được nhúng vào trong \"sổ cái\".",
+    "sentence2": "Sau đó vài năm, thông tin không có gì lạ ghi trong \"sổ cái\" được phát hiện.",
+    "label": 0,
+    "type": "vianli__contra_neg",
+    "source": "ViANLI",
+    "jac_score": 32.26
+  },
+  {
+    "id": "vianli_uit_Adver_498_1_21_03",
+    "sentence1": "Thiết kế việc học như trò chơi (gamification) giúp học sinh tăng hứng thú, hiệu quả học tập.",
+    "sentence2": "Gamification chưa cho thấy rõ có tác động gì đến hiệu quả học tập hay không.",
+    "label": 0,
+    "type": "vianli__contra_neg",
+    "source": "ViANLI",
+    "jac_score": 18.52
+  },
+  {
+    "id": "vianli_uit_Adver_1369_1_21_07",
+    "sentence1": "Vũ Văn Việt, 62 tuổi, do mâu thuẫn đã dùng dao chém trọng thương em trai và gây ra cái chết của cháu gái 5 tuổi.",
+    "sentence2": "Do không cùng quan điểm với Vũ Văn Việt nên đã có 5 người bị người này giết chết.",
+    "label": 0,
+    "type": "vianli__contra_neg",
+    "source": "ViANLI",
+    "jac_score": 19.44
+  },
+  {
+    "id": "vianli_uit_Adver_2419_3_21_13",
+    "sentence1": "Chia sẻ lý do, đại diện công ty cho biết, chỉ trong hơn 2 tuần, Covid-19 đã có nhiều diễn biến phức tạp.",
+    "sentence2": "Chưa tới 10 ngày mà đã dịch bệnh cho Covid-19 đã diễn ra phức tạp hơn.",
+    "label": 0,
+    "type": "vianli__contra_neg",
+    "source": "ViANLI",
+    "jac_score": 25.0
+  },
+  {
+    "id": "vianli_uit_Adver_2586_1_21_13",
+    "sentence1": "Với thiết kế kiểu xỏ chân, dễ tháo cởi, dáng thể thao, giúp người mang tăng thêm vẻ năng động và trẻ trung, giày lười ngày càng được nhiều nam giới lựa chọn.",
+    "sentence2": "Giày lười là giày thiết kế cho người lười nhưng nhược điểm của nó là tháo cởi không được tiện lợi.",
+    "label": 0,
+    "type": "vianli__contra_neg",
+    "source": "ViANLI",
+    "jac_score": 18.6
+  },
+  {
+    "id": "vianli_uit_Adver_4_3_21_01",
+    "sentence1": "Độ khó khai thác Bitcoin là thước đo tương đối về lượng tài nguyên tính toán cần thiết để tạo ra một đồng Bitcoin mới.",
+    "sentence2": "Chưa có giá trị nào hợp lý để đo lường tài nguyên tính toán để tạo ra 1 đồng Bitcoin.",
+    "label": 0,
+    "type": "vianli__contra_neg",
+    "source": "ViANLI",
+    "jac_score": 30.3
+  },
+  {
+    "id": "vianli_uit_Adver_1775_4_21_09",
+    "sentence1": "Tàu ngầm Kazan đã hoàn tất cuộc thử nghiệm cấp nhà nước trên Biển Trắng hồi cuối năm ngoái, phóng thành công các tên lửa hành trình Kalibr và tên lửa diệt hạm siêu thanh Oniks.",
+    "sentence2": "Tàu ngầm Kazan mang được tên lửa diệt hạm siêu thanh Oniks nhưng chưa mang được tên lửa hành trình Kalibr.",
+    "label": 0,
+    "type": "vianli__contra_neg",
+    "source": "ViANLI",
+    "jac_score": 34.21
+  },
+  {
+    "id": "vianli_uit_Adver_1892_1_21_10",
+    "sentence1": "UBND tỉnh Bình Định và báo VnExpress thống nhất lùi ngày tổ chức giải chạy từ 6/6 sang 4/7 để đảm bảo an toàn cho vận động viên trước diễn biến của Covid-19.",
+    "sentence2": "Giải chạy bị hoãn một tháng vì không an toàn.",
+    "label": 0,
+    "type": "vianli__contra_neg",
+    "source": "ViANLI",
+    "jac_score": 9.76
+  },
+  {
+    "id": "vianli_uit_Adver_147_4_21_01",
+    "sentence1": "\"Các sự kiện diễn ra năm 2020 đã hoàn toàn thay đổi cách chúng ta làm việc khi yếu tố địa điểm và thời gian không còn mang tính ràng buộc.",
+    "sentence2": "Trước khi những sự kiện năm 2020 diễn ra, yếu tố địa điểm và thời gian cũng không mang tính ràng buộc như hiện tại.",
+    "label": 0,
+    "type": "vianli__contra_neg",
+    "source": "ViANLI",
+    "jac_score": 51.35
+  },
+  {
+    "id": "vianli_uit_Adver_1630_4_21_09",
+    "sentence1": "Nếu Đại hội đồng LHQ không thể đạt đồng thuận về dự thảo nghị quyết, nó sẽ được đưa ra biểu quyết tại phiên họp toàn thể diễn ra vào ngày 18/5.",
+    "sentence2": "Nếu thất bại thông qua tại phiên họp toàn thể diễn ra vào ngày 18/5 thì dự thảo nghị quyết vẫn tiếp tục thực hiện.",
+    "label": 0,
+    "type": "vianli__contra_neg",
+    "source": "ViANLI",
+    "jac_score": 41.03
+  },
+  {
+    "id": "vianli_uit_Adver_2489_4_21_13",
+    "sentence1": "Chính vì vậy, \"Run for Pride\" ra đời nhằm thể hiện sự ủng hộ với cộng đồng LGBT, hưởng ứng phát triển một xã hội văn minh, hiện đại, tôn trọng sự khác biệt.",
+    "sentence2": "\"Run for Pride\" không chỉ dành mỗi cộng đồng LGBT.",
+    "label": 0,
+    "type": "vianli__contra_neg",
+    "source": "ViANLI",
+    "jac_score": 16.67
+  },
+  {
+    "id": "vianli_uit_Adver_116_3_21_01",
+    "sentence1": "Hình ảnh được chia sẻ cho thấy mặt trên của máy dường như bị thổi tung do lực từ phía trong, để lại nhiều mảnh nhựa và kim loại vương vãi trên sàn.",
+    "sentence2": "Ảnh hưởng từ sức công phá của các bộ phận bên trong, nhưng máy không bị ảnh hưởng gì.",
+    "label": 0,
+    "type": "vianli__contra_neg",
+    "source": "ViANLI",
+    "jac_score": 13.95
+  },
+  {
+    "id": "vianli_uit_Adver_2004_4_21_11",
+    "sentence1": "Hà Nội cũng yêu cầu các tổ chức, cá nhân không mời người nước ngoài vào Việt Nam hoạt động tín ngưỡng, tôn giáo, nhất là những người đến hoặc đi qua vùng dịch; không cử chức sắc đi nước ngoài hoạt động tín ngưỡng, tôn giáo cho đến khi có thông báo được phép.",
+    "sentence2": "Mọi người được yêu cầu hạn chế xuất nhập cảnh bởi ông Hà Nội để có thể phòng chống dịch.",
+    "label": 0,
+    "type": "vianli__contra_neg",
+    "source": "ViANLI",
+    "jac_score": 14.81
+  },
+  {
+    "id": "vianli_uit_Adver_2204_2_21_12",
+    "sentence1": "Hiện Toyota không hé lộ bất cứ thông tin gì về sản phẩm mới dành cho thị trường Mỹ, ngoài ngày ra mắt kèm video ngắn cho thấy một số đường nét của chiếc crossover.",
+    "sentence2": "Thời gian buổi giới thiệu sản phẩm chưa được quyết định cụ thể.",
+    "label": 0,
+    "type": "vianli__contra_neg",
+    "source": "ViANLI",
+    "jac_score": 4.44
+  },
+  {
+    "id": "vianli_uit_Adver_959_5_21_05",
+    "sentence1": "\"Điều này có tầm quan trọng sống còn đối với toàn bộ cơ sở khách hàng của LeoLabs, bao gồm các nhà khai thác vệ tinh, cơ quan quản lý không gian, công ty bảo hiểm và cộng đồng khoa học\", Dan Ceperley, nhà sáng lập kiêm Giám đốc điều hành LeoLabs, cho biết.",
+    "sentence2": "LeoLabs có ít hơn bốn nhóm khách hàng.",
+    "label": 0,
+    "type": "vianli__contra_neg",
+    "source": "ViANLI",
+    "jac_score": 7.55
+  },
+  {
+    "id": "vianli_uit_Adver_2580_1_21_13",
+    "sentence1": "Vòng tay làm từ đá quý không chỉ giúp người đeo thể hiện cá tính mà còn mang ý nghĩa phong thủy và có tác dụng ít nhiều đối với sức khỏe.",
+    "sentence2": "Cách để mọi người phòng ngừa bệnh tật là đeo vòng tay làm từ đá quý.",
+    "label": 0,
+    "type": "vianli__contra_neg",
+    "source": "ViANLI",
+    "jac_score": 20.0
+  },
+  {
+    "id": "vianli_uit_Adver_2004_5_21_11",
+    "sentence1": "Cùng ngày 28/5, Chủ tịch UBND TP Hà Nội Chu Ngọc Anh đã bổ sung một số biện pháp phòng chống dịch như khuyến khích các đơn vị tổ chức cho cán bộ, nhân viên làm việc luân phiên (trừ lực lượng vũ trang, y tế) nhưng không để đình trệ công việc.",
+    "sentence2": "Chủ tịch UBND TP Hà Nội và bà Chu Ngọc Anh đã thêm vài biện pháp để có thể phòng dịch tốt hơn.",
+    "label": 0,
+    "type": "vianli__contra_neg",
+    "source": "ViANLI",
+    "jac_score": 24.59
+  },
+  {
+    "id": "vianli_uit_Adver_2031_4_21_11",
+    "sentence1": "Trong khi đó, 4 người Trung Quốc bị bỏ lại chốt kiểm dịch, không có giấy tờ tùy thân, gồm: Yang Jie, 31 tuổi; Zhai Jiang, 32 tuổi; Wang Kang, 32 tuổi; Wang Giang, 31 tuổi.",
+    "sentence2": "Yang Jie, 31 tuổi; Zhai Jiang, 32 tuổi; Wang Kang, 32 tuổi; Wang Giang, 31 tuổi là 4 người bị bắt phải kiểm tra thông tin chi tiết vì lý lịch không rõ ràng.",
+    "label": 0,
+    "type": "vianli__contra_neg",
+    "source": "ViANLI",
+    "jac_score": 34.88
+  },
+  {
+    "id": "vianli_uit_Adver_18_4_21_01",
+    "sentence1": "Foxconn từ chối bình luận về sản lượng bị cắt giảm và số lượng chi tiết công nhân mắc Covid-19.",
+    "sentence2": "Foxconn từ chối việc họ sẽ không đồng ý cung cấp thông tin về những vấn đề nóng sốt hiện nay tại công ty.",
+    "label": 0,
+    "type": "vianli__contra_neg",
+    "source": "ViANLI",
+    "jac_score": 12.82
+  },
+  {
+    "id": "vianli_uit_Adver_1273_2_21_07",
+    "sentence1": "Tài xế 33 tuổi lái Ferrari, chở vợ có thai, chạy trên đường Dương Bá Trạc, quận 8, tối 9/5.",
+    "sentence2": "Hai vợ chồng lái chiếc Ferrari chưa từng biết đến thành phố Hồ Chí Minh.",
+    "label": 0,
+    "type": "vianli__contra_neg",
+    "source": "ViANLI",
+    "jac_score": 9.09
+  },
+  {
+    "id": "vianli_uit_Adver_1822_1_21_10",
+    "sentence1": "Lionel Messi và đồng đội sẽ không được nhận thưởng 10 triệu USD đoạt Cup Nhà Vua Tây Ban Nha, nếu không đoạt La Liga mùa này.",
+    "sentence2": "La Liga là giải Bóng đá Vô địch Quốc gia Bồ Đào Nha.",
+    "label": 0,
+    "type": "vianli__contra_neg",
+    "source": "ViANLI",
+    "jac_score": 8.57
+  },
+  {
+    "id": "vianli_uit_Adver_308_5_21_02",
+    "sentence1": "Năm 2021, hãng khôi phục và mở mới thêm 13 đường bay, nâng tổng số đường bay nội địa lên 60, nhiều nhất trong các hãng hàng không nội địa.",
+    "sentence2": "Năm 2021, với 13 đường bay mới hoàn toàn đã giúp cho hãng vươn lên vị trí nhiều đường bay nội địa nhất trong các hãng hàng không nội đại.",
+    "label": 0,
+    "type": "vianli__contra_neg",
+    "source": "ViANLI",
+    "jac_score": 45.71
+  },
+  {
+    "id": "vianli_uit_Adver_73_3_21_01",
+    "sentence1": "Tuy nhiên, Elon Musk cho biết dịch vụ internet vệ tinh của SpaceX sẽ \"hoàn toàn di động\" vào cuối năm nay.",
+    "sentence2": "SpaceX chưa nghiên cứu về dịch vụ internet vệ tinh.",
+    "label": 0,
+    "type": "vianli__contra_neg",
+    "source": "ViANLI",
+    "jac_score": 23.08
+  },
+  {
+    "id": "vianli_uit_Adver_1837_4_21_10",
+    "sentence1": "Sau chiến thắng quan trọng trên sân Old Trafford, Liverpool nhảy lên thứ năm Ngoại hạng Anh.",
+    "sentence2": "Từ đầu mùa giải đến giờ, Liverpool chưa thắng trận nào.",
+    "label": 0,
+    "type": "vianli__contra_neg",
+    "source": "ViANLI",
+    "jac_score": 7.69
+  },
+  {
+    "id": "vianli_uit_Adver_206_4_21_02",
+    "sentence1": "\"Không kiểm dịch\" là thay đổi quan trọng trong chính sách mở cửa mới của Thái Lan.",
+    "sentence2": "Thái Lan nổi bật với chích sách không khai báo y tế.",
+    "label": 0,
+    "type": "vianli__contra_neg",
+    "source": "ViANLI",
+    "jac_score": 16.0
+  },
+  {
+    "id": "vianli_uit_Adver_197_1_21_01",
+    "sentence1": "Các nguyên đơn kiện Google vì thu thập dữ liệu cá nhân ngay cả khi người dùng sử dụng chế độ ẩn danh.",
+    "sentence2": "Người dùng tin rằng khi người dùng sử dụng google để tìm kiếm thông tin ở chế độ ẩn danh thì thông tin của họ không bị đánh cắp.",
+    "label": 0,
+    "type": "vianli__contra_neg",
+    "source": "ViANLI",
+    "jac_score": 27.03
+  },
+  {
+    "id": "vianli_uit_Adver_847_2_21_05",
+    "sentence1": "Nhằm giải quyết nhu cầu về cơ sở hạ tầng ngày càng tăng tại các thành phố lớn trong khi chống lại sự suy giảm không gian xanh và tác động của ngành xây dựng đối với môi trường, một nhóm kiến trúc sư từ công ty thiết kế Guess Line Architects của Ukraina đã đề xuất một ý tưởng đầy táo bạo về việc sử dụng 100% thực vật sống để dựng nhà chọc trời, có thể dùng làm văn phòng hoặc nhà ở.",
+    "sentence2": "Việc phát triển ngành xây dựng ồ ạt giúp bảo vệ môi trường.",
+    "label": 0,
+    "type": "vianli__contra_neg",
+    "source": "ViANLI",
+    "jac_score": 6.9
+  },
+  {
+    "id": "vianli_uit_Adver_753_4_21_04",
+    "sentence1": "Trong lĩnh vực sân khấu, Cheon Jeong Ha từng được đề cử Nữ diễn viên sân khấu được yêu thích nhất tại Giải thưởng nghệ thuật Baeksang.",
+    "sentence2": "Mặc dù Cheon Jeong Ha được đề cử Nữ diễn viên sân khấu được yêu thích nhất tại Giải thưởng nghệ thuật Baeksang, nhưng cô chưa bao giờ tham gia vào các vở diễn nào trên sân sân khấu.",
+    "label": 0,
+    "type": "vianli__contra_neg",
+    "source": "ViANLI",
+    "jac_score": 52.63
+  },
+  {
+    "id": "vianli_uit_Adver_654_4_21_04",
+    "sentence1": "Tiến sĩ Ramani Durvasula đánh giá cao việc Kendall Jenner chia sẻ câu chuyện, bởi nó giúp những người đang chiến đấu với bệnh trầm cảm cảm thấy không cô độc.",
+    "sentence2": "Người mẫu vì có cường độ luyện tập để giữ dáng nên gặp nhiều chứng bệnh.",
+    "label": 0,
+    "type": "vianli__contra_neg",
+    "source": "ViANLI",
+    "jac_score": 4.55
+  },
+  {
+    "id": "vianli_uit_Adver_582_2_21_03",
+    "sentence1": "Ngày 16/3, Sở Giáo dục và Đào tạo Hà Nội cho biết trong 5 trường trên, có 2 trường không có hồ sơ xác định chỉ tiêu là THPT Đại Việt và Global, một trường chưa được cấp phép hoạt động là Phổ thông Phú Bình, một trường chưa được cấp phép chuyển địa điểm hoạt động là THPT Nguyễn Văn Huyên và một trường xin dừng tuyển sinh là THPT Đặng Thai Mai - Sóc Sơn.",
+    "sentence2": "Trường tư lập phải có thông tin chi tiết số lượng về các học sinh tham gia thi tuyển sinh.",
+    "label": 0,
+    "type": "vianli__contra_neg",
+    "source": "ViANLI",
+    "jac_score": 7.04
+  },
+  {
+    "id": "vianli_uit_Adver_1016_4_21_06",
+    "sentence1": "Năm 2020, Việt Nam tiếp tục trong nhóm 10 nước nhận kiều hối lớn nhất và xếp thứ ba trong khu vực Đông Á - Thái Bình Dương, sau Trung Quốc và Philippines.",
+    "sentence2": "Mặc dù Việt Nam xếp thứ 10 trong khu vực Đông Á - Thái Bình Dương về kiều hối, nhưng thực tế nền kinh tế nước này đã không nhận được sự hỗ trợ đáng kể từ kiều hối.",
+    "label": 0,
+    "type": "vianli__contra_neg",
+    "source": "ViANLI",
+    "jac_score": 35.42
+  },
+  {
+    "id": "vianli_uit_Adver_2152_2_21_11",
+    "sentence1": "Chiều 17/5, số găng tay bẩn này được Chi cục Hải quan cửa khẩu cảng Sài Gòn khu vực 1 (Cục Hải quan TP HCM) phát hiện trong container do Công ty TNHH VHC Global, quận Bình Thạnh, nhập khẩu thông qua cảng Cát Lái (TP Thủ Đức).",
+    "sentence2": "Kiểm thì kiểm, công ty TNHH VHC Global nhập khẩu hàng không ngán bố con thằng nào hết.",
+    "label": 0,
+    "type": "vianli__contra_neg",
+    "source": "ViANLI",
+    "jac_score": 13.21
+  },
+  {
+    "id": "vianli_uit_Adver_1896_4_21_10",
+    "sentence1": "Nhưng với những ai từng biết đến bức tâm thư của Đặng Văn Lâm năm 2015, sẽ có lý do để đặt niềm tin vào lựa chọn của HLV Park.",
+    "sentence2": "Đặng Văn Lâm không chỉ là thủ môn giỏi mà còn là nhà văn hay khi có những bài chia sẻ ý nghĩa.",
+    "label": 0,
+    "type": "vianli__contra_neg",
+    "source": "ViANLI",
+    "jac_score": 11.11
+  },
+  {
+    "id": "vianli_uit_Adver_2481_1_21_13",
+    "sentence1": "Khảo sát do tổ chức OnePoll tiến hành cho thấy, cứ 10 người Mỹ, có 4 người không thích trở lại tuổi 20, tuy nhiên đa số sẽ chọn mốc 36 tuổi để trở về.",
+    "sentence2": "Người Mỹ không chấp nhận việc quay trở về thời tuổi trẻ.",
+    "label": 0,
+    "type": "vianli__contra_neg",
+    "source": "ViANLI",
+    "jac_score": 15.79
+  },
+  {
+    "id": "vianli_uit_Adver_1467_2_21_08",
+    "sentence1": "Trước đó 2 ngày, sau khi ăn thịt gà, người bệnh thường xuyên xuất hiện cơn đau vùng thượng vị nhưng không biết nguyên nhân.",
+    "sentence2": "Cơn đau vùng thượng vị do sau khi ăn đã hoạt động mạnh.",
+    "label": 0,
+    "type": "vianli__contra_neg",
+    "source": "ViANLI",
+    "jac_score": 26.67
+  },
+  {
+    "id": "vianli_uit_Adver_130_2_21_01",
+    "sentence1": "Tình trạng thiếu linh kiện điện tử kéo dài khiến Foxconn - công ty chịu trách nghiệm sản xuất chính cho Apple - bắt đầu bị ảnh hưởng.",
+    "sentence2": "Foxconn là công ty thuê Apple chịu trách nhiệm sản xuất cho các linh kiện điện tử.",
+    "label": 0,
+    "type": "vianli__contra_neg",
+    "source": "ViANLI",
+    "jac_score": 43.33
+  },
+  {
+    "id": "vianli_uit_Adver_568_5_21_03",
+    "sentence1": "Bí thư thứ nhất Trung ương Đoàn Nguyễn Anh Tuấn bày tỏ mong muốn mỗi cán bộ được trao giải thưởng Lý Tự Trọng tiếp tục lan toả tinh thần trách nhiệm, tính gương mẫu, nói đi đôi với làm và trở thành động lực để đội ngũ cán bộ Đoàn không ngừng phấn đấu, trưởng thành.",
+    "sentence2": "Bí thư thứ nhất Trung ương có tên Đoàn Nguyễn Anh Tuấn.",
+    "label": 0,
+    "type": "vianli__contra_neg",
+    "source": "ViANLI",
+    "jac_score": 18.18
+  },
+  {
+    "id": "vianli_uit_Adver_1551_1_21_08",
+    "sentence1": "Tôi được chẩn đoán vô sinh, đang thực hiện quá trình thụ tinh trong ống nghiệm nhưng 4 lần lấy trứng vẫn không có trứng. Tôi có nên tiếp tục không? (Lan, Cầu Giấy)",
+    "sentence2": "Do đang thực hiện quá trình thụ tinh trong ống nghiệm nhưng 4 lần lấy trứng vẫn không có trứng nên tôi được chẩn đoán vô sinh.",
+    "label": 0,
+    "type": "vianli__contra_neg",
+    "source": "ViANLI",
+    "jac_score": 80.65
+  },
+  {
+    "id": "vianli_uit_Adver_811_3_21_05",
+    "sentence1": "Tuy nhiên, chỉ vài phút sau khi phóng, trục trặc xảy ra khiến hai vệ tinh thương mại này không thể bay tới quỹ đạo.",
+    "sentence2": "Các nhà khoa học đã tính toán trên đường bay lên quỹ đạo, hai vệ tinh thương mai này sẽ không gặp bất kì trục trặc nào xảy ra.",
+    "label": 0,
+    "type": "vianli__contra_neg",
+    "source": "ViANLI",
+    "jac_score": 31.71
+  },
+  {
+    "id": "vianli_uit_Adver_1825_1_21_10",
+    "sentence1": "HLV Antonio Conte từng không nghĩ Inter có thể nhanh chóng vượt qua Juventus trong hành trình đoạt scudetto mùa này.",
+    "sentence2": "Juventus vượt qua Inter một cách nhanh chóng trong quá trình chạm tay tới chức vô địch scudetto.",
+    "label": 0,
+    "type": "vianli__contra_neg",
+    "source": "ViANLI",
+    "jac_score": 30.0
+  },
+  {
+    "id": "vianli_uit_Adver_2573_3_21_13",
+    "sentence1": "Ngoài ra, người tiêu dùng còn có cơ hội nhận quà tặng là máy ép trái cây Elmich JEE-1853 trị giá 3,59 triệu đồng cho đơn hàng Elmich từ 5 triệu đồng; bộ nồi inox 3 lớp đáy liền Elmich Trimax classic 2105OL size 16 cm - 20 cm - 24 cm trị giá 2,25 triệu đồng cho đơn hàng Elmich từ 3 triệu đồng.",
+    "sentence2": "Khách hàng chỉ có thể nhận một món quà tặng duy nhất từ Elmich cho mỗi đơn hàng, không phụ thuộc vào giá trị đơn hàng.",
+    "label": 0,
+    "type": "vianli__contra_neg",
+    "source": "ViANLI",
+    "jac_score": 18.64
+  },
+  {
+    "id": "vianli_uit_Adver_126_3_21_01",
+    "sentence1": "Lần này, theo Korea Times, LG đã quyết định ngừng hoạt động bộ phận điện thoại thông minh.",
+    "sentence2": "Theo Korea Times, LG đã quyết định ngừng mọi hoạt động kinh doanh thiết bị điện tử.",
+    "label": 0,
+    "type": "vianli__contra_neg",
+    "source": "ViANLI",
+    "jac_score": 45.83
+  },
+  {
+    "id": "vianli_uit_Adver_1696_1_21_09",
+    "sentence1": "Vlogger ẩm thực ở tỉnh Hải Nam bị bắt sau khi đăng video ăn ốc hoàng hậu, loại động vật được bảo vệ cấp quốc gia của Trung Quốc.",
+    "sentence2": "Ăn ốc hoàng hậu là hành vi không vi phạm pháp luật.",
+    "label": 0,
+    "type": "vianli__contra_neg",
+    "source": "ViANLI",
+    "jac_score": 11.43
+  },
+  {
+    "id": "vianli_uit_Adver_842_5_21_05",
+    "sentence1": "Trong quá trình khai quật, nhóm nghiên cứu đã tìm thấy nhiều đồ gốm và vàng mã, dành riêng cho các vị thần Ai Cập, cùng với bình thạch cao chứa xương người và xương động vật.",
+    "sentence2": "Động vật và người không chôn cùng nhau.",
+    "label": 0,
+    "type": "vianli__contra_neg",
+    "source": "ViANLI",
+    "jac_score": 13.16
+  },
+  {
+    "id": "vianli_uit_Adver_342_3_21_02",
+    "sentence1": "\"Nguyên tắc của tôi là không bao giờ chạm tay hoặc đưa miệng, mặt gần cửa sổ, và điều đó giúp tôi không bị ốm\", Linda nói.",
+    "sentence2": "Linda nói rằng: \"Việc tôi chạm tay vào cửa sổ giúp tôi không bị ốm.\"",
+    "label": 0,
+    "type": "vianli__contra_neg",
+    "source": "ViANLI",
+    "jac_score": 39.29
+  },
+  {
+    "id": "vianli_uit_Adver_217_5_21_02",
+    "sentence1": "Bún bò ở quán có sợi bún to, giò heo ninh vẫn giữ độ dai.",
+    "sentence2": "Quán bún với đặc điểm sợi bún không lớn và giò heo được chủ quán nấu kỹ để thịt được mềm nhừ.",
+    "label": 0,
+    "type": "vianli__contra_neg",
+    "source": "ViANLI",
+    "jac_score": 17.86
+  },
+  {
+    "id": "vianli_uit_Adver_2188_3_21_11",
+    "sentence1": "Với những người đã đến Đà Nẵng từ 1/5 đến khi tình hình dịch bệnh ổn định, hiện chưa khai báo y tế thì các địa phương rà soát, lập danh sách bổ sung, yêu cầu giám sát tại nhà 21 ngày.",
+    "sentence2": "Đầu tháng 5 những người đã đến Đà Nẵng thì chẳng cần khai báo y tế.",
+    "label": 0,
+    "type": "vianli__contra_neg",
+    "source": "ViANLI",
+    "jac_score": 26.09
+  },
+  {
+    "id": "vianli_uit_Adver_973_2_21_05",
+    "sentence1": "Đoạn video được một nhóm quan sát cá voi ghi lại hôm 16/4 cho thấy con mòng biển tự do đi lại và bắt ký sinh trùng trên cơ thể của một con cá Mặt Trăng khổng lồ tại vùng biển ngoài khơi Dana Point ở bang California, phía tây nước Mỹ.",
+    "sentence2": "Giới quan sát cho biết chưa ghi nhận một cá thể cá Mặt Trăng nào xuất hiện ở vùng phía tây nước Mỹ.",
+    "label": 0,
+    "type": "vianli__contra_neg",
+    "source": "ViANLI",
+    "jac_score": 27.27
+  },
+  {
+    "id": "vianli_uit_Adver_20_2_21_01",
+    "sentence1": "Theo giả thuyết này, những \"bức xạ 5G\" từ trạm viễn thông đã khiến không khí trở nên độc hại, gây nên tình trạng khó thở và khiến nhiều người chết dần.",
+    "sentence2": "Theo giả thuyết, không khí trở nên ô nhiễm là do sóng điện từ.",
+    "label": 0,
+    "type": "vianli__contra_neg",
+    "source": "ViANLI",
+    "jac_score": 22.22
+  },
+  {
+    "id": "vianli_uit_Adver_1551_5_21_08",
+    "sentence1": "Chị nói đã trải qua 4 lần lấy trứng, như vậy có thể hiểu là chị đã trải qua 4 lần kích trứng mà nang trứng không phát triển, hoặc có nang trứng phát triển nhưng nang rỗng nên chọc hút không có trứng, hoặc trứng rụng sớm trước khi chọc hút... Tất cả tình huống đều có thể xảy ra với trường hợp dự trữ buồng trứng suy giảm.",
+    "sentence2": "Chị trải qua 4 lần kích trứng chỉ có 1 lần thành công.",
+    "label": 0,
+    "type": "vianli__contra_neg",
+    "source": "ViANLI",
+    "jac_score": 16.0
+  },
+  {
+    "id": "vianli_uit_Adver_349_5_21_02",
+    "sentence1": "Dù vậy, Tang cho biết anh không chấp nhận điều này.",
+    "sentence2": "Điều đó không khó để Tang chấp nhận.",
+    "label": 0,
+    "type": "vianli__contra_neg",
+    "source": "ViANLI",
+    "jac_score": 35.71
+  },
+  {
+    "id": "vianli_uit_Adver_953_5_21_05",
+    "sentence1": "Tiến sĩ Jeff Boehm từ MMC giải thích thêm, tình trạng thiếu thức ăn có thể liên quan đến biến đổi khí hậu.",
+    "sentence2": "Biến đổi khí hậu là nguyên nhân duy nhất dẫn đến tình trạng không đủ thực phẩm.",
+    "label": 0,
+    "type": "vianli__contra_neg",
+    "source": "ViANLI",
+    "jac_score": 21.21
+  },
+  {
+    "id": "vianli_uit_Adver_249_1_21_02",
+    "sentence1": "Nhằm đảm bảo an toàn cho hành khách dịp nghỉ lễ 30/4 và 1/5, ngành hàng không đã thực hiện nghiêm các quy định phòng chống dịch.",
+    "sentence2": "Dịch bệnh đã lan rộng và trở nên nghiêm trọng nhưng trong dịp lễ này ngành hàng không đã chưa thực hiện nghiêm túc chính sách kiểm dịch.",
+    "label": 0,
+    "type": "vianli__contra_neg",
+    "source": "ViANLI",
+    "jac_score": 25.58
+  },
+  {
+    "id": "vianli_uit_Adver_1764_3_21_04",
+    "sentence1": "Sau bản hợp đồng, phía Hoa Sách đề nghị Trương Nhược Quân đóng phim nhưng anh từ chối.",
+    "sentence2": "Trương Nhược Quân đã đắn đo chưa đưa ra quyết định có nên tham gia đóng phim sau khi nhận được đề nghị từ Hoa Sách hay không..",
+    "label": 0,
+    "type": "vianli__contra_neg",
+    "source": "ViANLI",
+    "jac_score": 31.43
+  },
+  {
+    "id": "vianli_uit_Adver_1565_4_21_08",
+    "sentence1": "Bác sĩ khuyến cáo, sinh con tại nhà không có sự trợ giúp y tế có nguy cơ xảy ra nhiều biến chứng như vỡ tử cung, thai nhi bị ngạt và tử vong.",
+    "sentence2": "Bác sĩ khuyên không nên dùng sự trợ giúp y tế khi sinh em bé.",
+    "label": 0,
+    "type": "vianli__contra_neg",
+    "source": "ViANLI",
+    "jac_score": 23.68
+  },
+  {
+    "id": "vianli_uit_Adver_2320_1_21_12",
+    "sentence1": "Ắc quy dành cho xe máy, xe đạp điện của V-On sử dụng tấm phân cách AGM, điện trở trong thấp, công nghệ kết nối trực tiếp dòng không đổi.",
+    "sentence2": "Ắc quy dành cho xe máy, xe đạp điện của V-On chỉ chấp nhận kết nối trực tiếp với dòng điện AC.",
+    "label": 0,
+    "type": "vianli__contra_neg",
+    "source": "ViANLI",
+    "jac_score": 47.06
+  },
+  {
+    "id": "vianli_uit_Adver_1662_1_21_09",
+    "sentence1": "Người phụ nữ tên Gie Mcyen gây xôn xao khi bỗng nhiên nói giọng Ireland sau ca phẫu thuật cắt amidan và không thể nào nói lại ngữ điệu cũ.",
+    "sentence2": "Cắt amidan sẽ giúp bạn biết nói giọng Ireland.",
+    "label": 0,
+    "type": "vianli__contra_neg",
+    "source": "ViANLI",
+    "jac_score": 15.15
+  },
+  {
+    "id": "vianli_uit_Adver_126_1_21_01",
+    "sentence1": "Truyền thông Hàn Quốc khẳng định LG đã đóng cửa mảng kinh doanh smartphone và chuyển nhân viên sang các bộ phận khác trong công ty.",
+    "sentence2": "LG chuyển toàn bộ nhân viên sang bộ phân khác của Samsung sau khi ngừng kinh doanh mảng điện thoại di động.",
+    "label": 0,
+    "type": "vianli__contra_neg",
+    "source": "ViANLI",
+    "jac_score": 27.03
+  },
+  {
+    "id": "vianli_uit_Adver_874_5_21_05",
+    "sentence1": "\"Ở thời điểm chụp ảnh, tầng lõi tên lửa cách kính viễn vọng khoảng 700 km, trong khi Mặt Trời chỉ dưới đường chân trời vài độ, vì vậy bầu trời đặc biệt sáng.",
+    "sentence2": "Mặc dù có sự gần gũi giữa tầng lõi tên lửa và kính viễn vọng, khoảng cách chỉ 700 km, nhưng ánh sáng không đủ mạnh để tạo ra bầu trời sáng, điều này cho thấy nguồn sáng chính không phải là Mặt Trời mà có thể đến từ một nguồn khác chưa được xác định.",
+    "label": 0,
+    "type": "vianli__contra_neg",
+    "source": "ViANLI",
+    "jac_score": 24.24
+  },
+  {
+    "id": "vianli_uit_Adver_940_4_21_05",
+    "sentence1": "\"Người nhảy múa này là nam do không có phần ngực rõ ràng và anh ta đang ở trạng thái xuất thần\", tiến sĩ Andrey Borodovsky, nhà khoa học duy nhất được quan sát trực tiếp bức tượng, giải thích.",
+    "sentence2": "Người nhảy múa này là man, mặc dù không có phần ngực rõ ràng, nhưng dựa trên sự xuất thần, có thể đây là tượng của một nữ thần.",
+    "label": 0,
+    "type": "vianli__contra_neg",
+    "source": "ViANLI",
+    "jac_score": 26.92
+  },
+  {
+    "id": "vianli_uit_Adver_2583_1_21_13",
+    "sentence1": "Máy làm mát vừa có chức năng tạo gió vừa làm giảm nhiệt độ không khí bằng hơi nước giúp người dùng có cảm giác dễ chịu hơn trong những ngày nắng nóng.",
+    "sentence2": "Thiết bị sử dụng hơi nước để tạo ra gió.",
+    "label": 0,
+    "type": "vianli__contra_neg",
+    "source": "ViANLI",
+    "jac_score": 11.11
+  },
+  {
+    "id": "vianli_uit_Adver_953_4_21_05",
+    "sentence1": "Nguyên nhân gây ra cái chết của cá voi vây vẫn chưa được hiểu rõ.",
+    "sentence2": "Cái chết của cá voi có thể từ nhiều nguyên nhân nhưng mọi việc đã được điều tra và công bố cho mọi người biết.",
+    "label": 0,
+    "type": "vianli__contra_neg",
+    "source": "ViANLI",
+    "jac_score": 25.81
+  },
+  {
+    "id": "vianli_uit_Adver_2186_5_21_11",
+    "sentence1": "7h30 ngày 9/5, bệnh nhân đi chợ Cầu Hai mua thực phẩm.",
+    "sentence2": "Có nhiều người chính kiến bệnh nhân vẫn khỏe mạnh đi mua sắm bình thường nên đã không tin vào thông báo từ chính quyền.",
+    "label": 0,
+    "type": "vianli__contra_neg",
+    "source": "ViANLI",
+    "jac_score": 12.12
+  },
+  {
+    "id": "vianli_uit_Adver_1031_5_21_06",
+    "sentence1": "\"Doanh số tháng 4 dự kiến được giảm một cách tuần tự, nhưng không đến mức mạnh thế này.",
+    "sentence2": "Tình hình giảm doanh số đã được dự đoán vào tháng 4.",
+    "label": 0,
+    "type": "vianli__contra_neg",
+    "source": "ViANLI",
+    "jac_score": 29.17
+  },
+  {
+    "id": "vianli_uit_Adver_2311_2_21_12",
+    "sentence1": "Không chỉ mua nhiên liệu, hàng tạp hóa, quần áo, mà nhiều món đồ khác cũng có thể được thanh toán qua điện thoại di động.",
+    "sentence2": "Người dùng chỉ có thể dùng điện thoại di động để thanh toán online.",
+    "label": 0,
+    "type": "vianli__contra_neg",
+    "source": "ViANLI",
+    "jac_score": 30.0
+  },
+  {
+    "id": "vianli_uit_Adver_373_5_21_02",
+    "sentence1": "Năm 2021, ngành du lịch tỉnh kỳ vọng thu hút 4 triệu lượt khách, mang về doanh thu ước đạt 5.200 tỷ đồng.",
+    "sentence2": "Năm tiếp theo của 2021, ngành du lịch tỉnh kỳ vọng thu hút 4 triệu lượt khách, mang về doanh thu ước đạt 5.200 tỷ đồng.",
+    "label": 0,
+    "type": "vianli__contra_other",
+    "source": "ViANLI",
+    "jac_score": 88.46
+  },
+  {
+    "id": "vianli_uit_Adver_228_3_21_02",
+    "sentence1": "Phuket là điểm đến đầu tiên dỡ bỏ các yêu cầu kiểm dịch với khách du lịch quốc tế từ 1/7, theo chương trình \"Phuket Sandbox\" (Hộp cát Phuket).",
+    "sentence2": "Phuket Sandbox là điểm đến đầu tiên dỡ bỏ các yêu cầu kiểm dịch với khách du lịch quốc tế từ 1/7.",
+    "label": 0,
+    "type": "vianli__contra_other",
+    "source": "ViANLI",
+    "jac_score": 82.14
+  },
+  {
+    "id": "vianli_uit_Adver_176_3_21_01",
+    "sentence1": "\"Tôi chỉ được phép chọn mua máy kèm thêm một tay cầm và 3 đĩa game.",
+    "sentence2": "Tôi chỉ được phép chọn mua máy kèm thêm một tay cầm và 3 đĩa game nên được giảm một nửa giá.",
+    "label": 0,
+    "type": "vianli__contra_other",
+    "source": "ViANLI",
+    "jac_score": 80.0
+  },
+  {
+    "id": "vianli_uit_Adver_1655_3_21_09",
+    "sentence1": "Tuy nhiên Esperanza Hernandez, một nhân viên tại cửa hàng, cho biết một ngày trước đó đã có một phụ nữ đến và trình bày mình là chủ nhân của giải thưởng 26 triệu USD, nhưng đã bỏ quên tấm vé trong túi quần, khiến nó tan nát sau khi giặt.",
+    "sentence2": "Nhân viên tại cửa hàng quên việc có một người phụ nữ đến và trình bày mình là chủ nhân của giải thưởng 26 triệu USD, nhưng đã bỏ quên tấm vé trong túi quần, khiến nó tan nát sau khi giặt.",
+    "label": 0,
+    "type": "vianli__contra_other",
+    "source": "ViANLI",
+    "jac_score": 77.55
+  },
+  {
+    "id": "vianli_uit_Adver_531_4_21_03",
+    "sentence1": "Phụ huynh, học sinh có thể xem thông tin tất cả trường bằng cách nhập tên hoặc mã trường vào ô tìm kiếm.",
+    "sentence2": "Khi nhập tên hoặc mã một trường vào ô tìm kiếm, phụ huynh và học sinh có thể xem thông tin tất cả các trường.",
+    "label": 0,
+    "type": "vianli__contra_other",
+    "source": "ViANLI",
+    "jac_score": 76.92
+  },
+  {
+    "id": "vianli_uit_Adver_1573_1_21_08",
+    "sentence1": "Kỹ thuật viên Phòng chỉ đạo chương trình của Bệnh viện Phổi Trung ương, nam, 35 tuổi, xét nghiệm dương tính nCoV bằng kỹ thuật Gene Expert.",
+    "sentence2": "Kỹ thuật viên Phòng chỉ đạo chương trình của Bệnh viện Phổi Trung ương, nam, sinh năm 1999, 35 tuổi, xét nghiệm dương tính nCoV bằng kỹ thuật Gene Expert trong ngày 12/05/2024.",
+    "label": 0,
+    "type": "vianli__contra_other",
+    "source": "ViANLI",
+    "jac_score": 75.76
+  },
+  {
+    "id": "vianli_uit_Adver_2542_5_21_13",
+    "sentence1": "Để đóng góp tiếng cười, bạn chỉ cần chia sẻ bức ảnh hoặc video có hình ảnh bạn cười (ảnh selfie hoặc ảnh chụp chung với bất kỳ ai) lên trang facebook cá nhân ở chế độ công khai kèm hashtag #1tiengcuoi #1hivong.",
+    "sentence2": "Để đóng góp tiếng cười, bạn chỉ cần chia sẻ bức ảnh hoặc video có hình ảnh bạn cười (ảnh selfie hoặc ảnh chụp chung với bất kỳ ai) lên trang facebook cá nhân.",
+    "label": 0,
+    "type": "vianli__contra_other",
+    "source": "ViANLI",
+    "jac_score": 75.68
+  },
+  {
+    "id": "vianli_uit_Adver_1101_4_21_06",
+    "sentence1": "Diện tích đất để xây dựng các loại nhà ở giai đoạn 2020-2025 khoảng 11.796 ha.",
+    "sentence2": "Các loại nhà ở giai đoạn 2020-2025 có diện tích khoảng 11.796 ha.",
+    "label": 0,
+    "type": "vianli__contra_other",
+    "source": "ViANLI",
+    "jac_score": 73.68
+  },
+  {
+    "id": "vianli_uit_Adver_2016_3_21_11",
+    "sentence1": "Lễ hội có bốn nghi thức: Tế lễ, hội chèo cạn, lễ rước trên biển và lễ tế tại miếu đường, mục đích là báo đáp công ơn của Nam Hải thần ngư, phù hộ mưa thuận gió hòa, mùa màng bội thu, đời sống của người dân an lành, hạnh phúc.",
+    "sentence2": "Lễ hội có bốn nghi thức: báo đáp công ơn của Nam Hải thần ngư, phù hộ mưa thuận gió hòa, mùa màng bội thu, đời sống của người dân an lành, hạnh phúc.",
+    "label": 0,
+    "type": "vianli__contra_other",
+    "source": "ViANLI",
+    "jac_score": 71.74
+  },
+  {
+    "id": "vianli_uit_Adver_2025_4_21_11",
+    "sentence1": "Ngoài ra, ngành văn hóa Thừa Thiên Huế đang nghiên cứu lập hồ sơ trình UNESCO ghi tên ẩm thực Huế vào danh mục Di sản văn hóa phi vật thể đại diện của nhân loại, ca Huế là di sản văn hóa phi vật thể.",
+    "sentence2": "Ẩm thực Huế đang được nghiên cứu lập hồ sơ trình UNESCO vào danh mục Di sản văn hóa vật thể đại diện của nhân loại.",
+    "label": 0,
+    "type": "vianli__contra_other",
+    "source": "ViANLI",
+    "jac_score": 69.44
+  },
+  {
+    "id": "vianli_uit_Adver_111_4_21_01",
+    "sentence1": "Do đó, Ngày Chuyển đổi số Việt Nam 2021 sẽ có 8 hội nghị về chuyển đổi số trong 8 lĩnh vực trọng điểm trên.",
+    "sentence2": "Ngày Chuyển đổi số Việt Nam lần thứ 2021 có 8 hội nghị về chuyển đổi số trong gần 10 lĩnh vực trọng điểm.",
+    "label": 0,
+    "type": "vianli__contra_other",
+    "source": "ViANLI",
+    "jac_score": 68.0
+  },
+  {
+    "id": "vianli_uit_Adver_313_5_21_02",
+    "sentence1": "Theo International Living, khoảng 200 người nước ngoài sống trên đảo, phần lớn ở Dương Đông, trung tâm Phú Quốc.",
+    "sentence2": "Khoảng 200 người nước ngoài sống ở Dương Đông, trung tâm Phú Quốc.",
+    "label": 0,
+    "type": "vianli__contra_other",
+    "source": "ViANLI",
+    "jac_score": 65.0
+  },
+  {
+    "id": "vianli_uit_Adver_2078_1_21_11",
+    "sentence1": "Phát hiện trường hợp nghi mắc Covid-19, chính quyền tạm thời phong tỏa tòa nhà Park 11, Park Hill, khu đô thị Times City (quận Hoàng Mai), để truy vết.",
+    "sentence2": "Khu đô thị Times City bị tạm thời phong tỏa để chính quyền truy vết trường hợp nghi mắc Covid-19.",
+    "label": 0,
+    "type": "vianli__contra_other",
+    "source": "ViANLI",
+    "jac_score": 64.52
+  },
+  {
+    "id": "vianli_uit_Adver_1012_2_21_06",
+    "sentence1": "CEO Nano Technologies Đặng Việt Dũng thông tin, số tiền này được huy động trong các vòng tiền hạt giống (pre-seed funding) và hạt giống (seed funding).",
+    "sentence2": "Số tiền này được trưởng phòng Nano Technologies Đặng Việt Dũng huy động chi cho vòng tiền hạt giống (pre-seed funding).",
+    "label": 0,
+    "type": "vianli__contra_other",
+    "source": "ViANLI",
+    "jac_score": 62.96
+  },
+  {
+    "id": "vianli_uit_Adver_1712_3_21_09",
+    "sentence1": "Trong video, lực lượng IRGCN di chuyển ở khoảng cách an toàn với nhóm tàu chiến Mỹ, trong đó có tàu tuần dương USS Monterey và tàu ngầm hạt nhân tấn công US S Georgia.",
+    "sentence2": "Lực lượng IRGCN di chuyển với tàu tuần dương USS Monterey và tàu ngầm hạt nhân tấn công US S Georgia.",
+    "label": 0,
+    "type": "vianli__contra_other",
+    "source": "ViANLI",
+    "jac_score": 62.5
+  },
+  {
+    "id": "vianli_uit_Adver_1143_3_21_06",
+    "sentence1": "Cụ thể, các khoản tiền để duy trì mức sống ổn định bao gồm các chi phí thuê nhà, thực phẩm, di chuyển và các tiện ích khác cho một người ở TP HCM khoảng 816 USD (khoảng 18,8 triệu đồng).",
+    "sentence2": "Chỉ cần 816USD(khoảng 18.8 triệu đồng) là một người có thể sống dư dả bao gồm các chi phí thuê nhà, thực phẩm, di chuyển và các tiện ích khác cho một người ở TP HCM.",
+    "label": 0,
+    "type": "vianli__contra_other",
+    "source": "ViANLI",
+    "jac_score": 60.87
+  },
+  {
+    "id": "vianli_uit_Adver_294_2_21_02",
+    "sentence1": "Ngày 20/4, ứng dụng được UBND Quảng Ngãi ra mắt tại hội nghị tổng kết 5 năm thực hiện các nghị quyết về phát triển du lịch.",
+    "sentence2": "Ứng dụng ra mắt trong tháng 5 cùng với buổi hội nghị tổng kết 5 năm thực hiện các nghị quyết về phát triển du lịch.",
+    "label": 0,
+    "type": "vianli__contra_other",
+    "source": "ViANLI",
+    "jac_score": 59.38
+  },
+  {
+    "id": "vianli_uit_Adver_1796_5_21_09",
+    "sentence1": "Tới ngày 6/3, cô Yuan nhận ra phần da đầu của con trai sưng tấy, khiến con kêu rất đau.",
+    "sentence2": "Phần da đầu của con trai cô Yuan bắt đầu sưng tấy vào ngày 6/3.",
+    "label": 0,
+    "type": "vianli__contra_other",
+    "source": "ViANLI",
+    "jac_score": 59.09
+  },
+  {
+    "id": "vianli_uit_Adver_1655_4_21_09",
+    "sentence1": "Người phụ nữ này đang đệ đơn kiện lên các quan chức Xổ số California.",
+    "sentence2": "Người phụ nữ này sử dụng bạo lực lên các quan chức Xổ số California.",
+    "label": 0,
+    "type": "vianli__contra_other",
+    "source": "ViANLI",
+    "jac_score": 57.89
+  },
+  {
+    "id": "vianli_uit_Adver_832_2_21_05",
+    "sentence1": "Freckles là tôm hùm calico với lớp vỏ màu xanh tím than phủ đầy đốm màu cam.",
+    "sentence2": "Freckles là tôm hùm caico vỏ màu vỏ cam, xen lẫn với đốm tím than.",
+    "label": 0,
+    "type": "vianli__contra_other",
+    "source": "ViANLI",
+    "jac_score": 57.89
+  },
+  {
+    "id": "vianli_uit_Adver_1570_2_21_08",
+    "sentence1": "Ngày 17/5, Bệnh viện Đà Nẵng đã cho nữ điều dưỡng, 31tuổi, nhân viên Khoa Hồi sức tích cực - chống độc xuất viện của bệnh viện, được xuất viện.",
+    "sentence2": "Do là nhân viên Khoa Hồi sức tích cực - chống độc nên nữ điều dưỡng đã được xuất viện.",
+    "label": 0,
+    "type": "vianli__contra_other",
+    "source": "ViANLI",
+    "jac_score": 57.14
+  },
+  {
+    "id": "vianli_uit_Adver_794_4_21_04",
+    "sentence1": "Tối 23/4, trên trang cá nhân, Hàn Diệp cho biết bất ngờ khi bị cuốn vào chuyện gia đình Phùng Thiệu Phong.",
+    "sentence2": "Hàn Diệp cho biết trên trang cá nhân tối 23/4 mình là người có liên quan trong chuyện gia đình Phùng Thiệu Phong.",
+    "label": 0,
+    "type": "vianli__contra_other",
+    "source": "ViANLI",
+    "jac_score": 56.67
+  },
+  {
+    "id": "vianli_uit_Adver_915_5_21_05",
+    "sentence1": "Ingenuity cùng robot Perseverance đáp xuống bề mặt hành tinh đỏ ngày 18/2.",
+    "sentence2": "Đã có 3 thứ đáp xuống bề mặt hành tinh đỏ ngày 18/2.",
+    "label": 0,
+    "type": "vianli__contra_other",
+    "source": "ViANLI",
+    "jac_score": 55.56
+  },
+  {
+    "id": "vianli_uit_Adver_1019_3_21_06",
+    "sentence1": "VNPT cho biết bình quân mỗi lãnh đạo quản lý, gồm thành viên HĐQT, tổng giám đốc, phó tổng giám đốc, kế toán trưởng, kiểm soát viên có thu nhập bình quân 117,6 triệu đồng một tháng, tăng 16,6% so với kế hoạch.",
+    "sentence2": "Mỗi tháng, trích ra tổng 117.6 triệu đồng được trả cho tất cả các lãnh đạo quản lý, gồm thành viên HĐQT, tổng giám đốc, phó tổng giám đốc, kế toán trưởng, kiểm soát viên.",
+    "label": 0,
+    "type": "vianli__contra_other",
+    "source": "ViANLI",
+    "jac_score": 54.55
+  },
+  {
+    "id": "vianli_uit_Adver_2522_1_21_13",
+    "sentence1": "Ngôi nhà được Annie và Cliff ở Leewood, Kansas gọi là \"ngôi nhà hiện đại tí hon\", theo phong cách Mid Century vừa hoàn thành sau ba năm.",
+    "sentence2": "Phong cách Mid Century vừa được Annie và Cliff hoàn thành sau ba năm.",
+    "label": 0,
+    "type": "vianli__contra_other",
+    "source": "ViANLI",
+    "jac_score": 53.85
+  },
+  {
+    "id": "vianli_uit_Adver_548_1_21_03",
+    "sentence1": "Hơn 23h ngày 31/3, Bộ Giáo dục và Đào tạo công bố đề tham khảo 7/9 môn thi tốt nghiệp THPT năm 2020.",
+    "sentence2": "Bộ Giá dục và Đào tạo công bố đề thi tốt nghiệp THPT năm 2020.",
+    "label": 0,
+    "type": "vianli__contra_other",
+    "source": "ViANLI",
+    "jac_score": 53.85
+  },
+  {
+    "id": "vianli_uit_Adver_2486_3_21_13",
+    "sentence1": "Các tài liệu trực tuyến cho thấy Caron bị buộc tội tháng 3/2000, sau một năm thuê cuộn băng \"Sabrina, Cô phù thủy nhỏ\".",
+    "sentence2": "Caron cập nhật tài liệu trực tuyến về các tội trạng từ 3/2000 sau một năm cho thuê cuộn băng.",
+    "label": 0,
+    "type": "vianli__contra_other",
+    "source": "ViANLI",
+    "jac_score": 53.33
+  },
+  {
+    "id": "vianli_uit_Adver_2062_4_21_11",
+    "sentence1": "Kết quả bầu cử được tính trên số phiếu bầu hợp lệ và chỉ được công nhận khi đã có quá một nửa tổng số cử tri tại đơn vị bầu cử tham gia bỏ phiếu.",
+    "sentence2": "Cử tri chỉ trúng cử khi có quá nửa tổng số cử tri tại đơn vị bầu cử tham gia bỏ phiếu cho mình.",
+    "label": 0,
+    "type": "vianli__contra_other",
+    "source": "ViANLI",
+    "jac_score": 53.12
+  },
+  {
+    "id": "vianli_uit_Adver_1439_4_21_08",
+    "sentence1": "Các bác sĩ đã thực hiện cuộc mổ khẩn, làm cứng, nắn chỉnh vị trí xương gẫy và trượt lệch cho bệnh nhân.",
+    "sentence2": "Các bác sĩ đã mổ vị trí xương cứng cho bệnh nhân.",
+    "label": 0,
+    "type": "vianli__contra_other",
+    "source": "ViANLI",
+    "jac_score": 52.17
+  },
+  {
+    "id": "vianli_uit_Adver_2486_5_21_13",
+    "sentence1": "Theo tài liệu của tòa án, chủ tiệm băng cho thuê \"Sabrina, Cô phù thủy nhỏ\" đã đóng cửa từ năm 2008.",
+    "sentence2": "Theo tài liệu, chủ tiệm đã nhượng cửa hàng cho thuê sắp đóng cửa từ năm 2008.",
+    "label": 0,
+    "type": "vianli__contra_other",
+    "source": "ViANLI",
+    "jac_score": 52.0
+  },
+  {
+    "id": "vianli_uit_Adver_288_1_21_02",
+    "sentence1": "Một chuyến tàu chậm ở Tứ Xuyên cho phép người dân đem đàn lợn, dê lên tàu để tới thành phố khiến nhiều người tò mò.",
+    "sentence2": "Người dân Tứ Xuyên phải đem lợn, dê lên tàu để tới thành phố.",
+    "label": 0,
+    "type": "vianli__contra_other",
+    "source": "ViANLI",
+    "jac_score": 52.0
+  },
+  {
+    "id": "vianli_uit_Adver_1098_3_21_06",
+    "sentence1": "Ngày 29/4, lãi suất liên ngân hàng tiếp tục duy trì ở mức cao, với lãi suất qua đêm, 1 tuần và 1 tháng lần lượt là 0,9%, 1,12% và 1,2%.",
+    "sentence2": "Lãi suất qua đêm, 1 tuần và 1 tháng lần lượt là 1,12%, 0,9% và 1,2%.",
+    "label": 0,
+    "type": "vianli__contra_other",
+    "source": "ViANLI",
+    "jac_score": 51.72
+  },
+  {
+    "id": "vianli_uit_Adver_1106_4_21_06",
+    "sentence1": "Bên cạnh đó, ngân hàng cũng đã cải thiện khả năng sinh lời do tỷ suất lợi nhuận (NIM) cao hơn và chi phí tín dụng thấp hơn.",
+    "sentence2": "Tỷ suất lợi nhuận và chi phí tín dụng được ngân hàng cải thiện lần lượt là thấp hơn và cao hơn.",
+    "label": 0,
+    "type": "vianli__contra_other",
+    "source": "ViANLI",
+    "jac_score": 51.61
+  },
+  {
+    "id": "vianli_uit_Adver_1091_5_21_06",
+    "sentence1": "Theo tìm hiểu của VnExpress, VnDirect đang giới thiệu khoản cho vay được quản lý và giám sát độc lập để đảm bảo xử lý tài khoản và thu hồi nợ trong mọi điều kiện thị trường.",
+    "sentence2": "VnExpress đang được VnDirect giới thiệu khoản vay và đảm bảo xử lý tài khoản thu hồi nợ.",
+    "label": 0,
+    "type": "vianli__contra_other",
+    "source": "ViANLI",
+    "jac_score": 50.0
+  },
+  {
+    "id": "vianli_uit_Adver_1603_4_21_09",
+    "sentence1": "Luật sư chuyên về ủy thác và bất động sản thường giúp thân chủ lập di chúc.",
+    "sentence2": "Di chúc luôn có sự giúp đỡ của luật sư chuyên về ủy thác và bất động sản để được tạo nên.",
+    "label": 0,
+    "type": "vianli__contra_other",
+    "source": "ViANLI",
+    "jac_score": 50.0
+  },
+  {
+    "id": "vianli_uit_Adver_2031_3_21_11",
+    "sentence1": "Tài xế Nguyễn Duy Cường và những người trên xe xuống khai báo.",
+    "sentence2": "Thông tin mọi người trên xe đều được tài xế Nguyễn Duy Cường nắm để khai báo.",
+    "label": 0,
+    "type": "vianli__contra_other",
+    "source": "ViANLI",
+    "jac_score": 50.0
+  },
+  {
+    "id": "vianli_uit_Adver_412_1_21_03",
+    "sentence1": "Nhóm ngành Kinh doanh và Quản lý ghi nhận số nguyện vọng đăng ký cao gấp hơn 10 lần chỉ tiểu, ngành Khoa học xã hội và hành vi hơn 8 lần.",
+    "sentence2": "Kinh doanh và Quản lý và Khoa học xã hội có số lượng chỉ tiêu nhiều hơn số nguyện vọng đăng ký.",
+    "label": 0,
+    "type": "vianli__contra_other",
+    "source": "ViANLI",
+    "jac_score": 50.0
+  },
+  {
+    "id": "vianli_uit_Adver_787_3_21_04",
+    "sentence1": "Tân hoa hậu là người dẫn chương trình, người mẫu.",
+    "sentence2": "Sau khi đăng quang, tân hoa hậu đã trở thành người dẫn chương trình, người mẫu.",
+    "label": 0,
+    "type": "vianli__contra_other",
+    "source": "ViANLI",
+    "jac_score": 50.0
+  },
+  {
+    "id": "vianli_uit_Adver_1348_2_21_07",
+    "sentence1": "Nguyễn Đức Tiến, Trần Văn Hiếu, Trần Trọng Hiệp và Tạ Quang Linh vừa bị Công an thị xã Sông Cầu bắt tạm giam về tội Lừa dối khách hàng theo khoản 2 Điều 198 BLHS.",
+    "sentence2": "Trong số bốn đối tượng bị Công an thị xã Sông Cầu bắt tạm giam về tội Lừa dối khách hàng theo khoản 2 Điều 198 BLHS có hai người là nữ.",
+    "label": 0,
+    "type": "vianli__contra_other",
+    "source": "ViANLI",
+    "jac_score": 48.89
+  },
+  {
+    "id": "vianli_uit_Adver_123_2_21_01",
+    "sentence1": "Nội dung email, được công bố bởi MacGeneration, bắt đầu bằng thông điệp của Tim Cook tới các nhân viên, khuyến khích họ đánh dấu dịp này bằng những cống hiến của mình cho sứ mệnh của Apple.",
+    "sentence2": "Tim Cook nói trực tiếp với nhân viên, khuyến khích họ đánh dấu dịp này bằng những cống hiến của mình cho Apple.",
+    "label": 0,
+    "type": "vianli__contra_other",
+    "source": "ViANLI",
+    "jac_score": 48.72
+  },
+  {
+    "id": "vianli_uit_Adver_1802_1_21_10",
+    "sentence1": "Cặp tiền đạo đắt giá cùng ghi bàn, giúp PSG đè bẹp Reims 4-0 ở vòng 37 Ligue I tối 16/5 và thu hẹp khoảng cách với đầu bảng Lille xuống còn một điểm.",
+    "sentence2": "Cặp tiền đạo đắt giá cùng ghi bàn phản lưới nhà, giúp PSG đè bẹp Reims 4-0 ở vòng 37 Ligue.",
+    "label": 0,
+    "type": "vianli__contra_other",
+    "source": "ViANLI",
+    "jac_score": 48.72
+  },
+  {
+    "id": "vianli_uit_Adver_464_1_21_03",
+    "sentence1": "TOEIC giúp người học xây dựng nền tảng về các tình huống giao tiếp trong công sở và kỹ năng gửi email, ký hợp đồng, thuyết trình, báo cáo.",
+    "sentence2": "TOEIC giúp người học có nền tảng về những kĩ năng gửi email, ký hợp đồng, thuyết trình, báo cáo bằng tiếng Pháp.",
+    "label": 0,
+    "type": "vianli__contra_other",
+    "source": "ViANLI",
+    "jac_score": 48.57
+  },
+  {
+    "id": "vianli_uit_Adver_1669_2_21_09",
+    "sentence1": "Cảnh sát thành phố Bhopal hôm 13/5 cho biết sự việc gây sốc xảy ra đầu tháng 4 và được công bố sau hơn một tháng nghi phạm bị bắt.",
+    "sentence2": "Sự việc gây sốc xảy ra đầu tháng 4 và nghi phạm bị bắt sau nữa tháng.",
+    "label": 0,
+    "type": "vianli__contra_other",
+    "source": "ViANLI",
+    "jac_score": 48.39
+  },
+  {
+    "id": "vianli_uit_Adver_277_3_21_02",
+    "sentence1": "Cung đường chạy đã dẫn các vận động viên qua những vườn cây ăn trái, cung đường mòn nguyên sơ và cuối cùng sẽ về đích tại Đồi chè Trái Tim.",
+    "sentence2": "Cung đường chạy đã dẫn các vận động viên băng qua Đồi chè Trái Tim.",
+    "label": 0,
+    "type": "vianli__contra_other",
+    "source": "ViANLI",
+    "jac_score": 48.28
+  },
+  {
+    "id": "vianli_uit_Adver_1427_5_21_08",
+    "sentence1": "Đến ngày 27/5, trong số 83 F1 của bà chủ quán, có 79 người kết quả xét nghiệm âm tính.",
+    "sentence2": "Bà chủ quán có kết quả xét nghiệm âm tính.",
+    "label": 0,
+    "type": "vianli__contra_other",
+    "source": "ViANLI",
+    "jac_score": 47.62
+  },
+  {
+    "id": "vianli_uit_Adver_829_5_21_05",
+    "sentence1": "Để hiểu rõ hơn về mối liên hệ giữa thời gian ngáp và kích thước não ở động vật, Gallup cùng cộng sự đã đi tới các vườn thú và gắn camera để theo dõi động vật ngáp.",
+    "sentence2": "Gallup cùng cộng sự đã đi tới các vườn thú và gắn camera để theo dõi động vật ngáp bằng âm thanh của chúng phát ra.",
+    "label": 0,
+    "type": "vianli__contra_other",
+    "source": "ViANLI",
+    "jac_score": 47.5
+  },
+  {
+    "id": "vianli_uit_Adver_2383_2_21_12",
+    "sentence1": "Các mẫu xe bị ảnh hưởng lắp động cơ Nu MPI 2 lít 4 xi-lanh.",
+    "sentence2": "Động cơ Nu MPI 2 lít 4 xi-lanh vẫn hoạt động tốt.",
+    "label": 0,
+    "type": "vianli__contra_other",
+    "source": "ViANLI",
+    "jac_score": 47.37
+  },
+  {
+    "id": "vianli_uit_Adver_1775_3_21_09",
+    "sentence1": "Đây được coi là bước tiến quan trọng trong nỗ lực hiện đại hóa lực lượng tàu ngầm hạt nhân Nga, vốn trang bị chủ yếu các tàu được đóng từ thời Liên Xô.",
+    "sentence2": "Các tàu chiến từ thời liên xô được cho là hiện đại của lực lượng tàu ngầm hạt nhân Nga.",
+    "label": 0,
+    "type": "vianli__contra_other",
+    "source": "ViANLI",
+    "jac_score": 47.06
+  },
+  {
+    "id": "vianli_uit_Adver_2548_4_21_13",
+    "sentence1": "Tận dụng kích thước của căn nhà, nhóm thiết kế đã tạo ra mảng xanh xuyên suốt chiều dài công trình để mọi khu vực chức năng đều có góc nhìn hướng ra thiên nhiên.",
+    "sentence2": "Kích thước của căn nhà đã tạo ra mảng xanh xuyên suốt chiều dài công trình.",
+    "label": 0,
+    "type": "vianli__contra_other",
+    "source": "ViANLI",
+    "jac_score": 47.06
+  },
+  {
+    "id": "vianli_uit_Adver_308_2_21_02",
+    "sentence1": "Bamboo Airways giới thiệu hàng chục nghìn vé máy bay giảm giá, được mở bán trong thời gian diễn ra lễ hội 16-18/4.",
+    "sentence2": "Chỉ 2 ngày duy nhất, 16 và 18 tháng 4 Bamboo Airways giới thiệu hàng chục nghìn vé máy bay giảm giá.",
+    "label": 0,
+    "type": "vianli__contra_other",
+    "source": "ViANLI",
+    "jac_score": 46.88
+  },
+  {
+    "id": "vianli_uit_Adver_877_4_21_05",
+    "sentence1": "Đây là lần đầu tiên cá voi xám được quan sát thấy tại bờ biển Pháp.",
+    "sentence2": "Tương tự như lần quan sát tại bờ biển Pháp, cá voi xám được đã nhìn thấy nhiều lần trước đó tại bờ biển nước này.",
+    "label": 0,
+    "type": "vianli__contra_other",
+    "source": "ViANLI",
+    "jac_score": 46.15
+  },
+  {
+    "id": "vianli_uit_Adver_1100_1_21_06",
+    "sentence1": "Công ty May xuất khẩu Phan Thiết (PTG) tạm ứng cổ tức bằng tiền tỷ lệ 20%, tức mỗi cổ phiếu nhận 2.000 đồng, trong khi thị giá chỉ 100 đồng.",
+    "sentence2": "Công ty May xuất nhập khẩu Phan Thiết đã tạm ứng cổ tức trước khi thực hiện nghĩa vụ thuế bằng tiền tỷ lệ 20%.",
+    "label": 0,
+    "type": "vianli__contra_other",
+    "source": "ViANLI",
+    "jac_score": 45.95
+  },
+  {
+    "id": "vianli_uit_Adver_1946_2_21_10",
+    "sentence1": "Nhà cầm quân người Hàn Quốc dành nhiều thời gian để trò chuyện cùng Nguyễn Tuấn Anh.",
+    "sentence2": "Nhà cầm quân người Hàn Quốc và Nguyễn Tuấn Anh ngồi nhìn nhau trong khoảng thời gian dài.",
+    "label": 0,
+    "type": "vianli__contra_other",
+    "source": "ViANLI",
+    "jac_score": 45.83
+  },
+  {
+    "id": "vianli_uit_Adver_596_1_21_03",
+    "sentence1": "Sau khi trường Cao đẳng Sư phạm Ninh Thuận sáp nhập, Đại học Nông lâm TP HCM sẽ mở thêm nhiều ngành mới, dự kiến 4 ngành đào tạo sư phạm.",
+    "sentence2": "Trường Đại học Nông lâm TP HCM thuộc Cao đẳng Sư phạm Ninh Thuận.",
+    "label": 0,
+    "type": "vianli__contra_other",
+    "source": "ViANLI",
+    "jac_score": 44.83
+  },
+  {
+    "id": "vianli_uit_Adver_1898_4_21_10",
+    "sentence1": "Đây là phương án được Solskjaer sử dụng thường xuyên ở mùa giải này.",
+    "sentence2": "Solskjaer sử dụng phương án này để chiến thắng các mùa giải.",
+    "label": 0,
+    "type": "vianli__contra_other",
+    "source": "ViANLI",
+    "jac_score": 44.44
+  },
+  {
+    "id": "vianli_uit_Adver_349_3_21_02",
+    "sentence1": "\"Ban đầu, chúng tôi nghĩ mình đã đến nhầm chỗ.",
+    "sentence2": "Chúng tôi luôn chắc chắn rằng mình đã đến đúng chỗ từ đầu",
+    "label": 0,
+    "type": "vianli__contra_other",
+    "source": "ViANLI",
+    "jac_score": 43.75
+  },
+  {
+    "id": "vianli_uit_Adver_1040_4_21_10",
+    "sentence1": "Đua cho Mercedes từ năm 2013 và cùng nhau gặt hái nhiều thành công nhưng khả năng Hamilton gắn bó với đội đua Đức trong mùa này từng bị hoài nghi.",
+    "sentence2": "Hamilton gặt hái nhiều thành công cho đội đua Đức từ năm 2013.",
+    "label": 0,
+    "type": "vianli__contra_other",
+    "source": "ViANLI",
+    "jac_score": 43.33
+  },
+  {
+    "id": "vianli_uit_Adver_2542_4_21_13",
+    "sentence1": "Cứ mỗi tiếng cười bạn chia sẻ cùng hashtag#1tiengcuoi #1hivong là đóng góp một tiếng cười vào hành trình quyên góp 100.000 tiếng cười (tương đương một tỷ đồng) cùng Con Bò Cười mang hy vọng cho trẻ dị tật hở môi, hàm ếch bẩm sinh có nụ cười trọn vẹn và lành lặn.",
+    "sentence2": "Mục tiêu của chương trình là quyên góp 100.000 tiếng cười (tương đương một tỷ đồng) của trẻ dị tật hở môi, hàm ếch bẩm sinh.",
+    "label": 0,
+    "type": "vianli__contra_other",
+    "source": "ViANLI",
+    "jac_score": 43.14
+  },
+  {
+    "id": "vianli_uit_Adver_2002_5_21_11",
+    "sentence1": "Điều thứ hai là tích cực tuyên truyền người thân phòng dịch bằng cách tuân thủ 5K, tiêm vaccine nếu có thể.",
+    "sentence2": "Hai điều cần phải tuân thủ để chống dịch là quy định 5K là tiêm vaccine nếu có thể.",
+    "label": 0,
+    "type": "vianli__contra_other",
+    "source": "ViANLI",
+    "jac_score": 42.86
+  },
+  {
+    "id": "vianli_uit_Adver_2269_1_21_12",
+    "sentence1": "Mẫu siêu sang đâm bay xe ba bánh và người điều khiển suýt văng vào cột điện, hôm 10/5 ở Quảng Đông.",
+    "sentence2": "Vụ tai nạn khiến cho xe bay ba bánh và người điều khiển văng vào cột điện .",
+    "label": 0,
+    "type": "vianli__contra_other",
+    "source": "ViANLI",
+    "jac_score": 42.86
+  },
+  {
+    "id": "vianli_uit_Adver_2089_3_11_11",
+    "sentence1": "Tuy nhiên, ông Huệ cho biết, tỉ lệ tiêm vaccine ở Việt Nam còn thấp, \"chưa thể tạo được miễn dịch cộng đồng\" để tạo thuận lợi cho phát triển kinh tế, xã hội, giao thương và du lịch...",
+    "sentence2": "Việt Nam chưa thể tạo được miễn dịch cộng đồng\" vì tỉ lệ tiêm vaccine còn thấp, để tạo tạo thuận lợi cho việc phát triển kinh tế, xã hội, giao thương và du lịch thì phải tăng tỉ lệ tiêm vaccine",
+    "label": 1,
+    "type": "vianli__equiv",
+    "source": "ViANLI",
+    "jac_score": 73.81
+  },
+  {
+    "id": "vianli_uit_Adver_1195_2_11_06",
+    "sentence1": "Tại TP HCM và một số tỉnh, thành phía Nam xuất hiện tờ rơi quảng cáo cho vay tín chấp sử dụng logo, hình ảnh thương hiệu EVN.",
+    "sentence2": "Không chỉ TP HCM mà nhiều tỉnh thành khác cũng xuất hiện tờ rơi quảng cáo cho vay tín chấp sử dụng logo, hình ảnh thương hiệu EVN.",
+    "label": 1,
+    "type": "vianli__equiv",
+    "source": "ViANLI",
+    "jac_score": 64.71
+  },
+  {
+    "id": "vianli_uit_Adver_487_2_11_03",
+    "sentence1": "Tuần trước, Sở Giáo dục và Đào tạo Hà Nội đã làm việc với các trưởng phòng giáo dục và đào tạo về việc tạm dừng tuyển sinh hệ song bằng lớp 6.",
+    "sentence2": "Sau Sở Giáo dục và Đào tạo Hà Nội đã làm việc với các trưởng phòng giáo dục và đào tạo sẽ không có thêm học sinh lớp 6 nào tuyển mới sẽ được học song bằng.",
+    "label": 1,
+    "type": "vianli__equiv",
+    "source": "ViANLI",
+    "jac_score": 58.33
+  },
+  {
+    "id": "vianli_uit_Adver_1303_2_11_07",
+    "sentence1": "Nếu gia đình hai bên tổ chức đám cưới cho hai cháu, về mặt pháp lý có vấn đề gì không?",
+    "sentence2": "Gia đình muốn tổ chức đám cưới cho hai cháu nhưng không hiểu rõ về pháp lý.",
+    "label": 1,
+    "type": "vianli__equiv",
+    "source": "ViANLI",
+    "jac_score": 54.17
+  },
+  {
+    "id": "vianli_uit_Adver_682_3_11_04",
+    "sentence1": "Ở tuổi 49, Việt Trinh quan tâm đến sức khỏe bản thân nhiều hơn.",
+    "sentence2": "Việt Trinh quan tâm sức khoẻ bản thân nhiều hơn vì không còn trẻ.",
+    "label": 1,
+    "type": "vianli__equiv",
+    "source": "ViANLI",
+    "jac_score": 47.37
+  },
+  {
+    "id": "vianli_uit_Adver_1096_4_11_06",
+    "sentence1": "Đà tăng được hỗ trợ bởi nhóm cổ phiếu vốn hoá lớn, dù rổ VN30 phân hoá rõ rệt với 15 mã tăng và 15 mã giảm.",
+    "sentence2": "Đà tăng được hỗ trợ bởi nhóm cổ phiếu vốn hóa lớn, dù rỗ VN30 phân hóa rõ rệt với số mã tăng ngang với số mã giảm",
+    "label": 1,
+    "type": "vianli__equiv",
+    "source": "ViANLI",
+    "jac_score": 70.37
+  },
+  {
+    "id": "vianli_uit_Adver_2383_2_11_12",
+    "sentence1": "Các mẫu xe bị ảnh hưởng lắp động cơ Nu MPI 2 lít 4 xi-lanh.",
+    "sentence2": "Các trục trặc từ động cơ Nu MPI 2 lít 4 xi-lanh khiến xe bị ảnh hưởng.",
+    "label": 1,
+    "type": "vianli__equiv",
+    "source": "ViANLI",
+    "jac_score": 70.0
+  },
+  {
+    "id": "vianli_uit_Adver_1056_5_11_06",
+    "sentence1": "Niên vụ vải năm 2021, Hải Dương có trên 9.100 ha vải với sản lượng ước khoảng 55.000 tấn.",
+    "sentence2": "Niên vụ năm 2021, sản lượng vải thiều Hải Dương đạt ước lượng khoảng 55.000 tấn trên tổng 9.100ha vải",
+    "label": 1,
+    "type": "vianli__equiv",
+    "source": "ViANLI",
+    "jac_score": 66.67
+  },
+  {
+    "id": "vianli_uit_Adver_1153_1_11_06",
+    "sentence1": "Khoản tiết kiệm chi ngân sách trung ương năm 2020, khoảng 12.100 tỷ đồng, sẽ được dùng mua vaccine phòng Covid-19.",
+    "sentence2": "Khoản tiết kiệm chi ngân sách trung ương năm 2020 với hơn 12 nghìn tỷ đồng sẽ dùng để mua vaccine phòng Covid-19 cho toàn bộ dân số.",
+    "label": 1,
+    "type": "vianli__equiv",
+    "source": "ViANLI",
+    "jac_score": 62.5
+  },
+  {
+    "id": "vianli_uit_Adver_1012_4_11_06",
+    "sentence1": "Công ty trách nhiệm hữu hạn Dịch vụ công nghệ Nano Việt Nam (Nano Technologies) được Đặng Việt Dũng cùng Nguyễn Việt Thắng sáng lập năm 2020.",
+    "sentence2": "2 thập kỉ sau năm 2000, Công ty TNHH Dịch vụ công nghệ Nano Việt Nam được ông Đặng Việt Dũng cùng Nguyễn Việt Thắng sáng lập.",
+    "label": 1,
+    "type": "vianli__equiv",
+    "source": "ViANLI",
+    "jac_score": 56.67
+  },
+  {
+    "id": "vianli_uit_Adver_1338_3_11_07",
+    "sentence1": "Cảnh sát thu giữ gần 700 triệu đồng tại hiện trường, hơn 100 xe máy, hàng trăm điện thoại và các vật chứng phục vụ việc đánh bạc.",
+    "sentence2": "Cảnh sát thu giữ gần 1 tỷ đồng, rất nhiều xe máy và điện thoại di động và các vật chứng phục vụ việc đánh bạc.",
+    "label": 1,
+    "type": "vianli__equiv",
+    "source": "ViANLI",
+    "jac_score": 55.88
+  },
+  {
+    "id": "vianli_uit_Adver_1137_5_11_06",
+    "sentence1": "Tại đại hội, ngân hàng cũng đã thông qua việc tăng vốn điều lệ lên 8.564 tỷ đồng qua hình thức trả cổ tức bằng cổ phiếu, chào bán cổ phiếu ra công chúng cho cổ đông hiện hữu và chào bán riêng lẻ.",
+    "sentence2": "Ngân hàng đã bắt đầu bán cổ phiếu cho cả cổ đông hiện hữu đến và nguời bán riêng lẻ để trả cổ tức nhầm tăng vốn điều lệ lên 8.564 tỷ đồng.",
+    "label": 1,
+    "type": "vianli__equiv",
+    "source": "ViANLI",
+    "jac_score": 53.33
+  },
+  {
+    "id": "vianli_uit_Adver_1012_3_11_06",
+    "sentence1": "Năm ngoái, Golden Gate Ventures và Venturra Discovery đã dẫn đầu vòng tiền hạt giống của Nano cùng với FEBE Ventures Pte.",
+    "sentence2": "Có ba quỹ đầu tư bao gồm FEBE Ventures Pte, Golden Gate Ventures, Venturra Discovery cùng tham gia vào vòng tiền hạt giống của Nano trong năm vừa rồi.",
+    "label": 1,
+    "type": "vianli__equiv",
+    "source": "ViANLI",
+    "jac_score": 48.48
+  }
+]
