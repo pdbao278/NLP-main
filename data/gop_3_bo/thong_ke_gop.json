@@ -13,14 +13,14 @@
   },
   "splits": {
     "train": {
-      "tong_mau": 15037,
+      "tong_mau": 14910,
       "theo_nhan": {
-        "0": 8062,
-        "1": 6975,
-        "ty_le_nhan_1_pct": 46.39
+        "0": 7962,
+        "1": 6948,
+        "ty_le_nhan_1_pct": 46.6
       },
       "theo_nguon": {
-        "ViANLI": 1377,
+        "ViANLI": 1250,
         "ViQP": 4800,
         "ViePAWS": 8860
       },
@@ -29,37 +29,37 @@
         "np__context_permutation": 1419,
         "np__role_permutation": 1390,
         "p": 4448,
-        "vianli__contra_neg": 710,
-        "vianli__contra_other": 540,
-        "vianli__equiv": 127,
+        "vianli__contra_neg": 500,
+        "vianli__contra_other": 650,
+        "vianli__equiv": 100,
         "viqp__hard_neg": 2400,
-        "viqp__pos": 2182,
-        "viqp__pos_neg": 218
+        "viqp__pos": 2163,
+        "viqp__pos_neg": 237
       },
       "nhom_cau_hoi": {
-        "tong": 4813,
-        "nhan_0": 2408,
+        "tong": 4811,
+        "nhan_0": 2406,
         "nhan_1": 2405,
-        "ty_le_nhan_1_pct": 49.97
+        "ty_le_nhan_1_pct": 49.99
       },
       "nhom_phu_dinh": {
-        "tong": 2490,
-        "nhan_0": 1558,
-        "nhan_1": 932,
-        "ty_le_nhan_1_pct": 37.43
+        "tong": 2264,
+        "nhan_0": 1318,
+        "nhan_1": 946,
+        "ty_le_nhan_1_pct": 41.78
       },
-      "jaccard_trung_binh_pct": 67.25,
+      "jaccard_trung_binh_pct": 68.77,
       "type_vi_pham_da_nhan": {}
     },
     "dev": {
-      "tong_mau": 1948,
+      "tong_mau": 1938,
       "theo_nhan": {
         "0": 1050,
-        "1": 898,
-        "ty_le_nhan_1_pct": 46.1
+        "1": 888,
+        "ty_le_nhan_1_pct": 45.82
       },
       "theo_nguon": {
-        "ViANLI": 172,
+        "ViANLI": 162,
         "ViQP": 670,
         "ViePAWS": 1106
       },
@@ -68,12 +68,12 @@
         "np__context_permutation": 181,
         "np__role_permutation": 183,
         "p": 541,
-        "vianli__contra_neg": 85,
-        "vianli__contra_other": 65,
-        "vianli__equiv": 22,
+        "vianli__contra_neg": 75,
+        "vianli__contra_other": 75,
+        "vianli__equiv": 12,
         "viqp__hard_neg": 335,
-        "viqp__pos": 315,
-        "viqp__pos_neg": 20
+        "viqp__pos": 311,
+        "viqp__pos_neg": 24
       },
       "nhom_cau_hoi": {
         "tong": 673,
@@ -82,23 +82,23 @@
         "ty_le_nhan_1_pct": 49.93
       },
       "nhom_phu_dinh": {
-        "tong": 283,
-        "nhan_0": 186,
-        "nhan_1": 97,
-        "ty_le_nhan_1_pct": 34.28
+        "tong": 272,
+        "nhan_0": 173,
+        "nhan_1": 99,
+        "ty_le_nhan_1_pct": 36.4
       },
-      "jaccard_trung_binh_pct": 66.48,
+      "jaccard_trung_binh_pct": 67.35,
       "type_vi_pham_da_nhan": {}
     },
     "test": {
-      "tong_mau": 2259,
+      "tong_mau": 2256,
       "theo_nhan": {
         "0": 1200,
-        "1": 1059,
-        "ty_le_nhan_1_pct": 46.88
+        "1": 1056,
+        "ty_le_nhan_1_pct": 46.81
       },
       "theo_nguon": {
-        "ViANLI": 163,
+        "ViANLI": 160,
         "ViQP": 1000,
         "ViePAWS": 1096
       },
@@ -107,12 +107,12 @@
         "np__context_permutation": 179,
         "np__role_permutation": 192,
         "p": 546,
-        "vianli__contra_neg": 90,
-        "vianli__contra_other": 60,
-        "vianli__equiv": 13,
+        "vianli__contra_neg": 82,
+        "vianli__contra_other": 68,
+        "vianli__equiv": 10,
         "viqp__hard_neg": 500,
-        "viqp__pos": 443,
-        "viqp__pos_neg": 57
+        "viqp__pos": 427,
+        "viqp__pos_neg": 73
       },
       "nhom_cau_hoi": {
         "tong": 1005,
@@ -121,18 +121,18 @@
         "ty_le_nhan_1_pct": 50.05
       },
       "nhom_phu_dinh": {
-        "tong": 342,
-        "nhan_0": 203,
-        "nhan_1": 139,
-        "ty_le_nhan_1_pct": 40.64
+        "tong": 343,
+        "nhan_0": 189,
+        "nhan_1": 154,
+        "ty_le_nhan_1_pct": 44.9
       },
-      "jaccard_trung_binh_pct": 61.51,
+      "jaccard_trung_binh_pct": 62.58,
       "type_vi_pham_da_nhan": {}
     }
   },
   "test_tach_nguon": {
     "test_viepaws": 1096,
     "test_viqp": 1000,
-    "test_vianli": 163
+    "test_vianli": 160
   }
 }

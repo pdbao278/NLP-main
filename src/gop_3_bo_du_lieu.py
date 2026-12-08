@@ -48,8 +48,8 @@ _WH_PATTERNS: list[tuple[str, re.Pattern[str]]] = [
 
 
 def clean_text(text: str) -> str:
-    """Chuẩn hóa Unicode NFC và gom khoảng trắng thừa."""
-    normalized = unicodedata.normalize("NFC", str(text))
+    """Chuẩn hóa Unicode NFC, sửa chuỗi thoát `\\/` và gom khoảng trắng thừa."""
+    normalized = unicodedata.normalize("NFC", str(text)).replace("\\/", "/")
     return _MULTISPACE_RE.sub(" ", normalized).strip()
 
 
@@ -242,11 +242,11 @@ def _select_viqp_positives(
         selected.append(cand)
         return True
 
-    # Vòng 1: Ưu tiên toàn bộ các cặp phủ định lệch 1 vế (tối đa 2 cặp/cụm)
+    # Vòng 1: Ưu tiên toàn bộ các cặp phủ định lệch 1 vế (tối đa 3 cặp/cụm để tăng đối trọng XOR nhãn 1)
     xor_cands = [c for cands in cluster_candidates for c in cands if c["neg_xor"]]
     xor_cands.sort(key=lambda c: (c["in_band"], c["band_score"]), reverse=True)
     for cand in xor_cands:
-        if per_cluster_count[cand["cluster_idx"]] >= 2:
+        if per_cluster_count[cand["cluster_idx"]] >= 3:
             continue
         try_add(cand)
 
@@ -365,8 +365,9 @@ def _select_viqp_hard_negatives(
     tfidf = vectorizer.fit_transform(pool_texts)
     sim_matrix = (tfidf @ tfidf.T).toarray()
 
+    pool_token_sets = [set(tokenize_words(t)) for t in pool_texts]
     n = len(pool_texts)
-    top_k = min(25, n - 1)
+    top_k = min(35, n - 1)
     candidate_map: dict[tuple[str, str], tuple[float, int, int, float]] = {}
 
     for i in range(n):
@@ -377,34 +378,53 @@ def _select_viqp_hard_negatives(
             top_indices = np.argpartition(-row, top_k)[:top_k]
         else:
             top_indices = np.arange(n)
+        sa = pool_token_sets[i]
         for j in top_indices:
             j_int = int(j)
             if pool_cluster[i] == pool_cluster[j_int]:
                 continue
             cos_sim = float(row[j_int])
-            # Lọc ngưỡng dưới (quá xa nhau) và ngưỡng trên (nguy cơ 2 cụm vô tình trùng nghĩa)
-            if cos_sim < 0.12 or cos_sim >= 0.85:
+            if cos_sim < 0.14:
                 continue
             a, b = pool_texts[i], pool_texts[j_int]
             pk = canonical_pair_key(a, b)
             if pk in forbidden_pair_keys:
                 continue
-            jac = jaccard_ratio(a, b)
-            if jac >= 0.80:
+
+            sb = pool_token_sets[j_int]
+            if not sa or not sb:
+                continue
+            jac = len(sa & sb) / len(sa | sb)
+            if jac < 0.12:
                 continue
 
             diff_qtype = pool_qtype[i] != pool_qtype[j_int]
             diff_coarse = pool_coarse[i] != pool_coarse[j_int]
             diff_wh = pool_wh[i] != pool_wh[j_int]
 
-            # Ưu tiên mạnh cặp trùng ngữ cảnh (cosine cao) nhưng khác phạm vi/từ để hỏi
-            priority = cos_sim
+            # Lọc 2 lớp chống nhãn âm giả (false negative):
+            # - Chỉ cho phép Jaccard cao (tới 0.75) khi KHÁC ĐỒNG THỜI nhóm thô (NUM/LOC/HUM/DESC/ENTY)
+            #   và nhóm từ để hỏi (đảm bảo hỏi hai phạm vi thông tin hoàn toàn khác nhau).
+            # - Nếu cùng nhóm thô hoặc cùng từ để hỏi: siết trần nghiêm ngặt và cấm tập con
+            #   để loại sạch các cụm trùng nghĩa bị tách riêng trong ViQP gốc.
+            if diff_coarse and diff_wh:
+                if jac >= 0.75 or cos_sim >= 0.82:
+                    continue
+            else:
+                if sa.issubset(sb) or sb.issubset(sa):
+                    continue
+                if jac >= 0.50 or cos_sim >= 0.58:
+                    continue
+
+            # Cân chỉnh độ ưu tiên: đặt độ trùng ngữ cảnh (cosine + Jaccard) làm chính,
+            # thưởng vừa phải cho cặp khác phạm vi hỏi để nâng độ khó trung bình của hard_neg
+            priority = cos_sim + 0.35 * jac
             if diff_qtype:
-                priority += 0.22
+                priority += 0.12
             if diff_coarse:
-                priority += 0.18
+                priority += 0.08
             if diff_wh:
-                priority += 0.20
+                priority += 0.10
 
             prev = candidate_map.get(pk)
             if prev is None or priority > prev[0]:
@@ -511,8 +531,11 @@ def load_and_build_vianli(
     *,
     forbidden_pair_keys: set[tuple[str, str]],
 ) -> dict[str, list[dict[str, Any]]]:
-    """Trích lọc ViANLI (loại neutral, lấy contra_neg + contra_other + equiv lọc chặt)."""
-    contra_targets = {"train": 1250, "dev": 150, "test": 150}
+    """Trích lọc ViANLI (loại neutral, cân bằng contra_neg XOR/both + contra_other + equiv lọc chặt)."""
+    contra_targets = {"train": 1150, "dev": 150, "test": 150}
+    # Giới hạn trần phủ định lệch 1 vế (XOR) nhãn 0 để giảm đường tắt "1 vế có phủ định -> nhãn 0"
+    # đồng thời ưu tiên giữ những cặp XOR có Jaccard cao nhất (khó nhất).
+    contra_xor_caps = {"train": 360, "dev": 55, "test": 55}
     seen_global_pairs = set(forbidden_pair_keys)
     result: dict[str, list[dict[str, Any]]] = {}
 
@@ -524,7 +547,8 @@ def load_and_build_vianli(
             if line.strip()
         ]
 
-        contra_neg: list[dict[str, Any]] = []
+        contra_neg_both: list[tuple[float, str, dict[str, Any]]] = []
+        contra_neg_xor: list[tuple[float, str, dict[str, Any]]] = []
         contra_other_pool: list[tuple[float, str, dict[str, Any]]] = []
         equiv_pool: list[tuple[bool, float, str, dict[str, Any]]] = []
 
@@ -544,23 +568,26 @@ def load_and_build_vianli(
 
             uid = str(row.get("uid", f"vianli_{split_name}_{idx}"))
             jac = jaccard_ratio(p, h)
-            neg_any = has_negation(p) or has_negation(h)
+            neg_p, neg_h = has_negation(p), has_negation(h)
+            neg_any = neg_p or neg_h
+            neg_both = neg_p and neg_h
 
             if label_str == "contradiction":
                 if neg_any:
-                    seen_global_pairs.add(pk)
-                    contra_neg.append(
-                        build_record(
-                            sample_id=f"vianli_{uid}",
-                            sentence1=p,
-                            sentence2=h,
-                            label=0,
-                            item_type="vianli__contra_neg",
-                            source_dataset="ViANLI",
-                            jac_score=jac * 100.0,
-                        )
+                    rec = build_record(
+                        sample_id=f"vianli_{uid}",
+                        sentence1=p,
+                        sentence2=h,
+                        label=0,
+                        item_type="vianli__contra_neg",
+                        source_dataset="ViANLI",
+                        jac_score=jac * 100.0,
                     )
-                elif jac >= 0.40:
+                    if neg_both:
+                        contra_neg_both.append((jac, uid, rec))
+                    else:
+                        contra_neg_xor.append((jac, uid, rec))
+                elif jac >= 0.35:
                     contra_other_pool.append(
                         (
                             jac,
@@ -580,7 +607,8 @@ def load_and_build_vianli(
                 len_p = max(1, len(tokenize_words(p)))
                 len_h = len(tokenize_words(h))
                 len_ratio = len_h / len_p
-                if jac >= 0.45 and 0.75 <= len_ratio <= 1.35:
+                # Siết ngưỡng chặt hơn để loại các cặp suy diễn 1 chiều / nới ý
+                if jac >= 0.50 and 0.78 <= len_ratio <= 1.28:
                     equiv_pool.append(
                         (
                             neg_any,
@@ -598,7 +626,31 @@ def load_and_build_vianli(
                         )
                     )
 
-        # Lấy đủ phần bù `vianli__contra_other` sao cho tổng contradiction đạt đúng mục tiêu
+        # Lấy toàn bộ contra phủ định 2 vế + top contra XOR có Jaccard cao nhất tới ngưỡng trần
+        contra_neg_both.sort(key=lambda x: (-x[0], x[1]))
+        contra_neg_xor.sort(key=lambda x: (-x[0], x[1]))
+
+        contra_neg: list[dict[str, Any]] = []
+        for _jac, _uid, rec in contra_neg_both:
+            pk = canonical_pair_key(rec["sentence1"], rec["sentence2"])
+            if pk in seen_global_pairs:
+                continue
+            seen_global_pairs.add(pk)
+            contra_neg.append(rec)
+
+        xor_added = 0
+        xor_cap = contra_xor_caps[split_name]
+        for _jac, _uid, rec in contra_neg_xor:
+            if xor_added >= xor_cap:
+                break
+            pk = canonical_pair_key(rec["sentence1"], rec["sentence2"])
+            if pk in seen_global_pairs:
+                continue
+            seen_global_pairs.add(pk)
+            contra_neg.append(rec)
+            xor_added += 1
+
+        # Lấy phần bù `vianli__contra_other` (ưu tiên Jaccard cao nhất, tối thiểu >= 0.35)
         need_other = max(0, contra_targets[split_name] - len(contra_neg))
         contra_other_pool.sort(key=lambda x: (-x[0], x[1]))
         contra_other: list[dict[str, Any]] = []

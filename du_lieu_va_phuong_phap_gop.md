@@ -84,68 +84,107 @@ Thay vì chỉ cân bằng tổng nhãn `0 / 1`, phương pháp kiểm soát đ�
 
 ### 2. Quy trình trích lọc từng bộ gốc (cố định `seed = 42`, không dùng `hard_pairs.json`)
 
+Toàn bộ quy trình được cài đặt tái lập trong [src/gop_3_bo_du_lieu.py](file:///e:/NLP-main/src/gop_3_bo_du_lieu.py) và xuất vào thư mục `data/gop_3_bo/` (kèm báo cáo kiểm chứng [thong_ke_gop.json](file:///e:/NLP-main/data/gop_3_bo/thong_ke_gop.json)).
+
 #### 2.1. `ViePAWS` (`data/raw/ViePAWS/`) — Dữ liệu nền đối kháng
 * Giữ nguyên 100% 3 tập gốc: `train` (**8.860**, gồm `1`: 4.448 / `0`: 4.412), `dev` (**1.106**), `test` (**1.096**) và 4 giá trị `type` gốc:
   * `p` (`label = 1`)
   * `np__role_permutation`, `np__action_permutation`, `np__context_permutation` (`label = 0`)
-* Tận dụng sẵn **`681` cặp nhãn `1` có chứa từ phủ định** trong tập `train` làm phần đối trọng cho phủ định.
+* Tận dụng sẵn nhóm cặp nhãn `1` có chứa từ phủ định trong `ViePAWS` làm phần đối trọng lớn cho phủ định.
 
 #### 2.2. `ViQP` (`data/raw/ViQP/origin.zip`) — Câu hỏi tự nhiên & Phạm vi hỏi
 * **Đọc từ cấp độ cụm gốc trong `origin.zip`** (`ViQP_train.json`: `2.335` cụm; `ViQP_test.json`: `572` cụm) — tuyệt đối không dùng trực tiếp `.jsonl` và không tách `train / dev` theo dòng.
-* **Tách tập theo cụm (0% rò rỉ dữ liệu):**
+* **Tách tập theo cụm (0% rò rỉ cả ở cấp cặp lẫn cấp câu đơn):**
   * `train`: **2.000 cụm** từ `ViQP_train.json`
   * `dev`: **335 cụm** còn lại từ `ViQP_train.json`
   * `test`: **572 cụm** từ `ViQP_test.json`
 * **Tạo nhánh dương (`label = 1`):**
   * Loại cặp `source == target` và cặp trùng lặp.
-  * Mỗi cụm `train` chọn tối đa **1–2 cặp**, ưu tiên `Jaccard ∈ [0.35, 0.85]` để lấy đa dạng biến đổi từ vựng, đồng thời **ưu tiên giữ toàn bộ cặp câu hỏi có từ phủ định** (đặc biệt ~`270` cặp phủ định lệch 1 vế; tách `type = viqp__pos_neg`, phần còn lại gán `type = viqp__pos`).
-  * Quy mô mục tiêu: `train = 2.400`, `dev = 335`, `test = 500`.
-* **Tạo nhánh âm khó (`type = viqp__hard_neg`, `label = 0`) theo tỷ lệ 1:1:**
-  * Chỉ ghép 2 câu hỏi thuộc **2 cụm khác nhau trong cùng một split** (`train` chỉ ghép trong `train`, tương tự cho `dev` và `test`).
-  * Dùng TF-IDF (1–2 gram) hoặc `vietnamese-bi-encoder` chọn top cặp có độ tương đồng từ vựng cao nhưng **khác cụm gốc và ưu tiên khác nhóm từ để hỏi** (*bao lâu* ↔ *bao nhiêu tiền*, *ở đâu* ↔ *khi nào*, *ai* ↔ *cái gì*...) để tránh ghép nhầm câu trùng nghĩa.
-  * Quy mô mục tiêu: `train = 2.400`, `dev = 335`, `test = 500`.
+  * Ưu tiên giữ các cặp câu hỏi có từ phủ định lệch 1 vế (tối đa **3 cặp/cụm** để tăng đối trọng XOR nhãn `1`, gán `type = viqp__pos_neg`), sau đó phủ đều mọi cụm ưu tiên `Jaccard ∈ [0,35; 0,85]` (gán `type = viqp__pos` nếu không có phủ định).
+  * Quy mô thực tế: `train = 2.400` (`2.163 viqp__pos` + `237 viqp__pos_neg`), `dev = 335` (`311 + 24`), `test = 500` (`427 + 73`).
+* **Tạo nhánh âm khó (`type = viqp__hard_neg`, `label = 0`) theo tỷ lệ 1:1** *(do `ViQP` gốc thuần nhãn `1`, không có nhãn `0`)*:
+  * **Cách làm:** Ghép 2 câu hỏi nguyên bản thuộc **2 cụm khác nhau trong cùng một split** (`train` chỉ ghép trong `train`, tương tự cho `dev / test`), giới hạn `max_reuse = 3` (`train`) / `4` (`dev / test`) để tránh lặp câu.
+  * **Không ghép ngẫu nhiên:** Dùng TF-IDF (1–2 gram) ưu tiên cặp **cùng chủ đề / trùng từ vựng cao (`cosine + 0,35 × Jaccard`) nhưng khác phạm vi hỏi** (khác `type` câu hỏi gốc, khác nhóm thô `NUM / LOC / HUM / DESC / ENTY`, khác từ để hỏi) để tạo cặp âm khó thật sự.
+  * **Chống ghép nhầm câu trùng nghĩa (lọc 2 lớp):** Chỉ cho phép `Jaccard < 0,75`, `cosine < 0,82` khi **khác đồng thời** nhóm thô và từ để hỏi; ngược lại cấm tập con từ (`sa ⊆ sb` hoặc `sb ⊆ sa`) và siết `Jaccard < 0,50`, `cosine < 0,58`.
+  * **Ví dụ thật:** *"Nơi mà bệnh nhân đến khám bệnh?"* ↔ *"Bệnh nhân đến khám ngày nào?"* (hỏi **địa điểm** vs **thời gian**); *"Bệnh nhân được chẩn đoán mắc bệnh gì?"* ↔ *"Nguyên nhân được chẩn đoán do gì?"* (hỏi **tên bệnh** vs **nguyên nhân**).
+  * Quy mô thực tế: `train = 2.400` (`Jaccard` trung vị `25,00%`, trung bình `27,46%`), `dev = 335`, `test = 500`.
 
 #### 2.3. `ViANLI` (`data/raw/ViANLI/`) — Phủ định & Mâu thuẫn ngữ nghĩa
 * Giữ nguyên phân tách `train / dev / test` gốc; **loại bỏ hoàn toàn nhãn `neutral`**.
-* **Nhánh âm phủ định (`type = vianli__contra_neg`, `label = 0`):** Lấy toàn bộ các cặp `contradiction` có chứa từ phủ định (`train = 720`, `dev = 80`, `test = 93`).
-* **Nhánh âm đối lập khác (`type = vianli__contra_other`, `label = 0`):** Lấy thêm các cặp `contradiction` không có từ phủ định nhưng độ trùng từ cao (`Jaccard >= 0.40`: `train = 530`, `dev = 70`, `test = 57`) → tổng `contradiction` là **`1.250 / 150 / 150`**.
-* **Nhánh dương lọc chặt (`type = vianli__equiv`, `label = 1`):** Chỉ giữ các cặp `entailment` có `Jaccard >= 0.45`, tỷ lệ độ dài `0.75 <= len(H)/len(P) <= 1.35` và tương đương 2 chiều, ưu tiên có từ phủ định (`train ≈ 150–200`, `dev ≈ 30`, `test ≈ 30`).
-* **Kiểm chứng cân bằng phủ định 2 chiều:** Kết hợp **`681` cặp nhãn `1` có từ phủ định** từ `ViePAWS`, **`~270–400` cặp nhãn `1` có từ phủ định** từ `ViQP` và **`~150–200` cặp** `vianli__equiv` → tổng nhãn `1` chứa phủ định đạt khoảng **`1.100–1.250` cặp**, cân bằng trực tiếp với `1.250` cặp `vianli__contra` nhãn `0`.
+* **Nhánh âm phủ định (`type = vianli__contra_neg`, `label = 0`):** Giữ toàn bộ các cặp `contradiction` có phủ định ở cả 2 vế (`140 / 20 / 27`) và lấy top cặp phủ định lệch 1 vế (XOR) có `Jaccard` cao nhất theo trần cân bằng (`360 / 55 / 55`) để vừa giữ bẫy phủ định khó nhất vừa tránh đẩy lệch nhóm phủ định XOR → tổng `vianli__contra_neg` là **`500 / 75 / 82`**.
+* **Nhánh âm đối lập khác (`type = vianli__contra_other`, `label = 0`):** Lấy thêm các cặp `contradiction` không có từ phủ định có độ trùng từ cao (`Jaccard >= 0,35`, ưu tiên giảm dần theo `Jaccard`: `train = 650`, `dev = 75`, `test = 68`) → tổng `contradiction` là **`1.150 / 150 / 150`**.
+* **Nhánh dương lọc chặt (`type = vianli__equiv`, `label = 1`):** Siết điều kiện tương đương 2 chiều `Jaccard >= 0,50` và `0,78 <= len(H)/len(P) <= 1,28`, ưu tiên có từ phủ định → thu **`100` (`train`) / `12` (`dev`) / `10` (`test`)**.
+* **Nguyên nhân `ViANLI` gốc cân 3 lớp nhưng sau khi lọc lại lệch mạnh về nhãn `0` (`8,0% / 7,4% / 6,25%` nhãn `1`):**
+  * **Khác biệt bản chất giữa NLI (suy diễn 1 chiều) và Paraphrase (đồng nghĩa 2 chiều):** Trong `ViANLI` gốc (`train`: `2.615` `entailment` / `2.473` `contradiction` / `2.924` `neutral`; `dev` & `test`: mỗi lớp ~`333–334`), nhãn `contradiction` quy đổi sang `label = 0` đúng 100% (mâu thuẫn thì chắc chắn không đồng nghĩa), nên dễ giữ được `1.150 / 150 / 150` mẫu sạch. Ngược lại, phần lớn `entailment` trong NLI chỉ là suy diễn hoặc rút gọn tập con 1 chiều ($P \Rightarrow H$, thường lược bỏ thông tin từ $P$), không tương đương 2 chiều ($P \Leftrightarrow H$), nên buộc phải loại tới ~96% để tránh nhiễu nhãn `1` (nếu nới lọc sẽ gán nhầm các cặp mất ý thành đồng nghĩa).
+  * **Vai trò chuyên biệt trong tập gộp:** Do `ViePAWS` (`4.448`) và `ViQP` (`2.400`) đã cung cấp lượng lớn nhãn `1` sạch, `ViANLI` được thiết kế chủ yếu để bổ sung nhãn `0` khó về phủ định và mâu thuẫn ngữ nghĩa; độ cân bằng được bảo đảm ở cấp tập gộp tổng thể (`46,60% / 45,82% / 46,81%` nhãn `1`) chứ không ép cân 50/50 bên trong riêng `ViANLI`.
+* **Kiểm chứng cân bằng phủ định thực tế sau gộp:**
+  * Tổng nhóm có từ phủ định trên `train`: **`946` nhãn `1` / `1.318` nhãn `0` (`41,78%` nhãn `1`)**; trên `dev`: `99 / 173` (`36,40%`); trên `test`: `154 / 189` (`44,90%`).
+  * Riêng phủ định 2 vế cân bằng sát 50/50 (`train`: `840` nhãn `1` vs `722` nhãn `0`); phủ định lệch 1 vế (XOR) đạt `106 : 596` ở `train` và `54 : 89` ở `test`.
 
 ---
 
-### 3. Chuẩn hóa Schema, Kiểm chứng & Cơ cấu Tập dữ liệu tổng hợp
-* **Schema thống nhất** khớp hoàn toàn với [src/train_cross_encoder_v2.py](file:///e:/NLP-main/src/train_cross_encoder_v2.py): `id`, `sentence1`, `sentence2`, `label` (`0`/`1`), `type`, `jac_score`, `bleu_score` (optional).
-* **Quy ước `type`:** Mỗi `type` chỉ gắn với **đúng 1 nhãn duy nhất (`0` hoặc `1`)** để tương thích với `type_breakdown` trong [src/eval_cross_encoder.py](file:///e:/NLP-main/src/eval_cross_encoder.py).
-* **Khử trùng & kiểm tra rò rỉ:** Khử cặp trùng không thứ tự `(A, B) ≡ (B, A)` sau chuẩn hóa Unicode/khoảng trắng và kiểm chứng **`0` cặp trùng** giữa `train / dev / test`.
+### 3. Chuẩn hóa Schema, Kiểm chứng & Cơ cấu Tập dữ liệu thực tế (`data/gop_3_bo/`)
+* **Schema thống nhất** khớp hoàn toàn với [src/train_cross_encoder_v2.py](file:///e:/NLP-main/src/train_cross_encoder_v2.py): `id`, `sentence1`, `sentence2`, `label` (`0`/`1`), `type`, `source`, `jac_score`, `bleu_score` (optional).
+* **Quy ước `type`:** Mỗi `type` chỉ gắn với **đúng 1 nhãn duy nhất (`0` hoặc `1`)** để tương thích với `type_breakdown` trong [src/eval_cross_encoder.py](file:///e:/NLP-main/src/eval_cross_encoder.py) (`0` vi phạm).
+* **Làm sạch & kiểm tra rò rỉ:** Chuẩn hóa Unicode NFC, sửa chuỗi thoát `\/` → `/` (`0` lỗi còn lại), khử cặp trùng không thứ tự `(A, B) ≡ (B, A)` và kiểm chứng **`0` cặp trùng** giữa `train / dev / test`.
+* **Cấu trúc tệp đầu ra trong `data/gop_3_bo/`:** [train.json](file:///e:/NLP-main/data/gop_3_bo/train.json), [dev.json](file:///e:/NLP-main/data/gop_3_bo/dev.json), [test.json](file:///e:/NLP-main/data/gop_3_bo/test.json), 3 tệp test tách nguồn ([test_viepaws.json](file:///e:/NLP-main/data/gop_3_bo/test_viepaws.json), [test_viqp.json](file:///e:/NLP-main/data/gop_3_bo/test_viqp.json), [test_vianli.json](file:///e:/NLP-main/data/gop_3_bo/test_vianli.json)) và [thong_ke_gop.json](file:///e:/NLP-main/data/gop_3_bo/thong_ke_gop.json).
 
 | Nguồn & Nhóm (`type`) | `train` (cặp gốc) | `dev` | `test` | Nhãn | Tỷ trọng `train` |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **`ViePAWS`** (4 `type` gốc) | **8.860** | **1.106** | **1.096** | `1`: 4.448 / `0`: 4.412 | **~58,6%** |
-| **`ViQP` — dương** (`viqp__pos` + `viqp__pos_neg`) | **2.400** | **335** | **500** | `1` | **~15,9%** |
-| **`ViQP` — âm khó** (`viqp__hard_neg`) | **2.400** | **335** | **500** | `0` | **~15,9%** |
-| **`ViANLI` — phủ định/đối lập** (`vianli__contra_neg` + `vianli__contra_other`) | **1.250** | **150** | **150** | `0` | **~8,3%** |
-| **`ViANLI` — tương đương lọc chặt** (`vianli__equiv`) | **~200** | **~30** | **~30** | `1` | **~1,3%** |
-| **TỔNG CỘNG** | **~15.110** | **~1.956** | **~2.276** | **`1`: ~7.048 (~46,6%) / `0`: ~8.062 (~53,4%)** | **100%** |
+| **`ViePAWS`** (4 `type` gốc) | **8.860** | **1.106** | **1.096** | `1`: 4.448 / `0`: 4.412 | **59,4%** |
+| **`ViQP` — dương** (`viqp__pos` + `viqp__pos_neg`) | **2.400** *(2.163 + 237)* | **335** *(311 + 24)* | **500** *(427 + 73)* | `1` | **16,1%** |
+| **`ViQP` — âm khó** (`viqp__hard_neg`) | **2.400** | **335** | **500** | `0` | **16,1%** |
+| **`ViANLI` — phủ định/đối lập** (`vianli__contra_neg` + `vianli__contra_other`) | **1.150** *(500 + 650)* | **150** *(75 + 75)* | **150** *(82 + 68)* | `0` | **7,7%** |
+| **`ViANLI` — tương đương lọc chặt** (`vianli__equiv`) | **100** | **12** | **10** | `1` | **0,7%** |
+| **TỔNG CỘNG** | **14.910** | **1.938** | **2.256** | **`1`: 6.948 (46,60%) / `0`: 7.962 (53,40%)** | **100%** |
+
+* **Kiểm chứng 4 trục trên thực tế (`train / dev / test`):**
+  * Nhãn `1` tổng thể: `46,60%` / `45,82%` / `46,81%`.
+  * Nhãn `1` nhóm câu hỏi (`?`): `49,99%` / `49,93%` / `50,05%`.
+  * Nhãn `1` nhóm có từ phủ định: `41,78%` / `36,40%` / `44,90%`.
+  * Rò rỉ chéo `train ↔ dev / train ↔ test / dev ↔ test`: `0 / 0 / 0`.
+
+---
+
+### 4. Minh bạch Nguồn gốc Dữ liệu: Phần Có sẵn trong Bộ gốc vs Phần Sinh/Tạo Tự động
+
+> **Khẳng định quan trọng về nội dung văn bản:** Trong toàn bộ thư mục `data/gop_3_bo/` (`14.910` `train` / `1.938` `dev` / `2.256` `test`), **0% câu chữ do AI / LLM tự viết mới hoặc bịa thêm trong đồ án**. Toàn bộ `sentence1` và `sentence2` đều được lấy **nguyên văn 100%** từ 3 bộ benchmark công khai gốc (`ViePAWS`, `ViQP`, `ViANLI`), chỉ chuẩn hóa Unicode NFC, gom khoảng trắng và sửa ký tự thoát `\/` → `/`.
+
+Cụ thể, nguồn gốc câu chữ, cặp ghép và nhãn của từng nhóm mẫu được phân tách rõ thành **3 mức**:
+
+| Nhóm dữ liệu (`type`) | Số mẫu (`train / dev / test`) | Câu chữ (`s1`, `s2`) | Cặp ghép `(s1, s2)` | Nhãn `0 / 1` | Vai trò của script / AI trong đồ án |
+| :--- | :---: | :--- | :--- | :--- | :--- |
+| **`ViePAWS`** (`p`, `np__role/action/context_permutation`) | `8.860 / 1.106 / 1.096` | **Nguyên bản bộ gốc** *(lưu ý: bộ gốc MAPR 2026 do tác giả xây dựng có hỗ trợ LLM đảo từ)* | **Nguyên bản bộ gốc** | **Nguyên bản bộ gốc** (`0`/`1`) | **Không can thiệp** — giữ nguyên 100% 3 tập `train/dev/test`. |
+| **`ViQP` — dương** (`viqp__pos`, `viqp__pos_neg`) | `2.400 / 335 / 500` | **Nguyên bản bộ gốc** (`origin.zip`) | **Nguyên bản bộ gốc** *(cùng 1 cụm đồng nghĩa)* | **Nguyên bản bộ gốc** (`1`) | **Chỉ lọc chọn theo cụm** (tách cụm `2.000/335/572`, ưu tiên phủ định & `Jaccard ∈ [0,35; 0,85]`), không sinh câu và không đổi nhãn. |
+| **`ViANLI` — phủ định/đối lập** (`vianli__contra_neg`, `vianli__contra_other`) | `1.150 / 150 / 150` | **Nguyên bản bộ gốc** | **Nguyên bản bộ gốc** | **Quy đổi trực tiếp** (`contradiction` → `0`) | **Chỉ lọc chọn theo luật** (giữ phủ định 2 vế + top XOR + `Jaccard >= 0,35`), không sinh câu. |
+| **`ViANLI` — tương đương** (`vianli__equiv`) | `100 / 12 / 10` | **Nguyên bản bộ gốc** | **Nguyên bản bộ gốc** | **Quy đổi có điều kiện** (`entailment` lọc chặt → `1`) | **Chỉ lọc chọn theo luật** (`Jaccard >= 0,50` và `0,78 <= len(H)/len(P) <= 1,28`), không sinh câu. |
+| **`ViQP` — âm khó** (`viqp__hard_neg`) | `2.400 / 335 / 500` | **Nguyên bản bộ gốc** (`origin.zip`) | **Tự động ghép chéo cụm** *(do script tạo)* | **Tự động gán `0`** *(khác cụm gốc)* | **Thuật toán TF-IDF (1–2 gram) + luật lọc 2 lớp** trong [src/gop_3_bo_du_lieu.py](file:///e:/NLP-main/src/gop_3_bo_du_lieu.py) ghép 2 câu hỏi thuộc 2 cụm khác nhau (không dùng LLM sinh văn bản). |
+| **`hard_pairs.json` / câu AI tự viết** | **`0 / 0 / 0`** | Không sử dụng | Không sử dụng | Không sử dụng | **Loại bỏ hoàn toàn** khỏi `train / dev / test` của `data/gop_3_bo/`. |
+
+**Tóm tắt tỷ trọng trên tập `train` (`14.910` mẫu):**
+* **Câu văn nguyên bản từ 3 bộ gốc:** `14.910 / 14.910` (**100%** — **0%** câu do AI/LLM tự sinh trong đồ án).
+* **Cặp ghép nguyên bản có sẵn trong 3 bộ gốc:** `12.510 / 14.910` (**83,9%** — gồm `8.860` `ViePAWS` + `2.400` `ViQP` dương + `1.250` `ViANLI`).
+* **Cặp ghép & nhãn `0` tạo tự động bằng thuật toán ghép chéo cụm (TF-IDF + luật):** `2.400 / 14.910` (**16,1%** — riêng nhóm `viqp__hard_neg`, dùng câu nguyên bản từ `ViQP`).
+* **Quy đổi nhãn từ NLI 3 lớp sang nhị phân `0/1` theo luật:** `1.250 / 14.910` (**8,4%** — nhóm `ViANLI`, đã loại bỏ hoàn toàn `neutral`).
 
 ---
 
 ## Phần III. Huấn luyện Cân bằng, Giao thức So sánh & Đánh giá Tác động
 
 ### 1. Cấu hình Huấn luyện & Hiệu chuẩn Hậu huấn luyện
-* **Cố định kiến trúc & siêu tham số lõi** như [cross_encoder_v2_config.yaml](file:///e:/NLP-main/configs/cross_encoder_v2_config.yaml) (`vinai/phobert-base-v2`, `max_length = 256`, `lr = 2e-5`, `batch = 4`, `grad_accum = 8`, `fp16 = true`, `bidirectional_augment = true`, `label_smoothing = 0.05`, `epochs = 4`) để đảm bảo chỉ thay đổi dữ liệu và trọng số nhóm.
-* **Tăng cường 2 chiều (`bidirectional_augment: true`):** Tổng mẫu huấn luyện thực tế khoảng **~30.000 mẫu** (an toàn vì `ViQP` lấy từ cụm gốc `origin.zip` không bị đảo sẵn và `ViANLI` đã loại suy diễn 1 chiều).
-* **Cân bằng gradient qua `type_loss_weights`:** Giữ đủ dữ liệu `ViePAWS` và tăng nhẹ trọng số cho nhóm khó/ít mẫu (`np__role_permutation: 1.3–1.4`, `vianli__contra_neg: 1.5`, `vianli__equiv: 1.5`, `viqp__pos_neg: 1.4`) để chống lệch nhãn khi gặp phủ định hoặc đảo vai trò.
-* **Hiệu chuẩn hậu huấn luyện:** Fit lại *Temperature Scaling* ($T$) và quét lại ngưỡng quyết định $\tau^* \in [0.35, 0.65]$ trên tập `dev` gộp (`~1.956` mẫu).
+* **Cố định kiến trúc & siêu tham số lõi** như [cross_encoder_v2_config.yaml](file:///e:/NLP-main/configs/cross_encoder_v2_config.yaml) (`vinai/phobert-base-v2`, `max_length = 256`, `lr = 2e-5`, `batch = 4`, `grad_accum = 8`, `fp16 = true`, `bidirectional_augment = true`, `label_smoothing = 0.05`, `epochs = 4`) để đảm bảo chỉ thay đổi dữ liệu (`data_dir: "data/gop_3_bo"`) và trọng số nhóm.
+* **Tăng cường 2 chiều (`bidirectional_augment: true`):** Tổng mẫu huấn luyện thực tế khoảng **~29.800 mẫu** (an toàn vì `ViQP` lấy từ cụm gốc `origin.zip` không bị đảo sẵn và `ViANLI` đã lọc chặt tương đương 2 chiều).
+* **Cân bằng gradient qua `type_loss_weights`:** Giữ đủ dữ liệu `ViePAWS` và tăng nhẹ trọng số cho nhóm khó/ít mẫu (`np__role_permutation: 1.3–1.4`, `vianli__contra_neg: 1.5`, `vianli__equiv: 1.5`, `viqp__pos_neg: 1.4`) để chống lệch nhãn khi gặp phủ định lệch 1 vế hoặc đảo vai trò.
+* **Hiệu chuẩn hậu huấn luyện:** Fit lại *Temperature Scaling* ($T$) và quét lại ngưỡng quyết định $\tau^* \in [0.35, 0.65]$ trên tập [dev.json](file:///e:/NLP-main/data/gop_3_bo/dev.json) (`1.938` mẫu).
 
 ---
 
 ### 2. Giao thức So sánh 2 Mô hình (`lan1_v2` — 1 bộ vs Mô hình mới — 3 bộ)
 Đánh giá song song 2 mô hình trên cùng **4 mặt cắt test**, báo cáo bảng tổng hợp và `type_breakdown` chi tiết với đầy đủ chỉ số (`Accuracy`, `Precision`, `Recall`, `F1`, `ROC-AUC`, `PR-AUC`, `ECE`):
-1. **`ViePAWS test` (`1.096` mẫu):** Đối chiếu trực tiếp với baseline `lan1_v2` (`93,89%`) để kiểm chứng độ giữ vững kiến thức gốc (chống *catastrophic forgetting*).
-2. **`ViQP test` (`1.000` mẫu: 500 `pos` + 500 `hard_neg`):** Đo mức tăng trên câu hỏi tự nhiên và khả năng phân biệt phạm vi hỏi (`scope`).
-3. **`ViANLI test` (`180` mẫu: 150 `contra` + 30 `equiv`):** Đo mức tăng trên phủ định và mâu thuẫn ngữ nghĩa.
-4. **`Test gộp` (`2.276` mẫu):** Đánh giá năng lực tổng quát hóa đa miền và độ hiệu chuẩn xác suất tổng thể.
+1. **[test_viepaws.json](file:///e:/NLP-main/data/gop_3_bo/test_viepaws.json) (`1.096` mẫu):** Đối chiếu trực tiếp với baseline `lan1_v2` (`93,89%`) để kiểm chứng độ giữ vững kiến thức gốc (chống *catastrophic forgetting*).
+2. **[test_viqp.json](file:///e:/NLP-main/data/gop_3_bo/test_viqp.json) (`1.000` mẫu: 500 `pos`/`pos_neg` + 500 `hard_neg`):** Đo mức tăng trên câu hỏi tự nhiên và khả năng phân biệt phạm vi hỏi (`scope`).
+3. **[test_vianli.json](file:///e:/NLP-main/data/gop_3_bo/test_vianli.json) (`160` mẫu: `150` nhãn `0` vs `10` nhãn `1` — nhãn `1` chiếm `6,25%`):** Đo mức tăng trên phủ định và mâu thuẫn ngữ nghĩa *(lưu ý cỡ mẫu dương nhỏ nên ngoài `F1` tổng cần báo cáo kèm `type_breakdown` gồm `Accuracy` / `Recall` riêng của `vianli__contra_neg`, `vianli__contra_other`, `vianli__equiv` để tránh bị nhiễu)*.
+4. **[test.json](file:///e:/NLP-main/data/gop_3_bo/test.json) (`2.256` mẫu):** Đánh giá năng lực tổng quát hóa đa miền và độ hiệu chuẩn xác suất tổng thể.
 
 ---
 
