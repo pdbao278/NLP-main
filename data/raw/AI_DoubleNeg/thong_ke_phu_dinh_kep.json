@@ -1,0 +1,104 @@
+{
+  "seed": 42,
+  "tong_ngu_canh": 180,
+  "kiem_tra_ro_ri_cau_don": {
+    "train_dev_sentences": 0,
+    "train_test_sentences": 0,
+    "dev_test_sentences": 0
+  },
+  "splits": {
+    "train": {
+      "tong_cap": 240,
+      "theo_nhan": {
+        "0": 120,
+        "1": 120
+      },
+      "theo_cau_truc": {
+        "khong_ai_khong": 40,
+        "khong_bao_gio_khong": 40,
+        "khong_co_gi_khong": 40,
+        "khong_phai_khong": 40,
+        "khong_the_khong": 40,
+        "tu_vung_kep": 40
+      },
+      "theo_bac_do_dai": {
+        "dai": 80,
+        "ngan": 80,
+        "trung_binh": 80
+      },
+      "so_tu_cau_don": {
+        "min": 12,
+        "mean": 27.76,
+        "median": 26.0,
+        "max": 47
+      },
+      "so_tu_cap_cau": {
+        "min": 25,
+        "mean": 55.52,
+        "max": 93
+      }
+    },
+    "dev": {
+      "tong_cap": 48,
+      "theo_nhan": {
+        "0": 24,
+        "1": 24
+      },
+      "theo_cau_truc": {
+        "khong_ai_khong": 8,
+        "khong_bao_gio_khong": 8,
+        "khong_co_gi_khong": 8,
+        "khong_phai_khong": 8,
+        "khong_the_khong": 8,
+        "tu_vung_kep": 8
+      },
+      "theo_bac_do_dai": {
+        "dai": 16,
+        "ngan": 16,
+        "trung_binh": 16
+      },
+      "so_tu_cau_don": {
+        "min": 13,
+        "mean": 27.54,
+        "median": 26.0,
+        "max": 46
+      },
+      "so_tu_cap_cau": {
+        "min": 27,
+        "mean": 55.08,
+        "max": 90
+      }
+    },
+    "test": {
+      "tong_cap": 72,
+      "theo_nhan": {
+        "0": 36,
+        "1": 36
+      },
+      "theo_cau_truc": {
+        "khong_ai_khong": 12,
+        "khong_bao_gio_khong": 12,
+        "khong_co_gi_khong": 12,
+        "khong_phai_khong": 12,
+        "khong_the_khong": 12,
+        "tu_vung_kep": 12
+      },
+      "theo_bac_do_dai": {
+        "dai": 24,
+        "ngan": 24,
+        "trung_binh": 24
+      },
+      "so_tu_cau_don": {
+        "min": 12,
+        "mean": 27.9,
+        "median": 27.0,
+        "max": 45
+      },
+      "so_tu_cap_cau": {
+        "min": 26,
+        "mean": 55.79,
+        "max": 90
+      }
+    }
+  }
+}

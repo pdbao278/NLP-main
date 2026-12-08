@@ -677,6 +677,45 @@ def load_and_build_vianli(
     return result
 
 
+def load_ai_double_neg(
+    raw_dir: Path,
+    *,
+    forbidden_pair_keys: set[tuple[str, str]],
+) -> dict[str, list[dict[str, Any]]]:
+    """Đọc bộ tăng cường phủ định kép (`AI_DoubleNeg`) đã chia sẵn train/dev/test không rò rỉ."""
+    result: dict[str, list[dict[str, Any]]] = {"train": [], "dev": [], "test": []}
+    if not raw_dir.exists():
+        return result
+
+    seen_keys = set(forbidden_pair_keys)
+    for split_name in ("train", "dev", "test"):
+        path = raw_dir / f"double_neg_{split_name}.json"
+        if not path.exists():
+            continue
+        rows = json.loads(path.read_text(encoding="utf-8"))
+        out: list[dict[str, Any]] = []
+        for row in rows:
+            s1 = clean_text(row["sentence1"])
+            s2 = clean_text(row["sentence2"])
+            pk = canonical_pair_key(s1, s2)
+            if pk in seen_keys:
+                continue
+            seen_keys.add(pk)
+            out.append(
+                build_record(
+                    sample_id=str(row["id"]),
+                    sentence1=s1,
+                    sentence2=s2,
+                    label=int(row["label"]),
+                    item_type=str(row["type"]),
+                    source_dataset=str(row.get("source", "AI_DoubleNeg")),
+                    jac_score=float(row["jac_score"]) if row.get("jac_score") is not None else None,
+                )
+            )
+        result[split_name] = out
+    return result
+
+
 def compute_split_stats(records: list[dict[str, Any]]) -> dict[str, Any]:
     """Tính thống kê kiểm chứng 4 trục cân bằng cho một split."""
     n = len(records)
@@ -695,6 +734,13 @@ def compute_split_stats(records: list[dict[str, Any]]) -> dict[str, Any]:
     neg_labels = Counter(int(r["label"]) for r in neg_records)
 
     jacs = [float(r["jac_score"]) for r in records if r.get("jac_score") is not None]
+    w_single = [len(tokenize_words(r["sentence1"])) for r in records] + [
+        len(tokenize_words(r["sentence2"])) for r in records
+    ]
+    w_pair = [
+        len(tokenize_words(r["sentence1"])) + len(tokenize_words(r["sentence2"]))
+        for r in records
+    ]
 
     # Kiểm tra quy ước: mỗi type chỉ gắn đúng 1 nhãn duy nhất
     type_to_labels: dict[str, set[int]] = defaultdict(set)
@@ -722,6 +768,18 @@ def compute_split_stats(records: list[dict[str, Any]]) -> dict[str, Any]:
             "nhan_0": neg_labels[0],
             "nhan_1": neg_labels[1],
             "ty_le_nhan_1_pct": round(100.0 * neg_labels[1] / max(1, len(neg_records)), 2),
+        },
+        "so_tu_cau_don": {
+            "min": int(min(w_single)) if w_single else 0,
+            "mean": round(float(np.mean(w_single)), 2) if w_single else 0.0,
+            "p95": round(float(np.percentile(w_single, 95)), 1) if w_single else 0.0,
+            "max": int(max(w_single)) if w_single else 0,
+        },
+        "so_tu_cap_cau": {
+            "min": int(min(w_pair)) if w_pair else 0,
+            "mean": round(float(np.mean(w_pair)), 2) if w_pair else 0.0,
+            "p95": round(float(np.percentile(w_pair, 95)), 1) if w_pair else 0.0,
+            "max": int(max(w_pair)) if w_pair else 0,
         },
         "jaccard_trung_binh_pct": round(float(np.mean(jacs)), 2) if jacs else 0.0,
         "type_vi_pham_da_nhan": invalid_types,
@@ -777,12 +835,28 @@ def main() -> None:
         raw_dir / "ViANLI",
         forbidden_pair_keys=used_keys,
     )
+    used_keys |= {
+        canonical_pair_key(r["sentence1"], r["sentence2"])
+        for split_list in vianli.values()
+        for r in split_list
+    }
 
-    # 4. Gộp 3 nguồn & kiểm tra rò rỉ chéo giữa train / dev / test
+    # 3b. Bộ tăng cường phủ định kép AI_DoubleNeg (cân bằng nhãn, cấu trúc & độ dài)
+    ai_double_neg = load_ai_double_neg(
+        raw_dir / "AI_DoubleNeg",
+        forbidden_pair_keys=used_keys,
+    )
+
+    # 4. Gộp các nguồn & kiểm tra rò rỉ chéo giữa train / dev / test
     merged: dict[str, list[dict[str, Any]]] = {}
     rng = random.Random(seed)
     for split_name in ("train", "dev", "test"):
-        combined = viepaws[split_name] + viqp[split_name] + vianli[split_name]
+        combined = (
+            viepaws[split_name]
+            + viqp[split_name]
+            + vianli[split_name]
+            + ai_double_neg[split_name]
+        )
         if split_name == "train":
             rng.shuffle(combined)
         merged[split_name] = combined
@@ -825,18 +899,29 @@ def main() -> None:
         json.dumps(vianli["test"], ensure_ascii=False, indent=2),
         encoding="utf-8",
     )
+    if ai_double_neg["test"]:
+        (out_dir / "test_double_neg.json").write_text(
+            json.dumps(ai_double_neg["test"], ensure_ascii=False, indent=2),
+            encoding="utf-8",
+        )
+
+    nguon_list = ["ViePAWS", "ViQP (origin.zip)", "ViANLI"]
+    test_tach = {
+        "test_viepaws": len(viepaws["test"]),
+        "test_viqp": len(viqp["test"]),
+        "test_vianli": len(vianli["test"]),
+    }
+    if ai_double_neg["test"]:
+        nguon_list.append("AI_DoubleNeg (phủ định kép tăng cường)")
+        test_tach["test_double_neg"] = len(ai_double_neg["test"])
 
     summary = {
         "seed": seed,
-        "nguon_du_lieu": ["ViePAWS", "ViQP (origin.zip)", "ViANLI"],
+        "nguon_du_lieu": nguon_list,
         "khong_dung_hard_pairs": True,
         "kiem_tra_ro_ri_cheo": leakage,
         "splits": {s: compute_split_stats(merged[s]) for s in ("train", "dev", "test")},
-        "test_tach_nguon": {
-            "test_viepaws": len(viepaws["test"]),
-            "test_viqp": len(viqp["test"]),
-            "test_vianli": len(vianli["test"]),
-        },
+        "test_tach_nguon": test_tach,
     }
     (out_dir / "thong_ke_gop.json").write_text(
         json.dumps(summary, ensure_ascii=False, indent=2),

@@ -11123,9 +11123,9 @@
     "jac_score": 50.0
   },
   {
-    "id": "viqp_dev_pos_91073a60a599",
-    "sentence1": "Tại sao uống rượu bia sau khi tập luyện có thể gây hại cho sức khỏe?",
-    "sentence2": "Tại vì sao không nên uống rượu bia sau khi tập luyện?",
+    "id": "viqp_dev_pos_0d7b070aab0c",
+    "sentence1": "Tại sao không nên uống rượu bia sau khi tập thể dục?",
+    "sentence2": "Tại sao uống rượu bia sau khi tập luyện có thể gây hại cho sức khỏe?",
     "label": 1,
     "type": "viqp__pos_neg",
     "source": "ViQP",
@@ -11204,8 +11204,8 @@
     "jac_score": 50.0
   },
   {
-    "id": "viqp_dev_pos_940c34b045f6",
-    "sentence1": "Khi không chịu lao động mà chỉ biết ăn thì có thể gọi tính cách của họ bằng từ gì?",
+    "id": "viqp_dev_pos_04b61377cd0a",
+    "sentence1": "Khi không chịu làm việc mà chỉ biết ăn thì có thể gọi tính cách của họ bằng từ gì?",
     "sentence2": "Một người chỉ biết ăn mà không chịu làm việc hoặc lao động thì có thể gọi tính cách người đó bằng từ gì?",
     "label": 1,
     "type": "viqp__pos_neg",
@@ -11222,9 +11222,9 @@
     "jac_score": 73.33
   },
   {
-    "id": "viqp_dev_pos_b8bb15b7b4ec",
+    "id": "viqp_dev_pos_0c39b4f19feb",
     "sentence1": "Ai là người hay sử dụng mỹ phẩm không rõ nguồn gốc?",
-    "sentence2": "Người nào là người thường sử dụng mỹ phẩm không rõ nguồn gốc?",
+    "sentence2": "Ai là người thường sử dụng mĩ phẩm không rõ nguồn gốc?",
     "label": 1,
     "type": "viqp__pos_neg",
     "source": "ViQP",
@@ -11258,8 +11258,8 @@
     "jac_score": 83.33
   },
   {
-    "id": "viqp_dev_pos_a0570b39d8c5",
-    "sentence1": "Cạo gió, xoa bóp không thể mang lại hiệu quả trong điều trị gì?",
+    "id": "viqp_dev_pos_300020a0340b",
+    "sentence1": "Cạo gió và xoa bóp không mang lại hiệu quả trong điều trị gì?",
     "sentence2": "Cạo gió, xoa bóp không đem lại hiệu quả trong điều trị gì?",
     "label": 1,
     "type": "viqp__pos_neg",
@@ -11276,9 +11276,27 @@
     "jac_score": 89.47
   },
   {
-    "id": "viqp_dev_pos_c79fd20de945",
-    "sentence1": "Nga có những loại tiền tệ nào?",
-    "sentence2": "Những loại tiền tệ nào được Nga sử dụng?",
+    "id": "viqp_dev_pos_081202cf9060",
+    "sentence1": "CPU có tốc độ xử lý nhanh nhất hiện nay là gì?",
+    "sentence2": "Tốc độ xử lý nhanh nhất hiện nay thuộc về CPU nào?",
+    "label": 1,
+    "type": "viqp__pos",
+    "source": "ViQP",
+    "jac_score": 60.0
+  },
+  {
+    "id": "viqp_dev_pos_3bf93e516801",
+    "sentence1": "Bạn hãy kể tên những nghệ sĩ nổi tiếng trong lĩnh vực trống?",
+    "sentence2": "Những nghệ sĩ nổi tiếng trong lĩnh vực trống là ai?",
+    "label": 1,
+    "type": "viqp__pos",
+    "source": "ViQP",
+    "jac_score": 60.0
+  },
+  {
+    "id": "viqp_dev_pos_e84cadc4a977",
+    "sentence1": "Dạng viêm khớp thường gặp nhất là gì?",
+    "sentence2": "Dạng viêm khớp phổ biến nhất là gì?",
     "label": 1,
     "type": "viqp__pos",
     "source": "ViQP",
@@ -11303,15 +11321,6 @@
     "jac_score": 60.0
   },
   {
-    "id": "viqp_dev_pos_81acb6033fee",
-    "sentence1": "Tác phẩm nào được coi là tác phẩm kinh điển nhất của Tố Hữu?",
-    "sentence2": "Nhà thơ Tố Hữu có tác phẩm nào là kinh điển nhất?",
-    "label": 1,
-    "type": "viqp__pos",
-    "source": "ViQP",
-    "jac_score": 60.0
-  },
-  {
     "id": "viqp_dev_pos_61d05c01fd39",
     "sentence1": "Kí hiệu của Đức quốc xã là gì?",
     "sentence2": "Biểu tượng của Đức quốc xã là gì?",
@@ -11321,18 +11330,18 @@
     "jac_score": 60.0
   },
   {
-    "id": "viqp_dev_pos_7f2a983a0c65",
-    "sentence1": "Số điện thoại của mẹ bạn là bao nhiêu?",
-    "sentence2": "SĐT của mẹ bạn là bao nhiêu?",
+    "id": "viqp_dev_pos_81acb6033fee",
+    "sentence1": "Tác phẩm nào được coi là tác phẩm kinh điển nhất của Tố Hữu?",
+    "sentence2": "Nhà thơ Tố Hữu có tác phẩm nào là kinh điển nhất?",
     "label": 1,
     "type": "viqp__pos",
     "source": "ViQP",
     "jac_score": 60.0
   },
   {
-    "id": "viqp_dev_pos_e84cadc4a977",
-    "sentence1": "Dạng viêm khớp thường gặp nhất là gì?",
-    "sentence2": "Dạng viêm khớp phổ biến nhất là gì?",
+    "id": "viqp_dev_pos_c79fd20de945",
+    "sentence1": "Nga có những loại tiền tệ nào?",
+    "sentence2": "Những loại tiền tệ nào được Nga sử dụng?",
     "label": 1,
     "type": "viqp__pos",
     "source": "ViQP",
@@ -11348,15 +11357,6 @@
     "jac_score": 60.0
   },
   {
-    "id": "viqp_dev_pos_081202cf9060",
-    "sentence1": "CPU có tốc độ xử lý nhanh nhất hiện nay là gì?",
-    "sentence2": "Tốc độ xử lý nhanh nhất hiện nay thuộc về CPU nào?",
-    "label": 1,
-    "type": "viqp__pos",
-    "source": "ViQP",
-    "jac_score": 60.0
-  },
-  {
     "id": "viqp_dev_pos_81ba64c4e9e4",
     "sentence1": "Sân vận động Mile High nằm ở đâu?",
     "sentence2": "Sân vận động Mile High nằm nơi nào?",
@@ -11366,18 +11366,18 @@
     "jac_score": 60.0
   },
   {
-    "id": "viqp_dev_pos_3bf93e516801",
-    "sentence1": "Bạn hãy kể tên những nghệ sĩ nổi tiếng trong lĩnh vực trống?",
-    "sentence2": "Những nghệ sĩ nổi tiếng trong lĩnh vực trống là ai?",
+    "id": "viqp_dev_pos_d7f030984335",
+    "sentence1": "Bao nhiêu người đã biểu tình ủng hộ cựu tổng thống Bolsonaro?",
+    "sentence2": "Bolsonaro là cựu tổng thống bị biểu tình bơi bao nhiêu người?",
     "label": 1,
     "type": "viqp__pos",
     "source": "ViQP",
     "jac_score": 60.0
   },
   {
-    "id": "viqp_dev_pos_d7f030984335",
-    "sentence1": "Bao nhiêu người đã biểu tình ủng hộ cựu tổng thống Bolsonaro?",
-    "sentence2": "Bolsonaro là cựu tổng thống bị biểu tình bơi bao nhiêu người?",
+    "id": "viqp_dev_pos_7f2a983a0c65",
+    "sentence1": "Số điện thoại của mẹ bạn là bao nhiêu?",
+    "sentence2": "SĐT của mẹ bạn là bao nhiêu?",
     "label": 1,
     "type": "viqp__pos",
     "source": "ViQP",
@@ -11402,24 +11402,6 @@
     "jac_score": 60.87
   },
   {
-    "id": "viqp_dev_pos_c7afcd139a96",
-    "sentence1": "Để điều khiển rắn, những người nghệ sĩ Ấn Độ đã sử dụng loại nhạc cụ gì?",
-    "sentence2": "Những nghệ sĩ Ấn Độ điều khiển rắn loại nhạc cụ nào?",
-    "label": 1,
-    "type": "viqp__pos",
-    "source": "ViQP",
-    "jac_score": 61.11
-  },
-  {
-    "id": "viqp_dev_pos_7effc920b4d6",
-    "sentence1": "Thiết bị nào hỗ trợ con người trong việc giặt quần áo?",
-    "sentence2": "Thiết bị mà con người sử dụng để hỗ trợ trong việc giặt quần áo là gì?",
-    "label": 1,
-    "type": "viqp__pos",
-    "source": "ViQP",
-    "jac_score": 61.11
-  },
-  {
     "id": "viqp_dev_pos_71084856c3bd",
     "sentence1": "Quỹ bảo hiểm y tế thanh toán bao nhiêu tỷ đồng chi phí điều trị cho bệnh nhân?",
     "sentence2": "Quỹ bảo hiểm y tế thanh toán bao nhiêu tỷ đồng?",
@@ -11438,18 +11420,36 @@
     "jac_score": 61.11
   },
   {
-    "id": "viqp_dev_pos_28b86ba9c345",
-    "sentence1": "Loại xe nào cần vào số thì mới di chuyển được?",
-    "sentence2": "Loại phương tiện giao thông đường bộ nào cần vào số thì mới di chuyển được?",
+    "id": "viqp_dev_pos_c7afcd139a96",
+    "sentence1": "Để điều khiển rắn, những người nghệ sĩ Ấn Độ đã sử dụng loại nhạc cụ gì?",
+    "sentence2": "Những nghệ sĩ Ấn Độ điều khiển rắn loại nhạc cụ nào?",
+    "label": 1,
+    "type": "viqp__pos",
+    "source": "ViQP",
+    "jac_score": 61.11
+  },
+  {
+    "id": "viqp_dev_pos_7effc920b4d6",
+    "sentence1": "Thiết bị nào hỗ trợ con người trong việc giặt quần áo?",
+    "sentence2": "Thiết bị mà con người sử dụng để hỗ trợ trong việc giặt quần áo là gì?",
+    "label": 1,
+    "type": "viqp__pos",
+    "source": "ViQP",
+    "jac_score": 61.11
+  },
+  {
+    "id": "viqp_dev_pos_23362d04e9eb",
+    "sentence1": "Tại sao người ta lo ngại các đàn gián mang mầm bệnh?",
+    "sentence2": "Nguyên do là gì khi người ta lo ngại các đàn gián mang mầm bệnh?",
     "label": 1,
     "type": "viqp__pos",
     "source": "ViQP",
     "jac_score": 58.82
   },
   {
-    "id": "viqp_dev_pos_23362d04e9eb",
-    "sentence1": "Tại sao người ta lo ngại các đàn gián mang mầm bệnh?",
-    "sentence2": "Nguyên do là gì khi người ta lo ngại các đàn gián mang mầm bệnh?",
+    "id": "viqp_dev_pos_28b86ba9c345",
+    "sentence1": "Loại xe nào cần vào số thì mới di chuyển được?",
+    "sentence2": "Loại phương tiện giao thông đường bộ nào cần vào số thì mới di chuyển được?",
     "label": 1,
     "type": "viqp__pos",
     "source": "ViQP",
@@ -11465,27 +11465,18 @@
     "jac_score": 58.82
   },
   {
-    "id": "viqp_dev_pos_b62261898fbc",
-    "sentence1": "Nhà thơ yêu nước Nguyễn Đình Chiểu là ai?",
-    "sentence2": "Nhà thơ yêu nước Nguyễn Đình Chiểu là người như thế nào?",
+    "id": "viqp_dev_pos_e6a1ed4866d8",
+    "sentence1": "Đồng Yen quy đổi ra đồng USD là bao nhiêu?",
+    "sentence2": "Giá trị là bao nhiêu khi quy đổi đồng Yen sang đồng USD?",
     "label": 1,
     "type": "viqp__pos",
     "source": "ViQP",
     "jac_score": 61.54
   },
   {
-    "id": "viqp_dev_pos_36866b4d8ced",
+    "id": "viqp_dev_pos_badddb8fcfdb",
     "sentence1": "Thành phố đáng sống nhất thế giới có tên là gì?",
-    "sentence2": "Nơi nào là thành phố đáng sống nhất thế giới?",
-    "label": 1,
-    "type": "viqp__pos",
-    "source": "ViQP",
-    "jac_score": 61.54
-  },
-  {
-    "id": "viqp_dev_pos_8feb30b75235",
-    "sentence1": "Bé được bác sĩ chuẩn đoán mắc hội chứng gì?",
-    "sentence2": "Hội chứng mà bác sĩ chuẩn đoán cho bé là gì?",
+    "sentence2": "Chỗ nào là thành phố đáng sống nhất thế giới?",
     "label": 1,
     "type": "viqp__pos",
     "source": "ViQP",
@@ -11501,9 +11492,9 @@
     "jac_score": 61.54
   },
   {
-    "id": "viqp_dev_pos_fa402fcc45fa",
-    "sentence1": "Kem cạo râu có lợi ích gì cho người sử dụng?",
-    "sentence2": "Lợi ích khi sử dụng kem cạo râu là gì?",
+    "id": "viqp_dev_pos_b62261898fbc",
+    "sentence1": "Nhà thơ yêu nước Nguyễn Đình Chiểu là ai?",
+    "sentence2": "Nhà thơ yêu nước Nguyễn Đình Chiểu là người như thế nào?",
     "label": 1,
     "type": "viqp__pos",
     "source": "ViQP",
@@ -11519,9 +11510,18 @@
     "jac_score": 61.54
   },
   {
-    "id": "viqp_dev_pos_e6a1ed4866d8",
-    "sentence1": "Đồng Yen quy đổi ra đồng USD là bao nhiêu?",
-    "sentence2": "Giá trị là bao nhiêu khi quy đổi đồng Yen sang đồng USD?",
+    "id": "viqp_dev_pos_fa402fcc45fa",
+    "sentence1": "Kem cạo râu có lợi ích gì cho người sử dụng?",
+    "sentence2": "Lợi ích khi sử dụng kem cạo râu là gì?",
+    "label": 1,
+    "type": "viqp__pos",
+    "source": "ViQP",
+    "jac_score": 61.54
+  },
+  {
+    "id": "viqp_dev_pos_8feb30b75235",
+    "sentence1": "Bé được bác sĩ chuẩn đoán mắc hội chứng gì?",
+    "sentence2": "Hội chứng mà bác sĩ chuẩn đoán cho bé là gì?",
     "label": 1,
     "type": "viqp__pos",
     "source": "ViQP",
@@ -11537,9 +11537,9 @@
     "jac_score": 61.54
   },
   {
-    "id": "viqp_dev_pos_2269de2a2efc",
-    "sentence1": "Bang nào ở Đức có thủ đô là Stuttgart?",
-    "sentence2": "Thủ đô Stuttgart của nước Đức nằm ở bang nào?",
+    "id": "viqp_dev_pos_9c5681b53ae4",
+    "sentence1": "Tên của loài hoa nhỏ nhất trên thế giới là gì?",
+    "sentence2": "Loài hoa nào nhỏ nhất trên thế giới?",
     "label": 1,
     "type": "viqp__pos",
     "source": "ViQP",
@@ -11555,27 +11555,27 @@
     "jac_score": 58.33
   },
   {
+    "id": "viqp_dev_pos_937c79576967",
+    "sentence1": "Bang nào ở Đức có thủ đô là Stuttgart?",
+    "sentence2": "Thủ đô Stuttgart nằm ở bang nào của nước Đức?",
+    "label": 1,
+    "type": "viqp__pos",
+    "source": "ViQP",
+    "jac_score": 58.33
+  },
+  {
+    "id": "viqp_dev_pos_695c1e0fde0d",
+    "sentence1": "Tình trạng của bệnh nhi khi nhập viện?",
+    "sentence2": "Bệnh nhi khi nhập viện có tình trạng như thế nào?",
+    "label": 1,
+    "type": "viqp__pos",
+    "source": "ViQP",
+    "jac_score": 58.33
+  },
+  {
     "id": "viqp_dev_pos_91ef579b26ba",
     "sentence1": "Tỷ lệ người mắc bệnh Marfan là bao nhiêu?",
     "sentence2": "Người mắc hội chứng Marfan có tỷ lệ bao nhiêu?",
-    "label": 1,
-    "type": "viqp__pos",
-    "source": "ViQP",
-    "jac_score": 58.33
-  },
-  {
-    "id": "viqp_dev_pos_64f0d4ac886d",
-    "sentence1": "Vì sao phải mở thêm các trạm cấp cứu?",
-    "sentence2": "Lí do gì phải mở thêm các trạm cấp cứu?",
-    "label": 1,
-    "type": "viqp__pos",
-    "source": "ViQP",
-    "jac_score": 58.33
-  },
-  {
-    "id": "viqp_dev_pos_a663a3b8f3b2",
-    "sentence1": "Người mù màu sẽ nhìn mọi vật ra màu gì?",
-    "sentence2": "Màu gì người mù màu thấy được khi nhìn mọi vật?",
     "label": 1,
     "type": "viqp__pos",
     "source": "ViQP",
@@ -11591,22 +11591,67 @@
     "jac_score": 58.33
   },
   {
-    "id": "viqp_dev_pos_9c5681b53ae4",
-    "sentence1": "Tên của loài hoa nhỏ nhất trên thế giới là gì?",
-    "sentence2": "Loài hoa nào nhỏ nhất trên thế giới?",
+    "id": "viqp_dev_pos_a663a3b8f3b2",
+    "sentence1": "Người mù màu sẽ nhìn mọi vật ra màu gì?",
+    "sentence2": "Màu gì người mù màu thấy được khi nhìn mọi vật?",
     "label": 1,
     "type": "viqp__pos",
     "source": "ViQP",
     "jac_score": 58.33
   },
   {
-    "id": "viqp_dev_pos_695c1e0fde0d",
-    "sentence1": "Tình trạng của bệnh nhi khi nhập viện?",
-    "sentence2": "Bệnh nhi khi nhập viện có tình trạng như thế nào?",
+    "id": "viqp_dev_pos_64f0d4ac886d",
+    "sentence1": "Vì sao phải mở thêm các trạm cấp cứu?",
+    "sentence2": "Lí do gì phải mở thêm các trạm cấp cứu?",
     "label": 1,
     "type": "viqp__pos",
     "source": "ViQP",
     "jac_score": 58.33
+  },
+  {
+    "id": "viqp_dev_pos_4d43b0ddc4d9",
+    "sentence1": "AI trong y tế có vai trò gì?",
+    "sentence2": "AI có vai trò gì?",
+    "label": 1,
+    "type": "viqp__pos",
+    "source": "ViQP",
+    "jac_score": 62.5
+  },
+  {
+    "id": "viqp_dev_pos_2984ebcc72c2",
+    "sentence1": "Thứ tiếng được dùng trong game \"The Sims\" là loại ngôn ngữ nào?",
+    "sentence2": "Thứ tiếng mà game \"The Sims\" sử dụng là loại ngôn ngữ nào?",
+    "label": 1,
+    "type": "viqp__pos",
+    "source": "ViQP",
+    "jac_score": 62.5
+  },
+  {
+    "id": "viqp_dev_pos_062069204259",
+    "sentence1": "Bánh xe màu có những màu nào?",
+    "sentence2": "Bánh xe màu có những màu sắc gì?",
+    "label": 1,
+    "type": "viqp__pos",
+    "source": "ViQP",
+    "jac_score": 62.5
+  },
+  {
+    "id": "viqp_dev_pos_fd9c5afbd0a9",
+    "sentence1": "Hiện giờ em bé ra sao?",
+    "sentence2": "Hiện tại em bé gái ra sao?",
+    "label": 1,
+    "type": "viqp__pos",
+    "source": "ViQP",
+    "jac_score": 62.5
+  },
+  {
+    "id": "viqp_dev_pos_52d143ed7ea4",
+    "sentence1": "Cái gì đã huỷ hoại nhiều cậu bé nghèo ở New Orleans?",
+    "sentence2": "Nhiều cậu bé nghèo ở New Orleans đã bị hủy hoại bởi điều gì?",
+    "label": 1,
+    "type": "viqp__pos",
+    "source": "ViQP",
+    "jac_score": 62.5
   },
   {
     "id": "viqp_dev_pos_6d206b4f909a",
@@ -11627,45 +11672,9 @@
     "jac_score": 62.5
   },
   {
-    "id": "viqp_dev_pos_062069204259",
-    "sentence1": "Bánh xe màu có những màu nào?",
-    "sentence2": "Bánh xe màu có những màu sắc gì?",
-    "label": 1,
-    "type": "viqp__pos",
-    "source": "ViQP",
-    "jac_score": 62.5
-  },
-  {
-    "id": "viqp_dev_pos_2984ebcc72c2",
-    "sentence1": "Thứ tiếng được dùng trong game \"The Sims\" là loại ngôn ngữ nào?",
-    "sentence2": "Thứ tiếng mà game \"The Sims\" sử dụng là loại ngôn ngữ nào?",
-    "label": 1,
-    "type": "viqp__pos",
-    "source": "ViQP",
-    "jac_score": 62.5
-  },
-  {
-    "id": "viqp_dev_pos_52d143ed7ea4",
-    "sentence1": "Cái gì đã huỷ hoại nhiều cậu bé nghèo ở New Orleans?",
-    "sentence2": "Nhiều cậu bé nghèo ở New Orleans đã bị hủy hoại bởi điều gì?",
-    "label": 1,
-    "type": "viqp__pos",
-    "source": "ViQP",
-    "jac_score": 62.5
-  },
-  {
-    "id": "viqp_dev_pos_6bb4229331f0",
-    "sentence1": "Viết tắt cho trinitrotoluene là gì?",
-    "sentence2": "Trinitrotoluene có từ viết tắt là gì?",
-    "label": 1,
-    "type": "viqp__pos",
-    "source": "ViQP",
-    "jac_score": 62.5
-  },
-  {
-    "id": "viqp_dev_pos_4d43b0ddc4d9",
-    "sentence1": "AI trong y tế có vai trò gì?",
-    "sentence2": "AI có vai trò gì?",
+    "id": "viqp_dev_pos_81783a3f110c",
+    "sentence1": "Dân gian gọi trường hợp này là gì?",
+    "sentence2": "Dân gian gọi là gì?",
     "label": 1,
     "type": "viqp__pos",
     "source": "ViQP",
@@ -11681,6 +11690,15 @@
     "jac_score": 62.5
   },
   {
+    "id": "viqp_dev_pos_6bb4229331f0",
+    "sentence1": "Viết tắt cho trinitrotoluene là gì?",
+    "sentence2": "Trinitrotoluene có từ viết tắt là gì?",
+    "label": 1,
+    "type": "viqp__pos",
+    "source": "ViQP",
+    "jac_score": 62.5
+  },
+  {
     "id": "viqp_dev_pos_34232aee7499",
     "sentence1": "Loại nhạc cụ nào có số phím màu trắng nhiều hơn đen?",
     "sentence2": "Sở hữu số lượng phím trắng nhiều hơn phím đen là loại nhạc cụ nào?",
@@ -11690,22 +11708,112 @@
     "jac_score": 62.5
   },
   {
-    "id": "viqp_dev_pos_fd9c5afbd0a9",
-    "sentence1": "Hiện giờ em bé ra sao?",
-    "sentence2": "Hiện tại em bé gái ra sao?",
+    "id": "viqp_dev_pos_9c1a4bc58130",
+    "sentence1": "Bộ phận nào của cây cung cấp độ sáng cho cây?",
+    "sentence2": "Cây nhờ vào bộ phận nào để được cung cấp độ sáng?",
     "label": 1,
     "type": "viqp__pos",
     "source": "ViQP",
-    "jac_score": 62.5
+    "jac_score": 57.14
   },
   {
-    "id": "viqp_dev_pos_81783a3f110c",
-    "sentence1": "Dân gian gọi trường hợp này là gì?",
-    "sentence2": "Dân gian gọi là gì?",
+    "id": "viqp_dev_pos_2cf46553d417",
+    "sentence1": "Các đám mây được hình thành như thế nào?",
+    "sentence2": "Quá trình hình thành của các đám mây diễn ra như thế nào?",
     "label": 1,
     "type": "viqp__pos",
     "source": "ViQP",
-    "jac_score": 62.5
+    "jac_score": 57.14
+  },
+  {
+    "id": "viqp_dev_pos_c8e3025c6423",
+    "sentence1": "Việc gì ảnh hưởng đến sự cương cứng ở nam giới?",
+    "sentence2": "Điều gì tác động đến sự cương cứng ở nam giới?",
+    "label": 1,
+    "type": "viqp__pos",
+    "source": "ViQP",
+    "jac_score": 57.14
+  },
+  {
+    "id": "viqp_dev_pos_6bc31fc08516",
+    "sentence1": "Số người mắc bệnh tiểu đường dưới 70 tuổi dự kiến vào năm 2050 là bao nhiêu?",
+    "sentence2": "Ở năm 2050 con người mắc bệnh tiểu đường thấp hơn 70 tuổi là bao nhiêu?",
+    "label": 1,
+    "type": "viqp__pos",
+    "source": "ViQP",
+    "jac_score": 57.14
+  },
+  {
+    "id": "viqp_dev_pos_66a57e8ca31b",
+    "sentence1": "Tại sao mối quan hệ giữa 2 người kết thúc?",
+    "sentence2": "Mối quan hệ giữa 2 người kết thúc là do lí do gì?",
+    "label": 1,
+    "type": "viqp__pos",
+    "source": "ViQP",
+    "jac_score": 57.14
+  },
+  {
+    "id": "viqp_dev_pos_9854dfa847d7",
+    "sentence1": "Jean Nicolet là ai?",
+    "sentence2": "Người có tên Jean Nicolet là ai?",
+    "label": 1,
+    "type": "viqp__pos",
+    "source": "ViQP",
+    "jac_score": 57.14
+  },
+  {
+    "id": "viqp_dev_pos_3cd4ee19539c",
+    "sentence1": "Điểm JLPT của Nhật bao nhiêu là đậu?",
+    "sentence2": "Để đậu chứng chỉ JLPT của Nhật, số điểm cần có là bao nhiêu?",
+    "label": 1,
+    "type": "viqp__pos",
+    "source": "ViQP",
+    "jac_score": 57.14
+  },
+  {
+    "id": "viqp_dev_pos_7b4229d84eef",
+    "sentence1": "Tính năng của Beta-z được quảng bá như thế nào?",
+    "sentence2": "Hiệu quả của Beta-z được quảng cáo như thế nào?",
+    "label": 1,
+    "type": "viqp__pos",
+    "source": "ViQP",
+    "jac_score": 57.14
+  },
+  {
+    "id": "viqp_dev_pos_a2db543aef6b",
+    "sentence1": "Sữa bò được sản xuất thành các loại thức uống nào?",
+    "sentence2": "Các loại thức uống nào được làm ra từ sữa bò?",
+    "label": 1,
+    "type": "viqp__pos",
+    "source": "ViQP",
+    "jac_score": 57.14
+  },
+  {
+    "id": "viqp_dev_pos_6b9e26459d6d",
+    "sentence1": "Người có biệt danh CR7 có tên họ đầy đủ là gì?",
+    "sentence2": "Họ tên đầy đủ của người được mệnh danh là CR7?",
+    "label": 1,
+    "type": "viqp__pos",
+    "source": "ViQP",
+    "jac_score": 57.14
+  },
+  {
+    "id": "viqp_dev_pos_d19cba4c3c37",
+    "sentence1": "Bệnh viện nhi đồng 1 đã thực hiện mổ tim trong bao nhiêu năm cho đến nay?",
+    "sentence2": "Bao nhiêu năm tất cả bệnh viện nhi đồng 1 thực hiện các ca mổ tim?",
+    "label": 1,
+    "type": "viqp__pos",
+    "source": "ViQP",
+    "jac_score": 57.14
+  },
+  {
+    "id": "viqp_dev_pos_b9b37ba065c2",
+    "sentence1": "Yếu tố nào ảnh hưởng đến sự phát triển của cây?",
+    "sentence2": "Sự phát triển của cây chịu ảnh hưởng của tác nhân nào?",
+    "label": 1,
+    "type": "viqp__pos",
+    "source": "ViQP",
+    "jac_score": 57.14
   },
   {
     "id": "viqp_dev_pos_7a535608d72b",
@@ -11726,81 +11834,9 @@
     "jac_score": 57.14
   },
   {
-    "id": "viqp_dev_pos_ab6d9fd4e88a",
-    "sentence1": "Sự tôn kính cha mẹ là yêu cầu hàng đầu của tôn giáo nào?",
-    "sentence2": "Tôn giáo nào yêu cầu phải tôn kính cha mẹ?",
-    "label": 1,
-    "type": "viqp__pos",
-    "source": "ViQP",
-    "jac_score": 57.14
-  },
-  {
-    "id": "viqp_dev_pos_6bc31fc08516",
-    "sentence1": "Số người mắc bệnh tiểu đường dưới 70 tuổi dự kiến vào năm 2050 là bao nhiêu?",
-    "sentence2": "Ở năm 2050 con người mắc bệnh tiểu đường thấp hơn 70 tuổi là bao nhiêu?",
-    "label": 1,
-    "type": "viqp__pos",
-    "source": "ViQP",
-    "jac_score": 57.14
-  },
-  {
-    "id": "viqp_dev_pos_c8e3025c6423",
-    "sentence1": "Việc gì ảnh hưởng đến sự cương cứng ở nam giới?",
-    "sentence2": "Điều gì tác động đến sự cương cứng ở nam giới?",
-    "label": 1,
-    "type": "viqp__pos",
-    "source": "ViQP",
-    "jac_score": 57.14
-  },
-  {
-    "id": "viqp_dev_pos_6b9e26459d6d",
-    "sentence1": "Người có biệt danh CR7 có tên họ đầy đủ là gì?",
-    "sentence2": "Họ tên đầy đủ của người được mệnh danh là CR7?",
-    "label": 1,
-    "type": "viqp__pos",
-    "source": "ViQP",
-    "jac_score": 57.14
-  },
-  {
-    "id": "viqp_dev_pos_3cd4ee19539c",
-    "sentence1": "Điểm JLPT của Nhật bao nhiêu là đậu?",
-    "sentence2": "Để đậu chứng chỉ JLPT của Nhật, số điểm cần có là bao nhiêu?",
-    "label": 1,
-    "type": "viqp__pos",
-    "source": "ViQP",
-    "jac_score": 57.14
-  },
-  {
     "id": "viqp_dev_pos_83bdad4fdc5c",
     "sentence1": "Đồng baht quy đổi được bao nhiêu tiền Việt?",
     "sentence2": "Tiền Việt sẽ là bao nhiêu khi quy đổi từ đồng Baht sang?",
-    "label": 1,
-    "type": "viqp__pos",
-    "source": "ViQP",
-    "jac_score": 57.14
-  },
-  {
-    "id": "viqp_dev_pos_7b4229d84eef",
-    "sentence1": "Tính năng của Beta-z được quảng bá như thế nào?",
-    "sentence2": "Hiệu quả của Beta-z được quảng cáo như thế nào?",
-    "label": 1,
-    "type": "viqp__pos",
-    "source": "ViQP",
-    "jac_score": 57.14
-  },
-  {
-    "id": "viqp_dev_pos_2cf46553d417",
-    "sentence1": "Các đám mây được hình thành như thế nào?",
-    "sentence2": "Quá trình hình thành của các đám mây diễn ra như thế nào?",
-    "label": 1,
-    "type": "viqp__pos",
-    "source": "ViQP",
-    "jac_score": 57.14
-  },
-  {
-    "id": "viqp_dev_pos_66a57e8ca31b",
-    "sentence1": "Tại sao mối quan hệ giữa 2 người kết thúc?",
-    "sentence2": "Mối quan hệ giữa 2 người kết thúc là do lí do gì?",
     "label": 1,
     "type": "viqp__pos",
     "source": "ViQP",
@@ -11816,45 +11852,9 @@
     "jac_score": 57.14
   },
   {
-    "id": "viqp_dev_pos_a2db543aef6b",
-    "sentence1": "Sữa bò được sản xuất thành các loại thức uống nào?",
-    "sentence2": "Các loại thức uống nào được làm ra từ sữa bò?",
-    "label": 1,
-    "type": "viqp__pos",
-    "source": "ViQP",
-    "jac_score": 57.14
-  },
-  {
-    "id": "viqp_dev_pos_d19cba4c3c37",
-    "sentence1": "Bệnh viện nhi đồng 1 đã thực hiện mổ tim trong bao nhiêu năm cho đến nay?",
-    "sentence2": "Bao nhiêu năm tất cả bệnh viện nhi đồng 1 thực hiện các ca mổ tim?",
-    "label": 1,
-    "type": "viqp__pos",
-    "source": "ViQP",
-    "jac_score": 57.14
-  },
-  {
-    "id": "viqp_dev_pos_9854dfa847d7",
-    "sentence1": "Jean Nicolet là ai?",
-    "sentence2": "Người có tên Jean Nicolet là ai?",
-    "label": 1,
-    "type": "viqp__pos",
-    "source": "ViQP",
-    "jac_score": 57.14
-  },
-  {
-    "id": "viqp_dev_pos_9c1a4bc58130",
-    "sentence1": "Bộ phận nào của cây cung cấp độ sáng cho cây?",
-    "sentence2": "Cây nhờ vào bộ phận nào để được cung cấp độ sáng?",
-    "label": 1,
-    "type": "viqp__pos",
-    "source": "ViQP",
-    "jac_score": 57.14
-  },
-  {
-    "id": "viqp_dev_pos_380f885c8edc",
-    "sentence1": "Yếu tố nào ảnh hưởng đến sự phát triển của cây?",
-    "sentence2": "Nhân tố nào tác động đến sự phát triển của cây?",
+    "id": "viqp_dev_pos_ab6d9fd4e88a",
+    "sentence1": "Sự tôn kính cha mẹ là yêu cầu hàng đầu của tôn giáo nào?",
+    "sentence2": "Tôn giáo nào yêu cầu phải tôn kính cha mẹ?",
     "label": 1,
     "type": "viqp__pos",
     "source": "ViQP",
@@ -11870,27 +11870,9 @@
     "jac_score": 63.16
   },
   {
-    "id": "viqp_dev_pos_f082c9d8d3a4",
-    "sentence1": "Đĩa CD lưu trữ dữ liệu như thế nào?",
-    "sentence2": "Đĩa CD lưu trữ dữ liệu bằng cách nào?",
-    "label": 1,
-    "type": "viqp__pos",
-    "source": "ViQP",
-    "jac_score": 63.64
-  },
-  {
     "id": "viqp_dev_pos_7a5a9f0a6968",
     "sentence1": "Điều gì dẫn đến suy thoái kinh tế?",
     "sentence2": "Lí do dẫn đến suy thoái kinh tế là gì?",
-    "label": 1,
-    "type": "viqp__pos",
-    "source": "ViQP",
-    "jac_score": 63.64
-  },
-  {
-    "id": "viqp_dev_pos_cafdaa61cc45",
-    "sentence1": "Mẹ anh đã nói gì với anh sau cuộc điện thoại?",
-    "sentence2": "Sau cuộc gọi điện mẹ anh nói gì?",
     "label": 1,
     "type": "viqp__pos",
     "source": "ViQP",
@@ -11906,18 +11888,18 @@
     "jac_score": 63.64
   },
   {
-    "id": "viqp_dev_pos_3ec5c6e5f11e",
-    "sentence1": "Ích lợi mà nội soi mang lại là gì?",
-    "sentence2": "Chức năng mà nội soi mang lại là gì?",
+    "id": "viqp_dev_pos_15c31c04e048",
+    "sentence1": "Tòa nhà Landmark 81 cao bao nhiêu mét?",
+    "sentence2": "Toàn nhà Landmark 81 có chiều cao bao nhiêu mét?",
     "label": 1,
     "type": "viqp__pos",
     "source": "ViQP",
     "jac_score": 63.64
   },
   {
-    "id": "viqp_dev_pos_98536e795f9d",
-    "sentence1": "Regular Expression có tên gọi tắt là gì?",
-    "sentence2": "Tên gọi của Regular Expression khi nói tắt là gì?",
+    "id": "viqp_dev_pos_cafdaa61cc45",
+    "sentence1": "Mẹ anh đã nói gì với anh sau cuộc điện thoại?",
+    "sentence2": "Sau cuộc gọi điện mẹ anh nói gì?",
     "label": 1,
     "type": "viqp__pos",
     "source": "ViQP",
@@ -11933,9 +11915,27 @@
     "jac_score": 63.64
   },
   {
-    "id": "viqp_dev_pos_15c31c04e048",
-    "sentence1": "Tòa nhà Landmark 81 cao bao nhiêu mét?",
-    "sentence2": "Toàn nhà Landmark 81 có chiều cao bao nhiêu mét?",
+    "id": "viqp_dev_pos_98536e795f9d",
+    "sentence1": "Regular Expression có tên gọi tắt là gì?",
+    "sentence2": "Tên gọi của Regular Expression khi nói tắt là gì?",
+    "label": 1,
+    "type": "viqp__pos",
+    "source": "ViQP",
+    "jac_score": 63.64
+  },
+  {
+    "id": "viqp_dev_pos_f082c9d8d3a4",
+    "sentence1": "Đĩa CD lưu trữ dữ liệu như thế nào?",
+    "sentence2": "Đĩa CD lưu trữ dữ liệu bằng cách nào?",
+    "label": 1,
+    "type": "viqp__pos",
+    "source": "ViQP",
+    "jac_score": 63.64
+  },
+  {
+    "id": "viqp_dev_pos_3ec5c6e5f11e",
+    "sentence1": "Ích lợi mà nội soi mang lại là gì?",
+    "sentence2": "Chức năng mà nội soi mang lại là gì?",
     "label": 1,
     "type": "viqp__pos",
     "source": "ViQP",
@@ -11978,18 +11978,18 @@
     "jac_score": 56.25
   },
   {
-    "id": "viqp_dev_pos_67db025b26c5",
-    "sentence1": "Anh ta chạy với tốc độ bao nhiêu mét trong giây?",
-    "sentence2": "Vận tốc mà anh ta chạy là bao nhiêu mét trong giây?",
+    "id": "viqp_dev_pos_568a3ce2eafe",
+    "sentence1": "Bệnh nhân có tiền sử sỏi thận cách đây bao nhiêu năm?",
+    "sentence2": "Người bệnh có tiền sử sỏi thận cách đây mấy năm?",
     "label": 1,
     "type": "viqp__pos",
     "source": "ViQP",
     "jac_score": 64.29
   },
   {
-    "id": "viqp_dev_pos_568a3ce2eafe",
-    "sentence1": "Bệnh nhân có tiền sử sỏi thận cách đây bao nhiêu năm?",
-    "sentence2": "Người bệnh có tiền sử sỏi thận cách đây mấy năm?",
+    "id": "viqp_dev_pos_67db025b26c5",
+    "sentence1": "Anh ta chạy với tốc độ bao nhiêu mét trong giây?",
+    "sentence2": "Vận tốc mà anh ta chạy là bao nhiêu mét trong giây?",
     "label": 1,
     "type": "viqp__pos",
     "source": "ViQP",
@@ -12014,27 +12014,9 @@
     "jac_score": 64.29
   },
   {
-    "id": "viqp_dev_pos_c97b620acbb4",
-    "sentence1": "Bác sĩ xác định bà bị gì?",
-    "sentence2": "Bác sĩ chẩn đoán bà bị gì?",
-    "label": 1,
-    "type": "viqp__pos",
-    "source": "ViQP",
-    "jac_score": 55.56
-  },
-  {
     "id": "viqp_dev_pos_01a24cb6233f",
     "sentence1": "Kết quả giải phẫu bệnh là gì?",
     "sentence2": "Kết quả giải phẫu bệnh ra sao?",
-    "label": 1,
-    "type": "viqp__pos",
-    "source": "ViQP",
-    "jac_score": 55.56
-  },
-  {
-    "id": "viqp_dev_pos_eff626fd185b",
-    "sentence1": "Đất nước Thái Lan giáp với biển nào?",
-    "sentence2": "Biển gì giáp với Thái Lan?",
     "label": 1,
     "type": "viqp__pos",
     "source": "ViQP",
@@ -12050,6 +12032,24 @@
     "jac_score": 55.56
   },
   {
+    "id": "viqp_dev_pos_eff626fd185b",
+    "sentence1": "Đất nước Thái Lan giáp với biển nào?",
+    "sentence2": "Biển gì giáp với Thái Lan?",
+    "label": 1,
+    "type": "viqp__pos",
+    "source": "ViQP",
+    "jac_score": 55.56
+  },
+  {
+    "id": "viqp_dev_pos_c97b620acbb4",
+    "sentence1": "Bác sĩ xác định bà bị gì?",
+    "sentence2": "Bác sĩ chẩn đoán bà bị gì?",
+    "label": 1,
+    "type": "viqp__pos",
+    "source": "ViQP",
+    "jac_score": 55.56
+  },
+  {
     "id": "viqp_dev_pos_730a541a0b74",
     "sentence1": "Bệnh nhân được xác định bị bệnh gì?",
     "sentence2": "Bệnh nhân được chẩn đoán bị bệnh gì?",
@@ -12059,18 +12059,18 @@
     "jac_score": 55.56
   },
   {
-    "id": "viqp_dev_pos_49c28d44c1ec",
-    "sentence1": "Con số nào là hiện thân của quỷ dữ ở phương Tây?",
-    "sentence2": "Được xem là con số hiện thân của quỷ dữ ở phương Tây, vậy con số đó là gì?",
+    "id": "viqp_dev_pos_74976739014d",
+    "sentence1": "Trữ lượng lớn nhất được phát hiện ở thành phố nào của Nga?",
+    "sentence2": "Người ta đã phát hiện trữ lượng lớn nhất tại thành phố nào của Nga?",
     "label": 1,
     "type": "viqp__pos",
     "source": "ViQP",
     "jac_score": 64.71
   },
   {
-    "id": "viqp_dev_pos_74976739014d",
-    "sentence1": "Trữ lượng lớn nhất được phát hiện ở thành phố nào của Nga?",
-    "sentence2": "Người ta đã phát hiện trữ lượng lớn nhất tại thành phố nào của Nga?",
+    "id": "viqp_dev_pos_49c28d44c1ec",
+    "sentence1": "Con số nào là hiện thân của quỷ dữ ở phương Tây?",
+    "sentence2": "Được xem là con số hiện thân của quỷ dữ ở phương Tây, vậy con số đó là gì?",
     "label": 1,
     "type": "viqp__pos",
     "source": "ViQP",
@@ -12086,15 +12086,6 @@
     "jac_score": 64.71
   },
   {
-    "id": "viqp_dev_pos_d2cfa17445bf",
-    "sentence1": "Chữ cái nằm giữa chữ H và J là chữ gì?",
-    "sentence2": "Chữ nào nằm giữa chữ H và J?",
-    "label": 1,
-    "type": "viqp__pos",
-    "source": "ViQP",
-    "jac_score": 60.0
-  },
-  {
     "id": "viqp_dev_pos_8a8f441a13d6",
     "sentence1": "Cao rắn hổ có tác dụng gì?",
     "sentence2": "Trong đông y, cao rắn có tác dụng gì?",
@@ -12104,18 +12095,9 @@
     "jac_score": 60.0
   },
   {
-    "id": "viqp_dev_pos_9aa82752627c",
-    "sentence1": "Số lượng người nghiện cafe là mấy phần trăm tại Việt Nam?",
-    "sentence2": "Tại Việt Nam có bao nhiêu phần trăm số người nghiện cafe?",
-    "label": 1,
-    "type": "viqp__pos",
-    "source": "ViQP",
-    "jac_score": 60.0
-  },
-  {
-    "id": "viqp_dev_pos_773c591cdcfc",
-    "sentence1": "Sản phụ mang bầu lần thứ mấy?",
-    "sentence2": "Sản phụ này đã mang thai lần thứ mấy?",
+    "id": "viqp_dev_pos_17bc22810710",
+    "sentence1": "Thử độ căng của nệm bằng phương pháp nào?",
+    "sentence2": "Thử độ căng nệm bằng cách nào?",
     "label": 1,
     "type": "viqp__pos",
     "source": "ViQP",
@@ -12131,9 +12113,54 @@
     "jac_score": 65.0
   },
   {
-    "id": "viqp_dev_pos_70afd76a23cf",
-    "sentence1": "Với ông, âm nhạc có giúp ích gì?",
-    "sentence2": "Với ông, âm nhạc có tác dụng gì?",
+    "id": "viqp_dev_pos_ef9802de9525",
+    "sentence1": "Chữ cái gì có hình dáng \"tròn như quả trứng gà\"?",
+    "sentence2": "Sở hữu hình dáng \"tròn như quả trứng gà\" là chữ cái nào?",
+    "label": 1,
+    "type": "viqp__pos",
+    "source": "ViQP",
+    "jac_score": 60.0
+  },
+  {
+    "id": "viqp_dev_pos_198f1f4963f6",
+    "sentence1": "Bao nhiêu độ C thì nước nước sẽ sôi?",
+    "sentence2": "Độ sôi của nước là bao nhiêu độ C?",
+    "label": 1,
+    "type": "viqp__pos",
+    "source": "ViQP",
+    "jac_score": 60.0
+  },
+  {
+    "id": "viqp_dev_pos_8f26eb7d9838",
+    "sentence1": "Sản phụ có thai lần thứ mấy?",
+    "sentence2": "Sản phụ này đã mang thai lần thứ mấy?",
+    "label": 1,
+    "type": "viqp__pos",
+    "source": "ViQP",
+    "jac_score": 60.0
+  },
+  {
+    "id": "viqp_dev_pos_cc02195b40c1",
+    "sentence1": "Loài cua ẩn sĩ sinh sản ra sao?",
+    "sentence2": "Loài cua ẩn sĩ sinh sản thế nào?",
+    "label": 1,
+    "type": "viqp__pos",
+    "source": "ViQP",
+    "jac_score": 60.0
+  },
+  {
+    "id": "viqp_dev_pos_d2cfa17445bf",
+    "sentence1": "Chữ cái nằm giữa chữ H và J là chữ gì?",
+    "sentence2": "Chữ nào nằm giữa chữ H và J?",
+    "label": 1,
+    "type": "viqp__pos",
+    "source": "ViQP",
+    "jac_score": 60.0
+  },
+  {
+    "id": "viqp_dev_pos_e9aa2c009570",
+    "sentence1": "Tình trạng sức khoẻ bệnh nhân đầu năm nay như thế nào?",
+    "sentence2": "Tình trạng sức khoẻ của bệnh nhân đầu năm nay ra sao?",
     "label": 1,
     "type": "viqp__pos",
     "source": "ViQP",
@@ -12158,36 +12185,9 @@
     "jac_score": 60.0
   },
   {
-    "id": "viqp_dev_pos_ef9802de9525",
-    "sentence1": "Chữ cái gì có hình dáng \"tròn như quả trứng gà\"?",
-    "sentence2": "Sở hữu hình dáng \"tròn như quả trứng gà\" là chữ cái nào?",
-    "label": 1,
-    "type": "viqp__pos",
-    "source": "ViQP",
-    "jac_score": 60.0
-  },
-  {
-    "id": "viqp_dev_pos_3628745c507b",
-    "sentence1": "Thuật ngữ \"dân xì phố\" có tên gọi khác là gì?",
+    "id": "viqp_dev_pos_2b315f802389",
+    "sentence1": "Cách gọi khác của thuật ngữ \"dân xì phố\" là gì?",
     "sentence2": "Tên gọi khác của từ ngữ biểu đạt \"dân xì phố\" là gì?",
-    "label": 1,
-    "type": "viqp__pos",
-    "source": "ViQP",
-    "jac_score": 60.0
-  },
-  {
-    "id": "viqp_dev_pos_a5846cb360c8",
-    "sentence1": "Người dân Ấn Độ chủ yếu sử dụng thứ tiếng nào?",
-    "sentence2": "Ở Ấn Độ, thứ tiếng nào được người dân sử dụng nhiều nhất?",
-    "label": 1,
-    "type": "viqp__pos",
-    "source": "ViQP",
-    "jac_score": 60.0
-  },
-  {
-    "id": "viqp_dev_pos_699af6fd38e1",
-    "sentence1": "Khảo sát giúp đỡ các cơ sở y tế như thế nào?",
-    "sentence2": "Việc khảo sát giúp đỡ các cơ sở y tế ra sao?",
     "label": 1,
     "type": "viqp__pos",
     "source": "ViQP",
@@ -12203,36 +12203,36 @@
     "jac_score": 60.0
   },
   {
-    "id": "viqp_dev_pos_198f1f4963f6",
-    "sentence1": "Bao nhiêu độ C thì nước nước sẽ sôi?",
-    "sentence2": "Độ sôi của nước là bao nhiêu độ C?",
+    "id": "viqp_dev_pos_e060c02d7749",
+    "sentence1": "Bệnh nhân tới điều trị vì điều gì?",
+    "sentence2": "Vì điều gì mà bệnh nhân tới bệnh việc khám?",
     "label": 1,
     "type": "viqp__pos",
     "source": "ViQP",
     "jac_score": 60.0
   },
   {
-    "id": "viqp_dev_pos_cc02195b40c1",
-    "sentence1": "Loài cua ẩn sĩ sinh sản ra sao?",
-    "sentence2": "Loài cua ẩn sĩ sinh sản thế nào?",
+    "id": "viqp_dev_pos_9aa82752627c",
+    "sentence1": "Số lượng người nghiện cafe là mấy phần trăm tại Việt Nam?",
+    "sentence2": "Tại Việt Nam có bao nhiêu phần trăm số người nghiện cafe?",
     "label": 1,
     "type": "viqp__pos",
     "source": "ViQP",
     "jac_score": 60.0
   },
   {
-    "id": "viqp_dev_pos_e9aa2c009570",
-    "sentence1": "Tình trạng sức khoẻ bệnh nhân đầu năm nay như thế nào?",
-    "sentence2": "Tình trạng sức khoẻ của bệnh nhân đầu năm nay ra sao?",
+    "id": "viqp_dev_pos_70afd76a23cf",
+    "sentence1": "Với ông, âm nhạc có giúp ích gì?",
+    "sentence2": "Với ông, âm nhạc có tác dụng gì?",
     "label": 1,
     "type": "viqp__pos",
     "source": "ViQP",
     "jac_score": 60.0
   },
   {
-    "id": "viqp_dev_pos_685bd2f16f53",
+    "id": "viqp_dev_pos_8bcbb327ee74",
     "sentence1": "ADN và ARN là các từ viết tắt thuộc chuyên môn nào?",
-    "sentence2": "Lĩnh vực nào có các từ viết tắt là ADN và ARN?",
+    "sentence2": "ADN và ARN là các từ viết tắt thuộc lĩnh vực gì?",
     "label": 1,
     "type": "viqp__pos",
     "source": "ViQP",
@@ -12248,36 +12248,36 @@
     "jac_score": 60.0
   },
   {
-    "id": "viqp_dev_pos_17bc22810710",
-    "sentence1": "Thử độ căng của nệm bằng phương pháp nào?",
-    "sentence2": "Thử độ căng nệm bằng cách nào?",
+    "id": "viqp_dev_pos_699af6fd38e1",
+    "sentence1": "Khảo sát giúp đỡ các cơ sở y tế như thế nào?",
+    "sentence2": "Việc khảo sát giúp đỡ các cơ sở y tế ra sao?",
     "label": 1,
     "type": "viqp__pos",
     "source": "ViQP",
     "jac_score": 60.0
   },
   {
-    "id": "viqp_dev_pos_e060c02d7749",
-    "sentence1": "Bệnh nhân tới điều trị vì điều gì?",
-    "sentence2": "Vì điều gì mà bệnh nhân tới bệnh việc khám?",
+    "id": "viqp_dev_pos_a5846cb360c8",
+    "sentence1": "Người dân Ấn Độ chủ yếu sử dụng thứ tiếng nào?",
+    "sentence2": "Ở Ấn Độ, thứ tiếng nào được người dân sử dụng nhiều nhất?",
     "label": 1,
     "type": "viqp__pos",
     "source": "ViQP",
     "jac_score": 60.0
   },
   {
-    "id": "viqp_dev_pos_2d30a8803157",
-    "sentence1": "Có khoảng bao nhiêu người chết do rắn cắn?",
-    "sentence2": "Bao nhiêu người thiệt mạng do rắn cắn?",
+    "id": "viqp_dev_pos_e2260f51ab85",
+    "sentence1": "Ngày lẽ Giáng Sinh là của tôn giáo nào?",
+    "sentence2": "Tôn giáo nào có ngày lễ Giáng Sinh?",
     "label": 1,
     "type": "viqp__pos",
     "source": "ViQP",
     "jac_score": 54.55
   },
   {
-    "id": "viqp_dev_pos_e2260f51ab85",
-    "sentence1": "Ngày lẽ Giáng Sinh là của tôn giáo nào?",
-    "sentence2": "Tôn giáo nào có ngày lễ Giáng Sinh?",
+    "id": "viqp_dev_pos_2d30a8803157",
+    "sentence1": "Có khoảng bao nhiêu người chết do rắn cắn?",
+    "sentence2": "Bao nhiêu người thiệt mạng do rắn cắn?",
     "label": 1,
     "type": "viqp__pos",
     "source": "ViQP",
@@ -12293,15 +12293,6 @@
     "jac_score": 61.11
   },
   {
-    "id": "viqp_dev_pos_4a058091f37c",
-    "sentence1": "Kíp phẫu thuật cấp tốc làm gì để khắc phục tình trạng bệnh nhân?",
-    "sentence2": "Đội ngũ phẫu thuật nhanh chóng làm gì để khắc phục tình trạng bệnh nhân?",
-    "label": 1,
-    "type": "viqp__pos",
-    "source": "ViQP",
-    "jac_score": 61.11
-  },
-  {
     "id": "viqp_dev_pos_481319d556a6",
     "sentence1": "Một vài nhân tố chính nào dẫn đến chậm phát triển chiều cao ở trẻ?",
     "sentence2": "Yếu tố cốt lõi nào dẫn đến chậm phát triển chiều cao ở trẻ?",
@@ -12311,13 +12302,13 @@
     "jac_score": 61.11
   },
   {
-    "id": "viqp_dev_pos_de3371887754",
-    "sentence1": "Liệu pháp của Novartis có chi phí bao nhiêu?",
-    "sentence2": "Kinh phí cho 1 liệu pháp của Novartis là bao nhiêu?",
+    "id": "viqp_dev_pos_4a058091f37c",
+    "sentence1": "Kíp phẫu thuật cấp tốc làm gì để khắc phục tình trạng bệnh nhân?",
+    "sentence2": "Đội ngũ phẫu thuật nhanh chóng làm gì để khắc phục tình trạng bệnh nhân?",
     "label": 1,
     "type": "viqp__pos",
     "source": "ViQP",
-    "jac_score": 53.85
+    "jac_score": 61.11
   },
   {
     "id": "viqp_dev_pos_813d6374ba16",
@@ -12329,13 +12320,13 @@
     "jac_score": 53.85
   },
   {
-    "id": "viqp_dev_pos_05db2ee0003d",
-    "sentence1": "Tại Mỹ số điện thoại khẩn cấp dùng để gọi cảnh sát là bao nhiêu?",
-    "sentence2": "Ở Mỹ, SĐT khẩn cấp dùng để gọi cảnh sát bao nhiêu?",
+    "id": "viqp_dev_pos_de3371887754",
+    "sentence1": "Liệu pháp của Novartis có chi phí bao nhiêu?",
+    "sentence2": "Kinh phí cho 1 liệu pháp của Novartis là bao nhiêu?",
     "label": 1,
     "type": "viqp__pos",
     "source": "ViQP",
-    "jac_score": 58.82
+    "jac_score": 53.85
   },
   {
     "id": "viqp_dev_pos_3f506b60edcc",
@@ -12347,9 +12338,18 @@
     "jac_score": 58.82
   },
   {
-    "id": "viqp_dev_pos_fef834173eae",
-    "sentence1": "Có bao nhiêu trẻ tham gia chương trình GrowPLUS+?",
-    "sentence2": "Số lượng trẻ em tham gia chương trình GrowPLUS+ là bao nhiêu?",
+    "id": "viqp_dev_pos_05db2ee0003d",
+    "sentence1": "Tại Mỹ số điện thoại khẩn cấp dùng để gọi cảnh sát là bao nhiêu?",
+    "sentence2": "Ở Mỹ, SĐT khẩn cấp dùng để gọi cảnh sát bao nhiêu?",
+    "label": 1,
+    "type": "viqp__pos",
+    "source": "ViQP",
+    "jac_score": 58.82
+  },
+  {
+    "id": "viqp_dev_pos_5cba884a9bb3",
+    "sentence1": "Làm cách nào để huấn luyện một con mèo?",
+    "sentence2": "Để huấn luyện một con mèo thì cần phải làm thế nào?",
     "label": 1,
     "type": "viqp__pos",
     "source": "ViQP",
@@ -12365,45 +12365,9 @@
     "jac_score": 61.54
   },
   {
-    "id": "viqp_dev_pos_acbb42767e3e",
-    "sentence1": "Hãng xe Vinfast sản xuất những loại phương tiện giao thông nào?",
-    "sentence2": "Những loại xe nào được hãng Vinfast sản xuất?",
-    "label": 1,
-    "type": "viqp__pos",
-    "source": "ViQP",
-    "jac_score": 61.54
-  },
-  {
-    "id": "viqp_dev_pos_bd06d00647e0",
-    "sentence1": "Ngọn núi tọa lạc trong khu vực Andes là ngọn núi tên gì?",
-    "sentence2": "Tên đỉnh núi nằm trong khu vực Andes là gì?",
-    "label": 1,
-    "type": "viqp__pos",
-    "source": "ViQP",
-    "jac_score": 61.54
-  },
-  {
-    "id": "viqp_dev_pos_ddc707fefa59",
-    "sentence1": "Các thai phụ nên làm gì để ngăn ngừa việc thai chết lưu?",
-    "sentence2": "Thai phụ nên làm gì để tránh thai chết lưu?",
-    "label": 1,
-    "type": "viqp__pos",
-    "source": "ViQP",
-    "jac_score": 61.54
-  },
-  {
-    "id": "viqp_dev_pos_7dbbdd93bc23",
-    "sentence1": "Ai là tác giả của ca khúc \"Người cha câm\"?",
-    "sentence2": "Người đã sáng tác ra ca khúc \"Người cha câm\" là ai?",
-    "label": 1,
-    "type": "viqp__pos",
-    "source": "ViQP",
-    "jac_score": 61.54
-  },
-  {
-    "id": "viqp_dev_pos_5cba884a9bb3",
-    "sentence1": "Làm cách nào để huấn luyện một con mèo?",
-    "sentence2": "Để huấn luyện một con mèo thì cần phải làm thế nào?",
+    "id": "viqp_dev_pos_fef834173eae",
+    "sentence1": "Có bao nhiêu trẻ tham gia chương trình GrowPLUS+?",
+    "sentence2": "Số lượng trẻ em tham gia chương trình GrowPLUS+ là bao nhiêu?",
     "label": 1,
     "type": "viqp__pos",
     "source": "ViQP",
@@ -12419,99 +12383,45 @@
     "jac_score": 61.54
   },
   {
-    "id": "viqp_dev_pos_13d0ecebca7d",
-    "sentence1": "Chức vụ nào trong một tổ chức y tế đảm nhận bổn phận quản lý chất lượng dịch vụ y tế?",
-    "sentence2": "Việc đảm nhận trách nhiệm quản lý chất lượng dịch vụ y tế là do chức vụ nào trong tổ chức y tế thực hiện?",
+    "id": "viqp_dev_pos_7dbbdd93bc23",
+    "sentence1": "Ai là tác giả của ca khúc \"Người cha câm\"?",
+    "sentence2": "Người đã sáng tác ra ca khúc \"Người cha câm\" là ai?",
     "label": 1,
     "type": "viqp__pos",
     "source": "ViQP",
-    "jac_score": 58.33
+    "jac_score": 61.54
   },
   {
-    "id": "viqp_dev_pos_e694d0072f5c",
-    "sentence1": "Nga và đất nước nào đang diễn ra chiến tranh vụ trang?",
-    "sentence2": "Đang diễn ra chiến tranh vũ trang với Nga là đất nước nào?",
+    "id": "viqp_dev_pos_bd06d00647e0",
+    "sentence1": "Ngọn núi tọa lạc trong khu vực Andes là ngọn núi tên gì?",
+    "sentence2": "Tên đỉnh núi nằm trong khu vực Andes là gì?",
     "label": 1,
     "type": "viqp__pos",
     "source": "ViQP",
-    "jac_score": 66.67
+    "jac_score": 61.54
+  },
+  {
+    "id": "viqp_dev_pos_acbb42767e3e",
+    "sentence1": "Hãng xe Vinfast sản xuất những loại phương tiện giao thông nào?",
+    "sentence2": "Những loại xe nào được hãng Vinfast sản xuất?",
+    "label": 1,
+    "type": "viqp__pos",
+    "source": "ViQP",
+    "jac_score": 61.54
+  },
+  {
+    "id": "viqp_dev_pos_ddc707fefa59",
+    "sentence1": "Các thai phụ nên làm gì để ngăn ngừa việc thai chết lưu?",
+    "sentence2": "Thai phụ nên làm gì để tránh thai chết lưu?",
+    "label": 1,
+    "type": "viqp__pos",
+    "source": "ViQP",
+    "jac_score": 61.54
   },
   {
     "id": "viqp_dev_pos_293ef1adc50b",
     "sentence1": "Trứng chứa cholesterol có gì đáng ngại?",
     "sentence2": "Cholesterol có trong trứng có gì đáng lo ngại?",
-    "label": 1,
-    "type": "viqp__pos",
-    "source": "ViQP",
-    "jac_score": 66.67
-  },
-  {
-    "id": "viqp_dev_pos_6ecdb7573ce3",
-    "sentence1": "Nguyên nhân nào khiến trẻ em dễ bị lây HP như vậy?",
-    "sentence2": "Nguyên do khiến trẻ em dễ bị lây HP là gì?",
-    "label": 1,
-    "type": "viqp__pos",
-    "source": "ViQP",
-    "jac_score": 53.33
-  },
-  {
-    "id": "viqp_dev_pos_f53a3026adfc",
-    "sentence1": "Giữa tháng 6 bà xuất hiện những tình trạng gì?",
-    "sentence2": "Giữa tháng 6 bà xuất hiện triệu chứng gì?",
-    "label": 1,
-    "type": "viqp__pos",
-    "source": "ViQP",
-    "jac_score": 58.33
-  },
-  {
-    "id": "viqp_dev_pos_8871ff9fc62e",
-    "sentence1": "Khi nào thì nam giới nên đi khám sức khỏe sinh sản?",
-    "sentence2": "Nam giới nên đi khám sức khỏe sinh sản vào thời điểm nào?",
-    "label": 1,
-    "type": "viqp__pos",
-    "source": "ViQP",
-    "jac_score": 66.67
-  },
-  {
-    "id": "viqp_dev_pos_d479ec251d1a",
-    "sentence1": "Men gan là gì?",
-    "sentence2": "Men gan có nghĩa là gì?",
-    "label": 1,
-    "type": "viqp__pos",
-    "source": "ViQP",
-    "jac_score": 66.67
-  },
-  {
-    "id": "viqp_dev_pos_7db2aea0f697",
-    "sentence1": "Nguồn gốc của tên Katie là gì?",
-    "sentence2": "Xuất phát gốc của tên Katie là gì?",
-    "label": 1,
-    "type": "viqp__pos",
-    "source": "ViQP",
-    "jac_score": 66.67
-  },
-  {
-    "id": "viqp_dev_pos_fc83578a1852",
-    "sentence1": "Michael Jackson có thể chơi những nhạc cụ nào?",
-    "sentence2": "Những loại nhạc cụ nào mà Michael Jackson biết chơi?",
-    "label": 1,
-    "type": "viqp__pos",
-    "source": "ViQP",
-    "jac_score": 58.33
-  },
-  {
-    "id": "viqp_dev_pos_d6a4f122b183",
-    "sentence1": "Tờ tiền nào hiện tại có giá tương đương với đô la Mỹ?",
-    "sentence2": "Tờ tiền có giá tương đương với đô la Mỹ ở thời điểm hiện tại là gì?",
-    "label": 1,
-    "type": "viqp__pos",
-    "source": "ViQP",
-    "jac_score": 66.67
-  },
-  {
-    "id": "viqp_dev_pos_d0af2c59e1fd",
-    "sentence1": "Ai là cầu thủ xuất sắc nhất thế giới hiện nay?",
-    "sentence2": "Người cầu thủ xuất sắc nhất thế giới hiện nay có tên là gì?",
     "label": 1,
     "type": "viqp__pos",
     "source": "ViQP",
@@ -12527,99 +12437,18 @@
     "jac_score": 66.67
   },
   {
-    "id": "viqp_dev_pos_1875b7477345",
-    "sentence1": "Trụ sở chính của FPT tọa lạc tại đâu?",
-    "sentence2": "Trụ sở chính của FPT tọa lạc ở nơi nào?",
+    "id": "viqp_dev_pos_f53a3026adfc",
+    "sentence1": "Giữa tháng 6 bà xuất hiện những tình trạng gì?",
+    "sentence2": "Giữa tháng 6 bà xuất hiện triệu chứng gì?",
     "label": 1,
     "type": "viqp__pos",
     "source": "ViQP",
     "jac_score": 58.33
   },
   {
-    "id": "viqp_dev_pos_f9e484a0a630",
-    "sentence1": "Con trai của chị Liên tên gì?",
-    "sentence2": "Chị Liên có con trai tên là gì?",
-    "label": 1,
-    "type": "viqp__pos",
-    "source": "ViQP",
-    "jac_score": 66.67
-  },
-  {
-    "id": "viqp_dev_pos_558da8d198f1",
-    "sentence1": "Vì sao Vy lại suy nghĩ tích cực hơn?",
-    "sentence2": "Tại sao Vy lại suy nghĩ theo hướng tích cực hơn?",
-    "label": 1,
-    "type": "viqp__pos",
-    "source": "ViQP",
-    "jac_score": 66.67
-  },
-  {
-    "id": "viqp_dev_pos_2a760fe98a45",
-    "sentence1": "Người ghép tạng sẽ đến Mỹ bằng thủ tục gì?",
-    "sentence2": "Thủ tục để người ghép tạng có thể đến Mỹ bằng cách nào?",
-    "label": 1,
-    "type": "viqp__pos",
-    "source": "ViQP",
-    "jac_score": 53.33
-  },
-  {
-    "id": "viqp_dev_pos_629d71b1c56a",
-    "sentence1": "Nguyên do nào mà sự kiện nhiệt hạch xảy ra?",
-    "sentence2": "Nguyên nhân nào mà sự kiện nhiệt hạch diễn ra?",
-    "label": 1,
-    "type": "viqp__pos",
-    "source": "ViQP",
-    "jac_score": 66.67
-  },
-  {
-    "id": "viqp_dev_pos_bdbb80681d36",
-    "sentence1": "Chữ cái nào dùng để đánh giá bài kiểm tra điểm cao?",
-    "sentence2": "Được dùng để đánh giá bài kiểm tra điểm cao là chữ gì?",
-    "label": 1,
-    "type": "viqp__pos",
-    "source": "ViQP",
-    "jac_score": 66.67
-  },
-  {
-    "id": "viqp_dev_pos_b80e8b78232b",
-    "sentence1": "Virus Zika lây truyền qua đường nào?",
-    "sentence2": "Con đường nào mà Virus Zika lây truyền?",
-    "label": 1,
-    "type": "viqp__pos",
-    "source": "ViQP",
-    "jac_score": 66.67
-  },
-  {
-    "id": "viqp_dev_pos_2de5c6344dac",
-    "sentence1": "Đơn vị Hz có tên gọi đầy đủ là gì?",
-    "sentence2": "Tên gọi nào là tên gọi đầy đủ của đơn vị Hz?",
-    "label": 1,
-    "type": "viqp__pos",
-    "source": "ViQP",
-    "jac_score": 66.67
-  },
-  {
-    "id": "viqp_dev_pos_6092229d648c",
-    "sentence1": "Bệnh nhân được chẩn đoán những gì?",
-    "sentence2": "Những gì mà bệnh nhân được chuẩn đoán?",
-    "label": 1,
-    "type": "viqp__pos",
-    "source": "ViQP",
-    "jac_score": 66.67
-  },
-  {
-    "id": "viqp_dev_pos_92b141112d41",
-    "sentence1": "Kích thước khối u là bao nhiêu?",
-    "sentence2": "Kích cỡ của khối u là bao nhiêu?",
-    "label": 1,
-    "type": "viqp__pos",
-    "source": "ViQP",
-    "jac_score": 66.67
-  },
-  {
-    "id": "viqp_dev_pos_9ff66fb10d64",
-    "sentence1": "Mã bưu điện của tỉnh Quảng Châu là bao nhiêu?",
-    "sentence2": "Mã bưu điện của tỉnh Quảng Châu là số nào?",
+    "id": "viqp_dev_pos_e694d0072f5c",
+    "sentence1": "Nga và đất nước nào đang diễn ra chiến tranh vụ trang?",
+    "sentence2": "Đang diễn ra chiến tranh vũ trang với Nga là đất nước nào?",
     "label": 1,
     "type": "viqp__pos",
     "source": "ViQP",
@@ -12635,6 +12464,78 @@
     "jac_score": 53.33
   },
   {
+    "id": "viqp_dev_pos_2a760fe98a45",
+    "sentence1": "Người ghép tạng sẽ đến Mỹ bằng thủ tục gì?",
+    "sentence2": "Thủ tục để người ghép tạng có thể đến Mỹ bằng cách nào?",
+    "label": 1,
+    "type": "viqp__pos",
+    "source": "ViQP",
+    "jac_score": 53.33
+  },
+  {
+    "id": "viqp_dev_pos_b80e8b78232b",
+    "sentence1": "Virus Zika lây truyền qua đường nào?",
+    "sentence2": "Con đường nào mà Virus Zika lây truyền?",
+    "label": 1,
+    "type": "viqp__pos",
+    "source": "ViQP",
+    "jac_score": 66.67
+  },
+  {
+    "id": "viqp_dev_pos_629d71b1c56a",
+    "sentence1": "Nguyên do nào mà sự kiện nhiệt hạch xảy ra?",
+    "sentence2": "Nguyên nhân nào mà sự kiện nhiệt hạch diễn ra?",
+    "label": 1,
+    "type": "viqp__pos",
+    "source": "ViQP",
+    "jac_score": 66.67
+  },
+  {
+    "id": "viqp_dev_pos_d0af2c59e1fd",
+    "sentence1": "Ai là cầu thủ xuất sắc nhất thế giới hiện nay?",
+    "sentence2": "Người cầu thủ xuất sắc nhất thế giới hiện nay có tên là gì?",
+    "label": 1,
+    "type": "viqp__pos",
+    "source": "ViQP",
+    "jac_score": 66.67
+  },
+  {
+    "id": "viqp_dev_pos_9ff66fb10d64",
+    "sentence1": "Mã bưu điện của tỉnh Quảng Châu là bao nhiêu?",
+    "sentence2": "Mã bưu điện của tỉnh Quảng Châu là số nào?",
+    "label": 1,
+    "type": "viqp__pos",
+    "source": "ViQP",
+    "jac_score": 66.67
+  },
+  {
+    "id": "viqp_dev_pos_1875b7477345",
+    "sentence1": "Trụ sở chính của FPT tọa lạc tại đâu?",
+    "sentence2": "Trụ sở chính của FPT tọa lạc ở nơi nào?",
+    "label": 1,
+    "type": "viqp__pos",
+    "source": "ViQP",
+    "jac_score": 58.33
+  },
+  {
+    "id": "viqp_dev_pos_6092229d648c",
+    "sentence1": "Bệnh nhân được chẩn đoán những gì?",
+    "sentence2": "Những gì mà bệnh nhân được chuẩn đoán?",
+    "label": 1,
+    "type": "viqp__pos",
+    "source": "ViQP",
+    "jac_score": 66.67
+  },
+  {
+    "id": "viqp_dev_pos_7db2aea0f697",
+    "sentence1": "Nguồn gốc của tên Katie là gì?",
+    "sentence2": "Xuất phát gốc của tên Katie là gì?",
+    "label": 1,
+    "type": "viqp__pos",
+    "source": "ViQP",
+    "jac_score": 66.67
+  },
+  {
     "id": "viqp_dev_pos_b3c1fd540e2d",
     "sentence1": "Trên quần đảo Hawaii, đảo nào có hải cảng tên Trân Châu Cảng?",
     "sentence2": "Trên quần đảo Hawaii, đảo gì có Trân Châu Cảng?",
@@ -12644,9 +12545,108 @@
     "jac_score": 66.67
   },
   {
-    "id": "viqp_dev_pos_6003c6fd69eb",
-    "sentence1": "Loài thực vật nào có độc tố mạnh nhất thế giới?",
-    "sentence2": "Tên của loài thực vật sở hữu độc tố mạnh nhất thế giới là gì?",
+    "id": "viqp_dev_pos_d6a4f122b183",
+    "sentence1": "Tờ tiền nào hiện tại có giá tương đương với đô la Mỹ?",
+    "sentence2": "Tờ tiền có giá tương đương với đô la Mỹ ở thời điểm hiện tại là gì?",
+    "label": 1,
+    "type": "viqp__pos",
+    "source": "ViQP",
+    "jac_score": 66.67
+  },
+  {
+    "id": "viqp_dev_pos_fc83578a1852",
+    "sentence1": "Michael Jackson có thể chơi những nhạc cụ nào?",
+    "sentence2": "Những loại nhạc cụ nào mà Michael Jackson biết chơi?",
+    "label": 1,
+    "type": "viqp__pos",
+    "source": "ViQP",
+    "jac_score": 58.33
+  },
+  {
+    "id": "viqp_dev_pos_558da8d198f1",
+    "sentence1": "Vì sao Vy lại suy nghĩ tích cực hơn?",
+    "sentence2": "Tại sao Vy lại suy nghĩ theo hướng tích cực hơn?",
+    "label": 1,
+    "type": "viqp__pos",
+    "source": "ViQP",
+    "jac_score": 66.67
+  },
+  {
+    "id": "viqp_dev_pos_bdbb80681d36",
+    "sentence1": "Chữ cái nào dùng để đánh giá bài kiểm tra điểm cao?",
+    "sentence2": "Được dùng để đánh giá bài kiểm tra điểm cao là chữ gì?",
+    "label": 1,
+    "type": "viqp__pos",
+    "source": "ViQP",
+    "jac_score": 66.67
+  },
+  {
+    "id": "viqp_dev_pos_f9e484a0a630",
+    "sentence1": "Con trai của chị Liên tên gì?",
+    "sentence2": "Chị Liên có con trai tên là gì?",
+    "label": 1,
+    "type": "viqp__pos",
+    "source": "ViQP",
+    "jac_score": 66.67
+  },
+  {
+    "id": "viqp_dev_pos_2de5c6344dac",
+    "sentence1": "Đơn vị Hz có tên gọi đầy đủ là gì?",
+    "sentence2": "Tên gọi nào là tên gọi đầy đủ của đơn vị Hz?",
+    "label": 1,
+    "type": "viqp__pos",
+    "source": "ViQP",
+    "jac_score": 66.67
+  },
+  {
+    "id": "viqp_dev_pos_13d0ecebca7d",
+    "sentence1": "Chức vụ nào trong một tổ chức y tế đảm nhận bổn phận quản lý chất lượng dịch vụ y tế?",
+    "sentence2": "Việc đảm nhận trách nhiệm quản lý chất lượng dịch vụ y tế là do chức vụ nào trong tổ chức y tế thực hiện?",
+    "label": 1,
+    "type": "viqp__pos",
+    "source": "ViQP",
+    "jac_score": 58.33
+  },
+  {
+    "id": "viqp_dev_pos_8871ff9fc62e",
+    "sentence1": "Khi nào thì nam giới nên đi khám sức khỏe sinh sản?",
+    "sentence2": "Nam giới nên đi khám sức khỏe sinh sản vào thời điểm nào?",
+    "label": 1,
+    "type": "viqp__pos",
+    "source": "ViQP",
+    "jac_score": 66.67
+  },
+  {
+    "id": "viqp_dev_pos_92b141112d41",
+    "sentence1": "Kích thước khối u là bao nhiêu?",
+    "sentence2": "Kích cỡ của khối u là bao nhiêu?",
+    "label": 1,
+    "type": "viqp__pos",
+    "source": "ViQP",
+    "jac_score": 66.67
+  },
+  {
+    "id": "viqp_dev_pos_6ecdb7573ce3",
+    "sentence1": "Nguyên nhân nào khiến trẻ em dễ bị lây HP như vậy?",
+    "sentence2": "Nguyên do khiến trẻ em dễ bị lây HP là gì?",
+    "label": 1,
+    "type": "viqp__pos",
+    "source": "ViQP",
+    "jac_score": 53.33
+  },
+  {
+    "id": "viqp_dev_pos_d479ec251d1a",
+    "sentence1": "Men gan là gì?",
+    "sentence2": "Men gan có nghĩa là gì?",
+    "label": 1,
+    "type": "viqp__pos",
+    "source": "ViQP",
+    "jac_score": 66.67
+  },
+  {
+    "id": "viqp_dev_pos_13b52eeea0f4",
+    "sentence1": "Việt Nam có tỷ lệ bệnh nhân đái tháo đường là bao nhiêu?",
+    "sentence2": "Bệnh đái tháo đường ở Việt Nam có bao nhiêu người mắc phải?",
     "label": 1,
     "type": "viqp__pos",
     "source": "ViQP",
@@ -12662,9 +12662,9 @@
     "jac_score": 52.94
   },
   {
-    "id": "viqp_dev_pos_13b52eeea0f4",
-    "sentence1": "Việt Nam có tỷ lệ bệnh nhân đái tháo đường là bao nhiêu?",
-    "sentence2": "Bệnh đái tháo đường ở Việt Nam có bao nhiêu người mắc phải?",
+    "id": "viqp_dev_pos_6003c6fd69eb",
+    "sentence1": "Loài thực vật nào có độc tố mạnh nhất thế giới?",
+    "sentence2": "Tên của loài thực vật sở hữu độc tố mạnh nhất thế giới là gì?",
     "label": 1,
     "type": "viqp__pos",
     "source": "ViQP",
@@ -12680,36 +12680,18 @@
     "jac_score": 57.69
   },
   {
+    "id": "viqp_dev_pos_50890d2f6bb4",
+    "sentence1": "Trong một dự án, PM là từ viết tóm gọn của vị trí nào?",
+    "sentence2": "Vị trí nào được viết tắt là PM trong một dự án?",
+    "label": 1,
+    "type": "viqp__pos",
+    "source": "ViQP",
+    "jac_score": 62.5
+  },
+  {
     "id": "viqp_dev_pos_47bc7175d9d7",
     "sentence1": "Màu sắc chủ đạo trong thời trang và quần áo gồm những màu nào?",
     "sentence2": "Thời trang và quần áo thường có màu chủ đạo là những màu nào?",
-    "label": 1,
-    "type": "viqp__pos",
-    "source": "ViQP",
-    "jac_score": 62.5
-  },
-  {
-    "id": "viqp_dev_pos_ec0e2c87a1bc",
-    "sentence1": "Bệnh có triệu chứng như thế nào?",
-    "sentence2": "Triệu chứng của bệnh thế nào?",
-    "label": 1,
-    "type": "viqp__pos",
-    "source": "ViQP",
-    "jac_score": 62.5
-  },
-  {
-    "id": "viqp_dev_pos_29e1bb5795b6",
-    "sentence1": "Tổ chức Giáo dục, Khoa học và Văn hóa của Liên Hợp Quốc được gọi tắt bằng tên gì? gì?",
-    "sentence2": "Từ nào là tên viết tắt cho Tổ chức Giáo dục, Khoa học và Văn hóa của Liên Hợp Quốc?",
-    "label": 1,
-    "type": "viqp__pos",
-    "source": "ViQP",
-    "jac_score": 62.5
-  },
-  {
-    "id": "viqp_dev_pos_e9bf81b2e47b",
-    "sentence1": "PM là từ viết tóm gọn của vị trí nào trong một dự án?",
-    "sentence2": "Vị trí nào được viết tắt là PM trong một dự án?",
     "label": 1,
     "type": "viqp__pos",
     "source": "ViQP",
@@ -12725,6 +12707,15 @@
     "jac_score": 62.5
   },
   {
+    "id": "viqp_dev_pos_29e1bb5795b6",
+    "sentence1": "Tổ chức Giáo dục, Khoa học và Văn hóa của Liên Hợp Quốc được gọi tắt bằng tên gì? gì?",
+    "sentence2": "Từ nào là tên viết tắt cho Tổ chức Giáo dục, Khoa học và Văn hóa của Liên Hợp Quốc?",
+    "label": 1,
+    "type": "viqp__pos",
+    "source": "ViQP",
+    "jac_score": 62.5
+  },
+  {
     "id": "viqp_dev_pos_0a862fe13902",
     "sentence1": "Lý do nào dẫn đến kết quả thất bại của đội tuyển bóng đá Việt Nam trước Thái Lan?",
     "sentence2": "Nguyên nhân nào đã gây ra kết quả thất bại của đội tuyển bóng đá Việt Nam trước Thái Lan?",
@@ -12734,18 +12725,27 @@
     "jac_score": 62.5
   },
   {
-    "id": "viqp_dev_pos_5c7e916467ff",
-    "sentence1": "Những chính sách của tôn giáo nào chú trọng vào việc bảo vệ môi trường?",
-    "sentence2": "Tôn giáo có những chính sách tập trung vào việc bảo vệ môi trường là tôn giáo nào?",
+    "id": "viqp_dev_pos_ec0e2c87a1bc",
+    "sentence1": "Bệnh có triệu chứng như thế nào?",
+    "sentence2": "Triệu chứng của bệnh thế nào?",
+    "label": 1,
+    "type": "viqp__pos",
+    "source": "ViQP",
+    "jac_score": 62.5
+  },
+  {
+    "id": "viqp_dev_pos_b197e23336e2",
+    "sentence1": "Sau khi dùng thuốc cam được 7 ngày thì bé xuất hiện những triệu chứng gì?",
+    "sentence2": "Sau khi dùng thuốc cam được bảy ngày thì bé xuất hiện tình trạng gì?",
     "label": 1,
     "type": "viqp__pos",
     "source": "ViQP",
     "jac_score": 63.16
   },
   {
-    "id": "viqp_dev_pos_b197e23336e2",
-    "sentence1": "Sau khi dùng thuốc cam được 7 ngày thì bé xuất hiện những triệu chứng gì?",
-    "sentence2": "Sau khi dùng thuốc cam được bảy ngày thì bé xuất hiện tình trạng gì?",
+    "id": "viqp_dev_pos_5c7e916467ff",
+    "sentence1": "Những chính sách của tôn giáo nào chú trọng vào việc bảo vệ môi trường?",
+    "sentence2": "Tôn giáo có những chính sách tập trung vào việc bảo vệ môi trường là tôn giáo nào?",
     "label": 1,
     "type": "viqp__pos",
     "source": "ViQP",
@@ -12761,18 +12761,9 @@
     "jac_score": 63.64
   },
   {
-    "id": "viqp_dev_pos_d345788d932e",
-    "sentence1": "Điều may mắn với người bệnh là gì?",
-    "sentence2": "Điều may mắn đối với bệnh nhân này là gì?",
-    "label": 1,
-    "type": "viqp__pos",
-    "source": "ViQP",
-    "jac_score": 63.64
-  },
-  {
-    "id": "viqp_dev_pos_ee2d382f93a2",
-    "sentence1": "Loại bệnh nới do virus nào gây nên?",
-    "sentence2": "Virus nào trong bọ ve gây nên loại bệnh nới?",
+    "id": "viqp_dev_pos_14fc84e2f93a",
+    "sentence1": "Chạm vào sứa cảm giác như thế nào?",
+    "sentence2": "Khi chạm vào sứa thường sẽ cảm giác thế nào?",
     "label": 1,
     "type": "viqp__pos",
     "source": "ViQP",
@@ -12788,6 +12779,24 @@
     "jac_score": 63.64
   },
   {
+    "id": "viqp_dev_pos_ee2d382f93a2",
+    "sentence1": "Loại bệnh nới do virus nào gây nên?",
+    "sentence2": "Virus nào trong bọ ve gây nên loại bệnh nới?",
+    "label": 1,
+    "type": "viqp__pos",
+    "source": "ViQP",
+    "jac_score": 63.64
+  },
+  {
+    "id": "viqp_dev_pos_d345788d932e",
+    "sentence1": "Điều may mắn với người bệnh là gì?",
+    "sentence2": "Điều may mắn đối với bệnh nhân này là gì?",
+    "label": 1,
+    "type": "viqp__pos",
+    "source": "ViQP",
+    "jac_score": 63.64
+  },
+  {
     "id": "viqp_dev_pos_bb04678cd3c4",
     "sentence1": "Bác Hồ chào đời vào năm tháng ngày nào?",
     "sentence2": "Bác Hồ lọt lòng vào ngày tháng năm nào?",
@@ -12797,27 +12806,9 @@
     "jac_score": 63.64
   },
   {
-    "id": "viqp_dev_pos_14fc84e2f93a",
-    "sentence1": "Chạm vào sứa cảm giác như thế nào?",
-    "sentence2": "Khi chạm vào sứa thường sẽ cảm giác thế nào?",
-    "label": 1,
-    "type": "viqp__pos",
-    "source": "ViQP",
-    "jac_score": 63.64
-  },
-  {
     "id": "viqp_dev_pos_edad713a5dfd",
     "sentence1": "Bệnh viện nào có nhiều bác sĩ thôi việc nhất?",
     "sentence2": "Số lượng bác sĩ thôi việc nhiều nhất ở bệnh viện nào?",
-    "label": 1,
-    "type": "viqp__pos",
-    "source": "ViQP",
-    "jac_score": 69.23
-  },
-  {
-    "id": "viqp_dev_pos_88ad0a218281",
-    "sentence1": "Nhóm người nào cần cân nhắc sử dụng nước chanh thường xuyên?",
-    "sentence2": "Nhóm người nào nên sử dụng nước chanh thường xuyên?",
     "label": 1,
     "type": "viqp__pos",
     "source": "ViQP",
@@ -12842,18 +12833,27 @@
     "jac_score": 69.23
   },
   {
-    "id": "viqp_dev_pos_e162637f7861",
-    "sentence1": "Bác sĩ giải thích như thế nào về sự cố?",
-    "sentence2": "Bác sĩ Đức giải thích thế nào về sự cố đã xảy ra?",
+    "id": "viqp_dev_pos_88ad0a218281",
+    "sentence1": "Nhóm người nào cần cân nhắc sử dụng nước chanh thường xuyên?",
+    "sentence2": "Nhóm người nào nên sử dụng nước chanh thường xuyên?",
+    "label": 1,
+    "type": "viqp__pos",
+    "source": "ViQP",
+    "jac_score": 69.23
+  },
+  {
+    "id": "viqp_dev_pos_b49b72f09603",
+    "sentence1": "Nấm mốc thường lây lan và sinh sản bằng cách gì?",
+    "sentence2": "Nấm mốc thường lây lan và sinh sản bằng phương pháp nào?",
     "label": 1,
     "type": "viqp__pos",
     "source": "ViQP",
     "jac_score": 64.29
   },
   {
-    "id": "viqp_dev_pos_b49b72f09603",
-    "sentence1": "Nấm mốc thường lây lan và sinh sản bằng cách gì?",
-    "sentence2": "Nấm mốc thường lây lan và sinh sản bằng phương pháp nào?",
+    "id": "viqp_dev_pos_e162637f7861",
+    "sentence1": "Bác sĩ giải thích như thế nào về sự cố?",
+    "sentence2": "Bác sĩ Đức giải thích thế nào về sự cố đã xảy ra?",
     "label": 1,
     "type": "viqp__pos",
     "source": "ViQP",
@@ -12887,6 +12887,24 @@
     "jac_score": 64.71
   },
   {
+    "id": "viqp_dev_pos_a89fad50d0ff",
+    "sentence1": "Bảy kỳ quan thế giới là gì?",
+    "sentence2": "Trên thế giới có bảy kỳ quan nào?",
+    "label": 1,
+    "type": "viqp__pos",
+    "source": "ViQP",
+    "jac_score": 50.0
+  },
+  {
+    "id": "viqp_dev_pos_7ad0f8cd3fa9",
+    "sentence1": "Chiếc vòng sau khi bị kẹt quá lâu đã có đặc điểm gì?",
+    "sentence2": "Chiếc vòng tránh thai có hiện tượng gì khi bị mắc kẹt quá lâu?",
+    "label": 1,
+    "type": "viqp__pos",
+    "source": "ViQP",
+    "jac_score": 50.0
+  },
+  {
     "id": "viqp_dev_pos_1ee798e7a2a4",
     "sentence1": "Anh ấy uống rượu bao nhiêu ngày một tuần?",
     "sentence2": "Anh ấy uống rượu mấy ngày một tuần?",
@@ -12905,18 +12923,18 @@
     "jac_score": 50.0
   },
   {
-    "id": "viqp_dev_pos_7827935c26f7",
-    "sentence1": "Một kỹ thuật được dùng trong phân tích dữ liệu là gì?",
-    "sentence2": "Trong phân tích dữ liệu có kỹ thuật nào được sử dụng?",
+    "id": "viqp_dev_pos_d5d06ad5318d",
+    "sentence1": "Hiện tại chồng Hương làm việc gì, ở đâu?",
+    "sentence2": "Địa điểm làm việc chồng của Hương ở đâu?",
     "label": 1,
     "type": "viqp__pos",
     "source": "ViQP",
     "jac_score": 50.0
   },
   {
-    "id": "viqp_dev_pos_a89fad50d0ff",
-    "sentence1": "Bảy kỳ quan thế giới là gì?",
-    "sentence2": "Trên thế giới có bảy kỳ quan nào?",
+    "id": "viqp_dev_pos_7827935c26f7",
+    "sentence1": "Một kỹ thuật được dùng trong phân tích dữ liệu là gì?",
+    "sentence2": "Trong phân tích dữ liệu có kỹ thuật nào được sử dụng?",
     "label": 1,
     "type": "viqp__pos",
     "source": "ViQP",
@@ -12932,24 +12950,6 @@
     "jac_score": 50.0
   },
   {
-    "id": "viqp_dev_pos_7ad0f8cd3fa9",
-    "sentence1": "Chiếc vòng sau khi bị kẹt quá lâu đã có đặc điểm gì?",
-    "sentence2": "Chiếc vòng tránh thai có hiện tượng gì khi bị mắc kẹt quá lâu?",
-    "label": 1,
-    "type": "viqp__pos",
-    "source": "ViQP",
-    "jac_score": 50.0
-  },
-  {
-    "id": "viqp_dev_pos_d5d06ad5318d",
-    "sentence1": "Hiện tại chồng Hương làm việc gì, ở đâu?",
-    "sentence2": "Địa điểm làm việc chồng của Hương ở đâu?",
-    "label": 1,
-    "type": "viqp__pos",
-    "source": "ViQP",
-    "jac_score": 50.0
-  },
-  {
     "id": "viqp_dev_pos_a920709853d3",
     "sentence1": "Bệnh nhân được bao nhiêu năm tuổi?",
     "sentence2": "Hiện tại bệnh nhân đã sống được bao nhiêu năm?",
@@ -12959,18 +12959,18 @@
     "jac_score": 54.55
   },
   {
-    "id": "viqp_dev_pos_a8e18fa3ccf1",
-    "sentence1": "Hiệu suất phần mềm có thể được cải thiện thông qua các kỹ thuật nào?",
-    "sentence2": "Hiệu suất phần mềm có thể dùng các kỹ thuật nào để cải thiện?",
+    "id": "viqp_dev_pos_1207372703b6",
+    "sentence1": "Theo bố của bé, quá trình điều trị căn bệnh khiến bé Jack như thế nào?",
+    "sentence2": "Theo bố của bé, quá trình điều trị căn bệnh khiến bé Jack ra sao?",
     "label": 1,
     "type": "viqp__pos",
     "source": "ViQP",
     "jac_score": 70.59
   },
   {
-    "id": "viqp_dev_pos_1207372703b6",
-    "sentence1": "Theo bố của bé, quá trình điều trị căn bệnh khiến bé Jack như thế nào?",
-    "sentence2": "Theo bố của bé, quá trình điều trị căn bệnh khiến bé Jack ra sao?",
+    "id": "viqp_dev_pos_a8e18fa3ccf1",
+    "sentence1": "Hiệu suất phần mềm có thể được cải thiện thông qua các kỹ thuật nào?",
+    "sentence2": "Hiệu suất phần mềm có thể dùng các kỹ thuật nào để cải thiện?",
     "label": 1,
     "type": "viqp__pos",
     "source": "ViQP",
@@ -12986,36 +12986,9 @@
     "jac_score": 70.59
   },
   {
-    "id": "viqp_dev_pos_dc3ee4797e03",
-    "sentence1": "Công ty nào có nhiều chi nhánh nhất tại Việt Nam?",
-    "sentence2": "Sở hữu nhiều chi nhánh nhất tại Việt Nam là công ty nào?",
-    "label": 1,
-    "type": "viqp__pos",
-    "source": "ViQP",
-    "jac_score": 71.43
-  },
-  {
-    "id": "viqp_dev_pos_6bcd3998dffa",
-    "sentence1": "Trẻ dậy thì sớm quá sẽ để lại hậu quả gì?",
-    "sentence2": "Trẻ dậy thì sớm quá sẽ để lại hậu quả như thế nào?",
-    "label": 1,
-    "type": "viqp__pos",
-    "source": "ViQP",
-    "jac_score": 71.43
-  },
-  {
-    "id": "viqp_dev_pos_354a689337a7",
-    "sentence1": "Cân nặng trung bình của 1 chiếc máy bay là bao nhiêu?",
-    "sentence2": "Một chiếc máy bay trung bình có cân nặng là bao nhiêu?",
-    "label": 1,
-    "type": "viqp__pos",
-    "source": "ViQP",
-    "jac_score": 71.43
-  },
-  {
-    "id": "viqp_dev_pos_fd501c388749",
-    "sentence1": "Selena đã được làm gì khi cô sinh con ở bênh viện Holy Heart?",
-    "sentence2": "Selena được làm gì khi sinh con ở bênh viện?",
+    "id": "viqp_dev_pos_08a9c84e2794",
+    "sentence1": "Ảnh hưởng của nắng nóng đến đường tiêu hoá của trẻ là gì?",
+    "sentence2": "Tác động của nắng nóng đến đường tiêu hoá của trẻ là gì?",
     "label": 1,
     "type": "viqp__pos",
     "source": "ViQP",
@@ -13031,103 +13004,40 @@
     "jac_score": 71.43
   },
   {
-    "id": "viqp_dev_pos_08a9c84e2794",
-    "sentence1": "Ảnh hưởng của nắng nóng đến đường tiêu hoá của trẻ là gì?",
-    "sentence2": "Tác động của nắng nóng đến đường tiêu hoá của trẻ là gì?",
+    "id": "viqp_dev_pos_6bcd3998dffa",
+    "sentence1": "Trẻ dậy thì sớm quá sẽ để lại hậu quả gì?",
+    "sentence2": "Trẻ dậy thì sớm quá sẽ để lại hậu quả như thế nào?",
     "label": 1,
     "type": "viqp__pos",
     "source": "ViQP",
     "jac_score": 71.43
   },
   {
-    "id": "viqp_dev_pos_e24e1dc5a060",
-    "sentence1": "Những người sếp cần phải làm gì đối với những nhân viên hay làm việc tăng ca?",
-    "sentence2": "Những người sếp nên làm gì đối với những nhân viên thường xuyên làm việc tăng ca?",
+    "id": "viqp_dev_pos_fd501c388749",
+    "sentence1": "Selena đã được làm gì khi cô sinh con ở bênh viện Holy Heart?",
+    "sentence2": "Selena được làm gì khi sinh con ở bênh viện?",
     "label": 1,
     "type": "viqp__pos",
     "source": "ViQP",
-    "jac_score": 66.67
+    "jac_score": 71.43
   },
   {
-    "id": "viqp_dev_pos_3ce2a895a898",
-    "sentence1": "Bao nhiêu cư dân trong ngôi này đang được điều trị y tế?",
-    "sentence2": "Có bao nhiêu cư dân trong ngôi này đâng được điều trị?",
+    "id": "viqp_dev_pos_dc3ee4797e03",
+    "sentence1": "Công ty nào có nhiều chi nhánh nhất tại Việt Nam?",
+    "sentence2": "Sở hữu nhiều chi nhánh nhất tại Việt Nam là công ty nào?",
     "label": 1,
     "type": "viqp__pos",
     "source": "ViQP",
-    "jac_score": 66.67
+    "jac_score": 71.43
   },
   {
-    "id": "viqp_dev_pos_883788ffcce6",
-    "sentence1": "Cơ thể sẽ xảy ra điều gì trong khoảng thời gian bị bóng đè?",
-    "sentence2": "Khoảng thời gian bị bóng đè cơ thể sẽ ra sao?",
+    "id": "viqp_dev_pos_354a689337a7",
+    "sentence1": "Cân nặng trung bình của 1 chiếc máy bay là bao nhiêu?",
+    "sentence2": "Một chiếc máy bay trung bình có cân nặng là bao nhiêu?",
     "label": 1,
     "type": "viqp__pos",
     "source": "ViQP",
-    "jac_score": 66.67
-  },
-  {
-    "id": "viqp_dev_pos_7d494f11cb4b",
-    "sentence1": "Mực nước biển sẽ nhấn chìm thành phố nào của Việt Nam trong tương lai?",
-    "sentence2": "Nơi nào tại Việt Nam sẽ bị mực nước biển nhấn chìm trong tương lai?",
-    "label": 1,
-    "type": "viqp__pos",
-    "source": "ViQP",
-    "jac_score": 66.67
-  },
-  {
-    "id": "viqp_dev_pos_9389ead44030",
-    "sentence1": "Những màu sáng nào trong một bảng màu?",
-    "sentence2": "Trong một bảng màu có những màu sáng gì?",
-    "label": 1,
-    "type": "viqp__pos",
-    "source": "ViQP",
-    "jac_score": 66.67
-  },
-  {
-    "id": "viqp_dev_pos_ddd258398505",
-    "sentence1": "Màu sắc là cái gì?",
-    "sentence2": "Màu sắc là thứ gì?",
-    "label": 1,
-    "type": "viqp__pos",
-    "source": "ViQP",
-    "jac_score": 66.67
-  },
-  {
-    "id": "viqp_dev_pos_ef0cf9816546",
-    "sentence1": "Nguyên nhân nào khiến con người nhiễm vi khuẩn ăn thịt người?",
-    "sentence2": "Những nguyên nhân nào làm cho con người bị nhiễm vi khuẩn ăn thịt người?",
-    "label": 1,
-    "type": "viqp__pos",
-    "source": "ViQP",
-    "jac_score": 66.67
-  },
-  {
-    "id": "viqp_dev_pos_7197b523c34d",
-    "sentence1": "Chứng rối loạn tiêu hóa phổ biến nhất là gì?",
-    "sentence2": "Rối loạn tiêu hóa phổ thường thấy nhất là gì?",
-    "label": 1,
-    "type": "viqp__pos",
-    "source": "ViQP",
-    "jac_score": 66.67
-  },
-  {
-    "id": "viqp_dev_pos_55aea233c423",
-    "sentence1": "Báo nào có số người đọc nhiều nhất thế giới?",
-    "sentence2": "Trên thế giới, báo nào được nhiều người đọc nhất?",
-    "label": 1,
-    "type": "viqp__pos",
-    "source": "ViQP",
-    "jac_score": 66.67
-  },
-  {
-    "id": "viqp_dev_pos_ac938e60f29e",
-    "sentence1": "Một số đối tượng lợi dụng danh nghĩa xin con nuôi với ý định gì?",
-    "sentence2": "Một số đối tượng đã lợi dụng danh nghĩa xin con nuôi để làm gì?",
-    "label": 1,
-    "type": "viqp__pos",
-    "source": "ViQP",
-    "jac_score": 66.67
+    "jac_score": 71.43
   },
   {
     "id": "viqp_dev_pos_2d88fe0b9576",
@@ -13148,13 +13058,94 @@
     "jac_score": 66.67
   },
   {
-    "id": "viqp_dev_pos_2e8852fa7fd0",
-    "sentence1": "Tôn giáo nào sử dụng những bản vẽ, hoặc tượng để tôn vinh thần linh?",
-    "sentence2": "Tên của tôn giáo sử dụng những bản vẽ, hoặc tượng để tôn vinh thần linh là gì?",
+    "id": "viqp_dev_pos_7d494f11cb4b",
+    "sentence1": "Mực nước biển sẽ nhấn chìm thành phố nào của Việt Nam trong tương lai?",
+    "sentence2": "Nơi nào tại Việt Nam sẽ bị mực nước biển nhấn chìm trong tương lai?",
     "label": 1,
     "type": "viqp__pos",
     "source": "ViQP",
-    "jac_score": 72.22
+    "jac_score": 66.67
+  },
+  {
+    "id": "viqp_dev_pos_3ce2a895a898",
+    "sentence1": "Bao nhiêu cư dân trong ngôi này đang được điều trị y tế?",
+    "sentence2": "Có bao nhiêu cư dân trong ngôi này đâng được điều trị?",
+    "label": 1,
+    "type": "viqp__pos",
+    "source": "ViQP",
+    "jac_score": 66.67
+  },
+  {
+    "id": "viqp_dev_pos_c6db18ba7f1d",
+    "sentence1": "Báo nào có số người đọc nhiều nhất thế giới?",
+    "sentence2": "Sỡ hữu số lượng người đọc cao nhất thế giới là báo nào?",
+    "label": 1,
+    "type": "viqp__pos",
+    "source": "ViQP",
+    "jac_score": 53.33
+  },
+  {
+    "id": "viqp_dev_pos_0cc386086e7c",
+    "sentence1": "Chứng rối loạn tiêu hóa phổ biến nhất là gì?",
+    "sentence2": "Rối loạn tiêu hóa phổ hay gặp nhất là gì?",
+    "label": 1,
+    "type": "viqp__pos",
+    "source": "ViQP",
+    "jac_score": 66.67
+  },
+  {
+    "id": "viqp_dev_pos_883788ffcce6",
+    "sentence1": "Cơ thể sẽ xảy ra điều gì trong khoảng thời gian bị bóng đè?",
+    "sentence2": "Khoảng thời gian bị bóng đè cơ thể sẽ ra sao?",
+    "label": 1,
+    "type": "viqp__pos",
+    "source": "ViQP",
+    "jac_score": 66.67
+  },
+  {
+    "id": "viqp_dev_pos_ac938e60f29e",
+    "sentence1": "Một số đối tượng lợi dụng danh nghĩa xin con nuôi với ý định gì?",
+    "sentence2": "Một số đối tượng đã lợi dụng danh nghĩa xin con nuôi để làm gì?",
+    "label": 1,
+    "type": "viqp__pos",
+    "source": "ViQP",
+    "jac_score": 66.67
+  },
+  {
+    "id": "viqp_dev_pos_ef0cf9816546",
+    "sentence1": "Nguyên nhân nào khiến con người nhiễm vi khuẩn ăn thịt người?",
+    "sentence2": "Những nguyên nhân nào làm cho con người bị nhiễm vi khuẩn ăn thịt người?",
+    "label": 1,
+    "type": "viqp__pos",
+    "source": "ViQP",
+    "jac_score": 66.67
+  },
+  {
+    "id": "viqp_dev_pos_ddd258398505",
+    "sentence1": "Màu sắc là cái gì?",
+    "sentence2": "Màu sắc là thứ gì?",
+    "label": 1,
+    "type": "viqp__pos",
+    "source": "ViQP",
+    "jac_score": 66.67
+  },
+  {
+    "id": "viqp_dev_pos_cf2ab4f9e2c0",
+    "sentence1": "Có những màu sáng gì trong một bảng màu?",
+    "sentence2": "Những màu sáng nào trong một bảng màu?",
+    "label": 1,
+    "type": "viqp__pos",
+    "source": "ViQP",
+    "jac_score": 66.67
+  },
+  {
+    "id": "viqp_dev_pos_e24e1dc5a060",
+    "sentence1": "Những người sếp cần phải làm gì đối với những nhân viên hay làm việc tăng ca?",
+    "sentence2": "Những người sếp nên làm gì đối với những nhân viên thường xuyên làm việc tăng ca?",
+    "label": 1,
+    "type": "viqp__pos",
+    "source": "ViQP",
+    "jac_score": 66.67
   },
   {
     "id": "viqp_dev_pos_48cc42ee2667",
@@ -13166,13 +13157,13 @@
     "jac_score": 72.22
   },
   {
-    "id": "viqp_dev_pos_ca596e5d61c7",
-    "sentence1": "Một trong những lý do dẫn đến chuột rút là gì?",
-    "sentence2": "Lý do dẫn đến chuột rút là gì?",
+    "id": "viqp_dev_pos_2e8852fa7fd0",
+    "sentence1": "Tôn giáo nào sử dụng những bản vẽ, hoặc tượng để tôn vinh thần linh?",
+    "sentence2": "Tên của tôn giáo sử dụng những bản vẽ, hoặc tượng để tôn vinh thần linh là gì?",
     "label": 1,
     "type": "viqp__pos",
     "source": "ViQP",
-    "jac_score": 72.73
+    "jac_score": 72.22
   },
   {
     "id": "viqp_dev_pos_ef1e9073ed02",
@@ -13193,9 +13184,36 @@
     "jac_score": 72.73
   },
   {
+    "id": "viqp_dev_pos_ca596e5d61c7",
+    "sentence1": "Một trong những lý do dẫn đến chuột rút là gì?",
+    "sentence2": "Lý do dẫn đến chuột rút là gì?",
+    "label": 1,
+    "type": "viqp__pos",
+    "source": "ViQP",
+    "jac_score": 72.73
+  },
+  {
+    "id": "viqp_dev_pos_d504bf0fc436",
+    "sentence1": "Cỏ mấy lá được xem là cỏ may mắn?",
+    "sentence2": "Số lượng lá của cỏ để được xem như cỏ may mắn là bao nhiêu?",
+    "label": 1,
+    "type": "viqp__pos",
+    "source": "ViQP",
+    "jac_score": 46.67
+  },
+  {
     "id": "viqp_dev_pos_53e1d95c76e5",
     "sentence1": "Bạn cần làm gì để kết hôn với một người ngoại quốc?",
     "sentence2": "Bạn và một người ngoại quốc cần làm gì để có thể kết hôn?",
+    "label": 1,
+    "type": "viqp__pos",
+    "source": "ViQP",
+    "jac_score": 73.33
+  },
+  {
+    "id": "viqp_dev_pos_ee98120aec3b",
+    "sentence1": "Tác động của nắng nóng và tia cực tím, trẻ dễ bị gì?",
+    "sentence2": "Ảnh hưởng của nắng nóng và tia cực tím, trẻ dễ bị gì?",
     "label": 1,
     "type": "viqp__pos",
     "source": "ViQP",
@@ -13211,31 +13229,22 @@
     "jac_score": 46.67
   },
   {
-    "id": "viqp_dev_pos_d504bf0fc436",
-    "sentence1": "Cỏ mấy lá được xem là cỏ may mắn?",
-    "sentence2": "Số lượng lá của cỏ để được xem như cỏ may mắn là bao nhiêu?",
-    "label": 1,
-    "type": "viqp__pos",
-    "source": "ViQP",
-    "jac_score": 46.67
-  },
-  {
-    "id": "viqp_dev_pos_ee98120aec3b",
-    "sentence1": "Tác động của nắng nóng và tia cực tím, trẻ dễ bị gì?",
-    "sentence2": "Ảnh hưởng của nắng nóng và tia cực tím, trẻ dễ bị gì?",
-    "label": 1,
-    "type": "viqp__pos",
-    "source": "ViQP",
-    "jac_score": 73.33
-  },
-  {
-    "id": "viqp_dev_pos_31e0ff81f41f",
+    "id": "viqp_dev_pos_9cdbe086b776",
     "sentence1": "Giá trị thanh toán ngang với đô la Mỹ thuộc về loại tiền điện tử nào?",
-    "sentence2": "Đô la Mỹ và loại tiền điện tử nào có giá trị thanh toán ngang nhau?",
+    "sentence2": "Loại tiền điện tử có giá trị thanh toán ngang với đô la Mỹ là gì?",
     "label": 1,
     "type": "viqp__pos",
     "source": "ViQP",
     "jac_score": 68.42
+  },
+  {
+    "id": "viqp_dev_pos_3c8132fa504d",
+    "sentence1": "Tại sao các bệnh viện phải giám sát kỹ cán bộ nhân viên?",
+    "sentence2": "Vì sao các bệnh viện phải tăng cường giám sát cán bộ nhân viên?",
+    "label": 1,
+    "type": "viqp__pos",
+    "source": "ViQP",
+    "jac_score": 68.75
   },
   {
     "id": "viqp_dev_pos_eca6884bf390",
@@ -13256,24 +13265,6 @@
     "jac_score": 68.75
   },
   {
-    "id": "viqp_dev_pos_3c8132fa504d",
-    "sentence1": "Tại sao các bệnh viện phải giám sát kỹ cán bộ nhân viên?",
-    "sentence2": "Vì sao các bệnh viện phải tăng cường giám sát cán bộ nhân viên?",
-    "label": 1,
-    "type": "viqp__pos",
-    "source": "ViQP",
-    "jac_score": 68.75
-  },
-  {
-    "id": "viqp_dev_pos_15e391c9a037",
-    "sentence1": "Phần trăm tỉ lệ nam nữ tại Việt Nam là bao nhiêu?",
-    "sentence2": "Tỉ lệ giới tính nam nữ tại Việt Nam là bao nhiêu?",
-    "label": 1,
-    "type": "viqp__pos",
-    "source": "ViQP",
-    "jac_score": 69.23
-  },
-  {
     "id": "viqp_dev_pos_ca80fe957c50",
     "sentence1": "Trong tháng 3 bệnh nhân đã có những triệu chứng nào?",
     "sentence2": "Vào tháng 3 bệnh nhân đã có những triệu chứng gì?",
@@ -13286,6 +13277,15 @@
     "id": "viqp_dev_pos_8d89f7d5828e",
     "sentence1": "Nơi nào được mệnh danh là kinh đô của ánh sáng?",
     "sentence2": "Thành phố nào được mệnh danh là kinh đô ánh sáng?",
+    "label": 1,
+    "type": "viqp__pos",
+    "source": "ViQP",
+    "jac_score": 69.23
+  },
+  {
+    "id": "viqp_dev_pos_15e391c9a037",
+    "sentence1": "Phần trăm tỉ lệ nam nữ tại Việt Nam là bao nhiêu?",
+    "sentence2": "Tỉ lệ giới tính nam nữ tại Việt Nam là bao nhiêu?",
     "label": 1,
     "type": "viqp__pos",
     "source": "ViQP",
@@ -13319,18 +13319,27 @@
     "jac_score": 45.0
   },
   {
-    "id": "viqp_dev_pos_88560bcea5b1",
-    "sentence1": "Cụm từ \"last universal common ancestor\" trong sinh học có tên viết tắt là gì?",
-    "sentence2": "Từ viết tắt cho '\"last universal common ancestor'\" là gì trong sinh học??",
+    "id": "viqp_dev_pos_328e9cee6282",
+    "sentence1": "Kích thước thu nhỏ của thác Niagara là bao nhiêu?",
+    "sentence2": "Thác Niagara sở hữu kích thước thu nhỏ là bao nhiêu?",
     "label": 1,
     "type": "viqp__pos",
     "source": "ViQP",
     "jac_score": 75.0
   },
   {
-    "id": "viqp_dev_pos_328e9cee6282",
-    "sentence1": "Kích thước thu nhỏ của thác Niagara là bao nhiêu?",
-    "sentence2": "Thác Niagara sở hữu kích thước thu nhỏ là bao nhiêu?",
+    "id": "viqp_dev_pos_03b8355d2869",
+    "sentence1": "Jesse Welsh thề gì với vợ của mình?",
+    "sentence2": "Jesse Welsh thề gì với vợ?",
+    "label": 1,
+    "type": "viqp__pos",
+    "source": "ViQP",
+    "jac_score": 75.0
+  },
+  {
+    "id": "viqp_dev_pos_88560bcea5b1",
+    "sentence1": "Cụm từ \"last universal common ancestor\" trong sinh học có tên viết tắt là gì?",
+    "sentence2": "Từ viết tắt cho '\"last universal common ancestor'\" là gì trong sinh học??",
     "label": 1,
     "type": "viqp__pos",
     "source": "ViQP",
@@ -13346,24 +13355,6 @@
     "jac_score": 75.0
   },
   {
-    "id": "viqp_dev_pos_06ceeb467a26",
-    "sentence1": "Số lượng người Việt biết tiếng Nhật chiếm bao nhiêu phần trăm?",
-    "sentence2": "Bao nhiêu phần trăm người Việt biết tiếng Nhật?",
-    "label": 1,
-    "type": "viqp__pos",
-    "source": "ViQP",
-    "jac_score": 75.0
-  },
-  {
-    "id": "viqp_dev_pos_11adddbf3ea4",
-    "sentence1": "6 khu vực xuất hiện hội chứng là khu vực nào?",
-    "sentence2": "Những khu vực nào xuất hiện hội chứng?",
-    "label": 1,
-    "type": "viqp__pos",
-    "source": "ViQP",
-    "jac_score": 70.0
-  },
-  {
     "id": "viqp_dev_pos_b45a6622ed63",
     "sentence1": "Estrogen và Progestin có trong thuốc tránh thai nếu được sử dụng trong một thời gian dài thì nó sẽ có các ảnh hưởng như thế nào?",
     "sentence2": "Estrogen và Progestin có trong thuốc tránh thai khi được sử dụng trong một thời gian dài thì nó sẽ có các ảnh hưởng ra sao?",
@@ -13373,9 +13364,27 @@
     "jac_score": 75.0
   },
   {
-    "id": "viqp_dev_pos_e3c949a6ac06",
-    "sentence1": "Bệnh nhân phải dành bao nhiêu thời gian để được chăm sóc đến khi vết mổ liền da?",
-    "sentence2": "Người bệnh phải dành bao lâu để được chăm sóc đến khi vết mổ liền da?",
+    "id": "viqp_dev_pos_06ceeb467a26",
+    "sentence1": "Số lượng người Việt biết tiếng Nhật chiếm bao nhiêu phần trăm?",
+    "sentence2": "Bao nhiêu phần trăm người Việt biết tiếng Nhật?",
+    "label": 1,
+    "type": "viqp__pos",
+    "source": "ViQP",
+    "jac_score": 75.0
+  },
+  {
+    "id": "viqp_dev_pos_9a1ec1d80da6",
+    "sentence1": "Trong chế biến gỗ cần các loại máy có kỹ thuật gì để cho ra một thành phẩm tốt?",
+    "sentence2": "Để cho ra một thành phẩm tốt cần những loại máy có kỹ thuật gì?",
+    "label": 1,
+    "type": "viqp__pos",
+    "source": "ViQP",
+    "jac_score": 70.0
+  },
+  {
+    "id": "viqp_dev_pos_11adddbf3ea4",
+    "sentence1": "6 khu vực xuất hiện hội chứng là khu vực nào?",
+    "sentence2": "Những khu vực nào xuất hiện hội chứng?",
     "label": 1,
     "type": "viqp__pos",
     "source": "ViQP",
@@ -13389,6 +13398,24 @@
     "type": "viqp__pos",
     "source": "ViQP",
     "jac_score": 75.0
+  },
+  {
+    "id": "viqp_dev_pos_46fe1f656c7c",
+    "sentence1": "Người ta nghiên cứu chuột như thế nào?",
+    "sentence2": "Người ta thực hiện nghiên cứu như thế nào?",
+    "label": 1,
+    "type": "viqp__pos",
+    "source": "ViQP",
+    "jac_score": 70.0
+  },
+  {
+    "id": "viqp_dev_pos_e3c949a6ac06",
+    "sentence1": "Bệnh nhân phải dành bao nhiêu thời gian để được chăm sóc đến khi vết mổ liền da?",
+    "sentence2": "Người bệnh phải dành bao lâu để được chăm sóc đến khi vết mổ liền da?",
+    "label": 1,
+    "type": "viqp__pos",
+    "source": "ViQP",
+    "jac_score": 70.0
   },
   {
     "id": "viqp_dev_pos_0e4be784e106",
@@ -13407,33 +13434,6 @@
     "type": "viqp__pos",
     "source": "ViQP",
     "jac_score": 75.0
-  },
-  {
-    "id": "viqp_dev_pos_03b8355d2869",
-    "sentence1": "Jesse Welsh thề gì với vợ của mình?",
-    "sentence2": "Jesse Welsh thề gì với vợ?",
-    "label": 1,
-    "type": "viqp__pos",
-    "source": "ViQP",
-    "jac_score": 75.0
-  },
-  {
-    "id": "viqp_dev_pos_086a01c14ec0",
-    "sentence1": "Người ta nghiên cứu chuột như thế nào?",
-    "sentence2": "Người ta thực hiện nghiên cứu chuột thế nào?",
-    "label": 1,
-    "type": "viqp__pos",
-    "source": "ViQP",
-    "jac_score": 70.0
-  },
-  {
-    "id": "viqp_dev_pos_9a1ec1d80da6",
-    "sentence1": "Trong chế biến gỗ cần các loại máy có kỹ thuật gì để cho ra một thành phẩm tốt?",
-    "sentence2": "Để cho ra một thành phẩm tốt cần những loại máy có kỹ thuật gì?",
-    "label": 1,
-    "type": "viqp__pos",
-    "source": "ViQP",
-    "jac_score": 70.0
   },
   {
     "id": "viqp_dev_pos_502eca74f005",
@@ -13463,9 +13463,9 @@
     "jac_score": 71.43
   },
   {
-    "id": "viqp_dev_pos_c55ece4f2c54",
+    "id": "viqp_dev_pos_ab65a8f7737d",
     "sentence1": "Phòng khám Mayo bị đưa ra quyết định xử phạt khi nào?",
-    "sentence2": "Đa khoa Mayo bị đưa ra quyết định xử phạt khi nào?",
+    "sentence2": "Phòng khám đa khoa Mayo bị quyết định xử phạt khi nào?",
     "label": 1,
     "type": "viqp__pos",
     "source": "ViQP",
@@ -13490,17 +13490,17 @@
     "jac_score": 72.22
   },
   {
-    "id": "viqp_dev_pos_35fcd1ca1851",
-    "sentence1": "Ai là tác giả sách \"The Great Gatsby\"?",
-    "sentence2": "Tác giả cuốn sách có tên \"The Great Gatsby\" là ai?",
+    "id": "viqp_dev_pos_8f8b7c51c4db",
+    "sentence1": "Ai là tác giả cuốn sách có tên là \"The Great Gatsby\"?",
+    "sentence2": "Ai là tác giả sách \"The Great Gatsby\"?",
     "label": 1,
     "type": "viqp__pos",
     "source": "ViQP",
     "jac_score": 72.73
   },
   {
-    "id": "viqp_dev_pos_134cd6a0dc5b",
-    "sentence1": "Phương tiện giao thông có tải trọng thấp nhất là phương tiện nào?",
+    "id": "viqp_dev_pos_e0f551d9b7d8",
+    "sentence1": "Phương tiện giao thông có tải trọng thấp nhất là phương tiện giao thông nào?",
     "sentence2": "Phương tiện nào có tải trọng thấp nhất?",
     "label": 1,
     "type": "viqp__pos",
@@ -13526,15 +13526,6 @@
     "jac_score": 42.11
   },
   {
-    "id": "viqp_dev_pos_8f3f7f0d62d8",
-    "sentence1": "Bác sĩ đã làm gì nhằm bảo toàn thai nhi trong tử cung?",
-    "sentence2": "Bác sĩ đã làm sao để bảo toàn thai nhi trong tử cung?",
-    "label": 1,
-    "type": "viqp__pos",
-    "source": "ViQP",
-    "jac_score": 73.33
-  },
-  {
     "id": "viqp_dev_pos_7f3cadce170a",
     "sentence1": "Loại máy móc thiết bị nào chuẩn bị cấp cho các khoa sử dụng?",
     "sentence2": "Những loại máy móc thiết bị nào chuẩn bị cấp cho các khoa dùng?",
@@ -13544,8 +13535,17 @@
     "jac_score": 73.33
   },
   {
-    "id": "viqp_dev_pos_ea195829f771",
-    "sentence1": "Tỉ lệ học sinh tiếp tục học đại học sau khi tốt nghiệp THPT là bao nhiêu phần trăm?",
+    "id": "viqp_dev_pos_8f3f7f0d62d8",
+    "sentence1": "Bác sĩ đã làm gì nhằm bảo toàn thai nhi trong tử cung?",
+    "sentence2": "Bác sĩ đã làm sao để bảo toàn thai nhi trong tử cung?",
+    "label": 1,
+    "type": "viqp__pos",
+    "source": "ViQP",
+    "jac_score": 73.33
+  },
+  {
+    "id": "viqp_dev_pos_aa6265dbbcfd",
+    "sentence1": "Sau khi tốt nghiệp THPT, tỉ lệ học sinh tiếp tục học đại học là bao nhiêu phần trăm?",
     "sentence2": "Tỉ lệ học sinh tiếp tục học đại học sau khi tốt nghiệp cấp 3 là bao nhiêu?",
     "label": 1,
     "type": "viqp__pos",
@@ -13607,9 +13607,18 @@
     "jac_score": 75.0
   },
   {
-    "id": "viqp_dev_pos_7d707e195ce0",
-    "sentence1": "Các bệnh nhân thường cho gì vào dương vật?",
-    "sentence2": "Các bệnh nhân hay cho gì vào dương vật?",
+    "id": "viqp_dev_pos_d678279bbac8",
+    "sentence1": "Dị vật đường thở dễ nhầm lẫn sang gì?",
+    "sentence2": "Dị vật đường thở thường dễ bị nhầm lẫn sang những gì?",
+    "label": 1,
+    "type": "viqp__pos",
+    "source": "ViQP",
+    "jac_score": 75.0
+  },
+  {
+    "id": "viqp_dev_pos_6ace141bfe4c",
+    "sentence1": "Sự kiện Titanic diễn ra ở đại dương nào?",
+    "sentence2": "Sự kiện Titanic xảy ra ở đại dương nào?",
     "label": 1,
     "type": "viqp__pos",
     "source": "ViQP",
@@ -13625,15 +13634,6 @@
     "jac_score": 80.0
   },
   {
-    "id": "viqp_dev_pos_6ace141bfe4c",
-    "sentence1": "Sự kiện Titanic diễn ra ở đại dương nào?",
-    "sentence2": "Sự kiện Titanic xảy ra ở đại dương nào?",
-    "label": 1,
-    "type": "viqp__pos",
-    "source": "ViQP",
-    "jac_score": 80.0
-  },
-  {
     "id": "viqp_dev_pos_6c617fe7ea0f",
     "sentence1": "Chuyện gì xảy ra khiến Hải Anh bất tỉnh và nhập viện khi mới hai tuổi?",
     "sentence2": "Vấn đề gì xảy ra khiến Hải Anh từng bị bất tỉnh và nhập viện khi mới hai tuổi?",
@@ -13643,13 +13643,13 @@
     "jac_score": 75.0
   },
   {
-    "id": "viqp_dev_pos_d678279bbac8",
-    "sentence1": "Dị vật đường thở dễ nhầm lẫn sang gì?",
-    "sentence2": "Dị vật đường thở thường dễ bị nhầm lẫn sang những gì?",
+    "id": "viqp_dev_pos_7d707e195ce0",
+    "sentence1": "Các bệnh nhân thường cho gì vào dương vật?",
+    "sentence2": "Các bệnh nhân hay cho gì vào dương vật?",
     "label": 1,
     "type": "viqp__pos",
     "source": "ViQP",
-    "jac_score": 75.0
+    "jac_score": 80.0
   },
   {
     "id": "viqp_dev_pos_cc5e01921bce",
@@ -13697,18 +13697,18 @@
     "jac_score": 38.46
   },
   {
-    "id": "viqp_dev_pos_47975be16b6b",
-    "sentence1": "Chu kỳ bán rã của P-32 là gì?",
-    "sentence2": "Khái niệm chu kỳ bán rã của P-32 là gì?",
+    "id": "viqp_dev_pos_586c13a4c314",
+    "sentence1": "Nơi nào ở Pháp có tên gọi là \"Pays Basque\"?",
+    "sentence2": "\"Pays Basque\" là tên gọi của nơi nào ở Pháp?",
     "label": 1,
     "type": "viqp__pos",
     "source": "ViQP",
     "jac_score": 81.82
   },
   {
-    "id": "viqp_dev_pos_586c13a4c314",
-    "sentence1": "Nơi nào ở Pháp có tên gọi là \"Pays Basque\"?",
-    "sentence2": "\"Pays Basque\" là tên gọi của nơi nào ở Pháp?",
+    "id": "viqp_dev_pos_47975be16b6b",
+    "sentence1": "Chu kỳ bán rã của P-32 là gì?",
+    "sentence2": "Khái niệm chu kỳ bán rã của P-32 là gì?",
     "label": 1,
     "type": "viqp__pos",
     "source": "ViQP",
@@ -13760,15 +13760,6 @@
     "jac_score": 37.5
   },
   {
-    "id": "viqp_dev_pos_2a6e7da5b431",
-    "sentence1": "Tòa Phá Án Pháp phán quyết điều gì?",
-    "sentence2": "Tòa Phá Án Pháp đã phán điều gì?",
-    "label": 1,
-    "type": "viqp__pos",
-    "source": "ViQP",
-    "jac_score": 77.78
-  },
-  {
     "id": "viqp_dev_pos_ed58d21d3821",
     "sentence1": "Ca mổ cho bệnh nhân là ca mổ thức tỉnh thứ bao nhiêu được tiến hành ở Việt Nam?",
     "sentence2": "Ca mổ cho bệnh nhân là ca mổ thức tỉnh thứ mấy tiến hành ở Việt Nam?",
@@ -13785,6 +13776,24 @@
     "type": "viqp__pos",
     "source": "ViQP",
     "jac_score": 77.78
+  },
+  {
+    "id": "viqp_dev_pos_2a6e7da5b431",
+    "sentence1": "Tòa Phá Án Pháp phán quyết điều gì?",
+    "sentence2": "Tòa Phá Án Pháp đã phán điều gì?",
+    "label": 1,
+    "type": "viqp__pos",
+    "source": "ViQP",
+    "jac_score": 77.78
+  },
+  {
+    "id": "viqp_dev_pos_5d6c13962943",
+    "sentence1": "Các nhà khoa học ở Đại học Cornell đã phát hiện được gì?",
+    "sentence2": "Các nhà khoa học Đại học Cornell phát hiện được gì?",
+    "label": 1,
+    "type": "viqp__pos",
+    "source": "ViQP",
+    "jac_score": 83.33
   },
   {
     "id": "viqp_dev_pos_61a56572a778",
@@ -13805,36 +13814,27 @@
     "jac_score": 83.33
   },
   {
-    "id": "viqp_dev_pos_5d6c13962943",
-    "sentence1": "Các nhà khoa học ở Đại học Cornell đã phát hiện được gì?",
-    "sentence2": "Các nhà khoa học Đại học Cornell phát hiện được gì?",
+    "id": "viqp_dev_pos_428e3f12c0cf",
+    "sentence1": "Sau một tháng bị trượt chân, cụ được đưa đến đâu để khám?",
+    "sentence2": "Sau một tháng trượt chân, cụ đã được đến đâu để khám?",
     "label": 1,
     "type": "viqp__pos",
     "source": "ViQP",
-    "jac_score": 83.33
+    "jac_score": 78.57
+  },
+  {
+    "id": "viqp_dev_pos_e46178d1afdd",
+    "sentence1": "Các từ mượn nào từ Tiếng Pháp được dùng trong Tiếng Việt ngày nay?",
+    "sentence2": "Những từ nào là từ mượn từ Tiếng Pháp được dùng trong Tiếng Việt ngày nay?",
+    "label": 1,
+    "type": "viqp__pos",
+    "source": "ViQP",
+    "jac_score": 78.57
   },
   {
     "id": "viqp_dev_pos_4e257dba4cde",
     "sentence1": "Thai nhi sau 28 tuần bị chết lưu thì làm sao để biết?",
     "sentence2": "Thai nhi sau 28 tuần nếu bị chết lưu, sao để biết?",
-    "label": 1,
-    "type": "viqp__pos",
-    "source": "ViQP",
-    "jac_score": 78.57
-  },
-  {
-    "id": "viqp_dev_pos_3c2c69ebc25e",
-    "sentence1": "Các từ mượn nào từ Tiếng Pháp được dùng trong Tiếng Việt ngày nay?",
-    "sentence2": "Những từ được dùng trong Tiếng Việt ngày nay mượn từ Tiếng Pháp là những từ nào?",
-    "label": 1,
-    "type": "viqp__pos",
-    "source": "ViQP",
-    "jac_score": 78.57
-  },
-  {
-    "id": "viqp_dev_pos_428e3f12c0cf",
-    "sentence1": "Sau một tháng bị trượt chân, cụ được đưa đến đâu để khám?",
-    "sentence2": "Sau một tháng trượt chân, cụ đã được đến đâu để khám?",
     "label": 1,
     "type": "viqp__pos",
     "source": "ViQP",
@@ -13868,9 +13868,9 @@
     "jac_score": 84.62
   },
   {
-    "id": "viqp_dev_pos_843614ed6df0",
+    "id": "viqp_dev_pos_72dce0ae1a90",
     "sentence1": "Loại sách nào được đọc nhiều nhất trên toàn thế giới?",
-    "sentence2": "Thể loại sách được đọc nhiều nhất trên toàn thế giới là thể loại sách nào?",
+    "sentence2": "Thể loại sách được đọc nhiều nhất trên toàn thế giới là thể loại nào?",
     "label": 1,
     "type": "viqp__pos",
     "source": "ViQP",
@@ -13895,15 +13895,6 @@
     "jac_score": 80.95
   },
   {
-    "id": "viqp_dev_pos_9adfea4f7a09",
-    "sentence1": "Bệnh nhân đã trải qua bao nhiêu tiếng đồng hồ cấp cứu đến khi tình hình sức khỏe ổn định?",
-    "sentence2": "Cho đến khi tình hình sức khỏe ổn định bệnh nhân đã trải qua mấy tiếng đồng hồ cấp cứu?",
-    "label": 1,
-    "type": "viqp__pos",
-    "source": "ViQP",
-    "jac_score": 81.82
-  },
-  {
     "id": "viqp_dev_pos_4c53ff554e1b",
     "sentence1": "Dãy núi được coi là đường phân thủy của sông Mê Kông và hệ thống sông ngòi đổ vào biển Đông là dãy núi nào?",
     "sentence2": "Sông Mê Kông và hệ thống sông ngòi đổ vào biển Đông có đường phân thủy là dãy núi nào?",
@@ -13913,9 +13904,18 @@
     "jac_score": 81.82
   },
   {
-    "id": "viqp_dev_pos_3f0ac34225ae",
-    "sentence1": "Người đàn ông khám bao nhiêu lâu sau khi phát hiện ra những vết thương lạ?",
-    "sentence2": "Người đàn ông đi khám bao nhiêu lâu khi phát hiện ra những vết thương?",
+    "id": "viqp_dev_pos_9adfea4f7a09",
+    "sentence1": "Bệnh nhân đã trải qua bao nhiêu tiếng đồng hồ cấp cứu đến khi tình hình sức khỏe ổn định?",
+    "sentence2": "Cho đến khi tình hình sức khỏe ổn định bệnh nhân đã trải qua mấy tiếng đồng hồ cấp cứu?",
+    "label": 1,
+    "type": "viqp__pos",
+    "source": "ViQP",
+    "jac_score": 81.82
+  },
+  {
+    "id": "viqp_dev_pos_4cb0dda54b24",
+    "sentence1": "Người đàn ông đi khám bao nhiêu lâu sau khi phát hiện những vết thương lạ?",
+    "sentence2": "Người đàn ông đi khám bao nhiêu lâu sau khi phát hiện ra vết thương?",
     "label": 1,
     "type": "viqp__pos",
     "source": "ViQP",
@@ -13940,13 +13940,31 @@
     "jac_score": 84.21
   },
   {
-    "id": "viqp_dev_pos_2d4fb0854dc3",
+    "id": "viqp_dev_pos_0d95b41bcaf5",
     "sentence1": "Màu sắc nào ảnh hưởng đến tâm trạng của con người?",
-    "sentence2": "Những màu sắc ảnh hưởng đến tâm trạng của con người là màu sắc nào?",
+    "sentence2": "Những màu sắc ảnh hưởng đến tâm trạng của con người là những màu nào?",
     "label": 1,
     "type": "viqp__pos",
     "source": "ViQP",
     "jac_score": 84.62
+  },
+  {
+    "id": "viqp_dev_pos_e019b9dbb6fb",
+    "sentence1": "Trên xe Tesla có những kỹ thuật tiên tiến nào được áp dụng?",
+    "sentence2": "Trên xe Tesla có những kỹ thuật tiên tiến nào được ứng dụng?",
+    "label": 1,
+    "type": "viqp__pos",
+    "source": "ViQP",
+    "jac_score": 85.71
+  },
+  {
+    "id": "viqp_dev_pos_3dff62b00616",
+    "sentence1": "Các bệnh viện đã nhận được đề nghị nào từ Sở Y tế?",
+    "sentence2": "Các bệnh viện đã nhận được đề nghị gì từ Sở Y tế?",
+    "label": 1,
+    "type": "viqp__pos",
+    "source": "ViQP",
+    "jac_score": 85.71
   },
   {
     "id": "viqp_dev_pos_fdfa78aae0b4",
@@ -13967,24 +13985,6 @@
     "jac_score": 85.71
   },
   {
-    "id": "viqp_dev_pos_3dff62b00616",
-    "sentence1": "Các bệnh viện đã nhận được đề nghị nào từ Sở Y tế?",
-    "sentence2": "Các bệnh viện đã nhận được đề nghị gì từ Sở Y tế?",
-    "label": 1,
-    "type": "viqp__pos",
-    "source": "ViQP",
-    "jac_score": 85.71
-  },
-  {
-    "id": "viqp_dev_pos_e019b9dbb6fb",
-    "sentence1": "Trên xe Tesla có những kỹ thuật tiên tiến nào được áp dụng?",
-    "sentence2": "Trên xe Tesla có những kỹ thuật tiên tiến nào được ứng dụng?",
-    "label": 1,
-    "type": "viqp__pos",
-    "source": "ViQP",
-    "jac_score": 85.71
-  },
-  {
     "id": "viqp_dev_pos_a3c227e764d3",
     "sentence1": "Khối thai bám ở đâu?",
     "sentence2": "Vị trí mà khối thai bám vào?",
@@ -13992,6 +13992,15 @@
     "type": "viqp__pos",
     "source": "ViQP",
     "jac_score": 33.33
+  },
+  {
+    "id": "viqp_dev_pos_26119a42dbb6",
+    "sentence1": "Đại dương nào bao quanh Việt Nam?",
+    "sentence2": "Đại dương bao quanh Việt Nam là đại dương nào?",
+    "label": 1,
+    "type": "viqp__pos",
+    "source": "ViQP",
+    "jac_score": 87.5
   },
   {
     "id": "viqp_dev_pos_781cc307e954",
@@ -14003,13 +14012,13 @@
     "jac_score": 87.5
   },
   {
-    "id": "viqp_dev_pos_a18f4054a4e9",
-    "sentence1": "Đại dương nào bao quanh Việt Nam?",
-    "sentence2": "Bao quanh Việt Nam là đại dương nào?",
+    "id": "viqp_dev_pos_05287c26c82e",
+    "sentence1": "Phẫu thuật thay khớp háng bán phần là gì?",
+    "sentence2": "Phẫu thuật thay khớp háng bán phần là ?",
     "label": 1,
     "type": "viqp__pos",
     "source": "ViQP",
-    "jac_score": 87.5
+    "jac_score": 88.89
   },
   {
     "id": "viqp_dev_pos_4e6de314482d",
@@ -14024,15 +14033,6 @@
     "id": "viqp_dev_pos_8e0b092a4ce1",
     "sentence1": "Những khó khăn của ngành y tế tại huyện Cần Giờ trong nhiều năm qua là gì?",
     "sentence2": "Các khó khăn của ngành y tế tại huyện Cần Giờ trong nhiều năm qua là gì?",
-    "label": 1,
-    "type": "viqp__pos",
-    "source": "ViQP",
-    "jac_score": 88.89
-  },
-  {
-    "id": "viqp_dev_pos_05287c26c82e",
-    "sentence1": "Phẫu thuật thay khớp háng bán phần là gì?",
-    "sentence2": "Phẫu thuật thay khớp háng bán phần là ?",
     "label": 1,
     "type": "viqp__pos",
     "source": "ViQP",
@@ -14057,18 +14057,18 @@
     "jac_score": 91.67
   },
   {
-    "id": "viqp_dev_pos_92e60dfa6d84",
-    "sentence1": "Những bệnh lí nào cần được điều trị trước khi mang thai?",
-    "sentence2": "Những bệnh lí cần được điều trị trước khi mang thai?",
+    "id": "viqp_dev_pos_15c8172d32e3",
+    "sentence1": "Bác sĩ làm gì để giải quyết tình trạng của bé?",
+    "sentence2": "Bác sĩ đã làm gì để giải quyết tình trạng của bé?",
     "label": 1,
     "type": "viqp__pos",
     "source": "ViQP",
     "jac_score": 91.67
   },
   {
-    "id": "viqp_dev_pos_15c8172d32e3",
-    "sentence1": "Bác sĩ làm gì để giải quyết tình trạng của bé?",
-    "sentence2": "Bác sĩ đã làm gì để giải quyết tình trạng của bé?",
+    "id": "viqp_dev_pos_92e60dfa6d84",
+    "sentence1": "Những bệnh lí nào cần được điều trị trước khi mang thai?",
+    "sentence2": "Những bệnh lí cần được điều trị trước khi mang thai?",
     "label": 1,
     "type": "viqp__pos",
     "source": "ViQP",
@@ -14093,36 +14093,36 @@
     "jac_score": 35.71
   },
   {
-    "id": "viqp_dev_hneg_79b74672450f",
-    "sentence1": "Qua công tác kiểm tra, Bệnh viện Truyền máu Huyết học TP HCM đã đưa ra nhận xét gì?",
-    "sentence2": "Bệnh viện truyền máu huyết học tiếp nhận bao nhiêu túi máu?",
+    "id": "viqp_dev_hneg_c4d7969c525c",
+    "sentence1": "Bệnh viện truyền máu huyết học tiếp nhận bao nhiêu túi máu?",
+    "sentence2": "Qua công tác kiểm tra, Bệnh viện Truyền máu Huyết học TP HCM đã đưa ra nhận xét gì?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
     "jac_score": 30.43
   },
   {
-    "id": "viqp_dev_hneg_dca7db844672",
-    "sentence1": "Bà Lynn đã được bác sĩ chỉ định gì?",
-    "sentence2": "Bệnh nhân được bác sĩ chỉ định để cứu chữa bằng cách nào?",
+    "id": "viqp_dev_hneg_9e98af55a907",
+    "sentence1": "Bệnh nhân được bác sĩ chỉ định để cứu chữa bằng cách nào?",
+    "sentence2": "Bà Lynn đã được bác sĩ chỉ định gì?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
     "jac_score": 29.41
   },
   {
-    "id": "viqp_dev_hneg_2667ad9e0628",
-    "sentence1": "Sau khi hội chẩn các bác sĩ đã thực hiện cách gì để chữa trị cho bệnh nhân?",
-    "sentence2": "Các bác sĩ đã làm cách nào để cứu chữa bệnh nhân?",
+    "id": "viqp_dev_hneg_cb5184ef5c0e",
+    "sentence1": "Các bác sĩ đã làm cách nào để cứu chữa bệnh nhân?",
+    "sentence2": "Sau khi hội chẩn các bác sĩ đã thực hiện cách gì để chữa trị cho bệnh nhân?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
     "jac_score": 42.86
   },
   {
-    "id": "viqp_dev_hneg_79cc38a777b1",
-    "sentence1": "Giá của một liệu pháp của Novartis là bao nhiêu?",
-    "sentence2": "ICER có nhận xét gì về liệu pháp của Novartis?",
+    "id": "viqp_dev_hneg_d0f743374ba5",
+    "sentence1": "ICER có nhận xét gì về liệu pháp của Novartis?",
+    "sentence2": "Giá của một liệu pháp của Novartis là bao nhiêu?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
@@ -14174,9 +14174,9 @@
     "jac_score": 31.25
   },
   {
-    "id": "viqp_dev_hneg_48100cd91ded",
-    "sentence1": "Những đứa trẻ tham gia chương trình còn có thể làm gì sau khi khám sức khỏe?",
-    "sentence2": "Có bao nhiêu trẻ em tham gia chương trình GrowPLUS+?",
+    "id": "viqp_dev_hneg_ec9871ad9345",
+    "sentence1": "Có bao nhiêu trẻ em tham gia chương trình GrowPLUS+?",
+    "sentence2": "Những đứa trẻ tham gia chương trình còn có thể làm gì sau khi khám sức khỏe?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
@@ -14219,9 +14219,9 @@
     "jac_score": 37.5
   },
   {
-    "id": "viqp_dev_hneg_c6f82a4d2c0c",
-    "sentence1": "Những đứa trẻ tham gia chương trình còn được làm gì sau khi khám sức khỏe?",
-    "sentence2": "Có bao nhiêu trẻ em tham gia chương trình GrowPLUS+?",
+    "id": "viqp_dev_hneg_e2fb5d33b8f7",
+    "sentence1": "Có bao nhiêu trẻ em tham gia chương trình GrowPLUS+?",
+    "sentence2": "Những đứa trẻ tham gia chương trình còn được làm gì sau khi khám sức khỏe?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
@@ -14237,9 +14237,9 @@
     "jac_score": 36.0
   },
   {
-    "id": "viqp_dev_hneg_1a8e5abfed5f",
-    "sentence1": "Đơn vị Hz có tên gọi đầy đủ là gì?",
-    "sentence2": "Người có biệt danh CR7 có tên họ đầy đủ là gì?",
+    "id": "viqp_dev_hneg_e895c4130e69",
+    "sentence1": "Người có biệt danh CR7 có tên họ đầy đủ là gì?",
+    "sentence2": "Đơn vị Hz có tên gọi đầy đủ là gì?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
@@ -14255,9 +14255,9 @@
     "jac_score": 26.32
   },
   {
-    "id": "viqp_dev_hneg_a223fef1afaa",
-    "sentence1": "Ca mổ cho bệnh nhân là ca mổ thức tỉnh thứ mấy được tiến hành ở Việt Nam?",
-    "sentence2": "Vy sẽ tiến hành ca mổ thứ 10 vào ngày nào?",
+    "id": "viqp_dev_hneg_e24afaa41b31",
+    "sentence1": "Vy sẽ tiến hành ca mổ thứ 10 vào ngày nào?",
+    "sentence2": "Ca mổ cho bệnh nhân là ca mổ thức tỉnh thứ mấy được tiến hành ở Việt Nam?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
@@ -14273,18 +14273,18 @@
     "jac_score": 22.22
   },
   {
-    "id": "viqp_dev_hneg_5dc9db214541",
-    "sentence1": "Vy sẽ tiến hành ca mổ thứ 10 vào ngày nào?",
-    "sentence2": "Ca mổ cho bệnh nhân là ca mổ thức tỉnh thứ bao nhiêu được tiến hành ở Việt Nam?",
+    "id": "viqp_dev_hneg_593a432cc09b",
+    "sentence1": "Ca mổ cho bệnh nhân là ca mổ thức tỉnh thứ bao nhiêu được tiến hành ở Việt Nam?",
+    "sentence2": "Vy sẽ tiến hành ca mổ thứ 10 vào ngày nào?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
     "jac_score": 21.74
   },
   {
-    "id": "viqp_dev_hneg_d87ece690e7c",
-    "sentence1": "Sau khi dùng thuốc cam được bảy ngày thì bé xuất hiện những triệu chứng gì?",
-    "sentence2": "Giữa tháng 6 bà xuất hiện những triệu chứng gì?",
+    "id": "viqp_dev_hneg_f8b64153397e",
+    "sentence1": "Giữa tháng 6 bà xuất hiện những triệu chứng gì?",
+    "sentence2": "Sau khi dùng thuốc cam được bảy ngày thì bé xuất hiện những triệu chứng gì?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
@@ -14300,18 +14300,18 @@
     "jac_score": 38.1
   },
   {
-    "id": "viqp_dev_hneg_2dec853640ea",
-    "sentence1": "Sở hữu nhiều chi nhánh nhất tại Việt Nam là công ty nào?",
-    "sentence2": "Phương tiện nào chiếm số lượng nhiều nhất tại Việt Nam?",
+    "id": "viqp_dev_hneg_33c1bc07c04b",
+    "sentence1": "Phương tiện nào chiếm số lượng nhiều nhất tại Việt Nam?",
+    "sentence2": "Sở hữu nhiều chi nhánh nhất tại Việt Nam là công ty nào?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
     "jac_score": 33.33
   },
   {
-    "id": "viqp_dev_hneg_37270c75dd8c",
-    "sentence1": "Tỉ lệ nam nữ tại Việt Nam là bao nhiêu?",
-    "sentence2": "Bao quanh Việt Nam là đại dương nào?",
+    "id": "viqp_dev_hneg_91cae76acdd5",
+    "sentence1": "Bao quanh Việt Nam là đại dương nào?",
+    "sentence2": "Tỉ lệ nam nữ tại Việt Nam là bao nhiêu?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
@@ -14336,18 +14336,18 @@
     "jac_score": 33.33
   },
   {
-    "id": "viqp_dev_hneg_9375826e06b2",
-    "sentence1": "Đối với ông, âm nhạc có tác dụng gì?",
-    "sentence2": "Cao rắn hổ có tác dụng gì?",
+    "id": "viqp_dev_hneg_dc35ccfbcc8c",
+    "sentence1": "Cao rắn hổ có tác dụng gì?",
+    "sentence2": "Đối với ông, âm nhạc có tác dụng gì?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
     "jac_score": 33.33
   },
   {
-    "id": "viqp_dev_hneg_14d463b39594",
-    "sentence1": "Hội chứng mà bác sĩ chuẩn đoán cho bé là gì?",
-    "sentence2": "Chuẩn đoán ban đầu của bác sĩ là gì?",
+    "id": "viqp_dev_hneg_dca579455d93",
+    "sentence1": "Chuẩn đoán ban đầu của bác sĩ là gì?",
+    "sentence2": "Hội chứng mà bác sĩ chuẩn đoán cho bé là gì?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
@@ -14363,9 +14363,9 @@
     "jac_score": 40.0
   },
   {
-    "id": "viqp_dev_hneg_c271b7d2164c",
-    "sentence1": "Lý do làm cho sự kiện nhiệt hạch xảy ra là gì?",
-    "sentence2": "Sự kiện Titanic xảy ra ở đại dương nào?",
+    "id": "viqp_dev_hneg_e4f1f3b03ba4",
+    "sentence1": "Sự kiện Titanic xảy ra ở đại dương nào?",
+    "sentence2": "Lý do làm cho sự kiện nhiệt hạch xảy ra là gì?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
@@ -14399,27 +14399,27 @@
     "jac_score": 16.67
   },
   {
-    "id": "viqp_dev_hneg_4541d6c245e0",
-    "sentence1": "Mỗi năm có mấy người chết vì nguyên nhân là ô nhiễm không khí trong nhà?",
-    "sentence2": "Nước nào phải đổi mặt với ô nhiễm không khí cao?",
+    "id": "viqp_dev_hneg_5c4fc90e130d",
+    "sentence1": "Nước nào phải đổi mặt với ô nhiễm không khí cao?",
+    "sentence2": "Mỗi năm có mấy người chết vì nguyên nhân là ô nhiễm không khí trong nhà?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
     "jac_score": 17.39
   },
   {
-    "id": "viqp_dev_hneg_6dcf46e59c56",
-    "sentence1": "Bác sĩ xác định bà bị gì?",
-    "sentence2": "Bệnh nhân được xác định bị bệnh gì?",
+    "id": "viqp_dev_hneg_2fff4b43d567",
+    "sentence1": "Bệnh nhân được xác định bị bệnh gì?",
+    "sentence2": "Bác sĩ xác định bà bị gì?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
     "jac_score": 40.0
   },
   {
-    "id": "viqp_dev_hneg_21d74755eee9",
-    "sentence1": "Những nguyên nhân nào khiến cho con người bị nhiễm vi khuẩn ăn thịt người?",
-    "sentence2": "Bác sĩ Nam nói nguyên nhân nào khiến cho con người giảm tuổi tác và bị bệnh hiểm nghèo?",
+    "id": "viqp_dev_hneg_4a948768fa35",
+    "sentence1": "Bác sĩ Nam nói nguyên nhân nào khiến cho con người giảm tuổi tác và bị bệnh hiểm nghèo?",
+    "sentence2": "Những nguyên nhân nào khiến cho con người bị nhiễm vi khuẩn ăn thịt người?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
@@ -14435,18 +14435,18 @@
     "jac_score": 40.0
   },
   {
-    "id": "viqp_dev_hneg_0025aaf553c1",
-    "sentence1": "Bác sĩ đã làm gì để bảo toàn thai nhi trong tử cung?",
-    "sentence2": "Bác sĩ đã làm gì để giải quyết tình trạng của bé?",
+    "id": "viqp_dev_hneg_f41a29f40d20",
+    "sentence1": "Bác sĩ đã làm gì để giải quyết tình trạng của bé?",
+    "sentence2": "Bác sĩ đã làm gì để bảo toàn thai nhi trong tử cung?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
     "jac_score": 31.58
   },
   {
-    "id": "viqp_dev_hneg_605104bcb9b7",
-    "sentence1": "Bao quanh Việt Nam là đại dương nào?",
-    "sentence2": "Phần trăm tỉ lệ nam nữ tại Việt Nam là bao nhiêu?",
+    "id": "viqp_dev_hneg_049c89eb6e15",
+    "sentence1": "Phần trăm tỉ lệ nam nữ tại Việt Nam là bao nhiêu?",
+    "sentence2": "Bao quanh Việt Nam là đại dương nào?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
@@ -14462,9 +14462,9 @@
     "jac_score": 41.18
   },
   {
-    "id": "viqp_dev_hneg_67fe4153fa2c",
-    "sentence1": "Sản phụ mang thai lần thứ mấy?",
-    "sentence2": "Phụ nữ mang thai cần lưu ý gì?",
+    "id": "viqp_dev_hneg_9e7ddf4dd7da",
+    "sentence1": "Phụ nữ mang thai cần lưu ý gì?",
+    "sentence2": "Sản phụ mang thai lần thứ mấy?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
@@ -14480,9 +14480,9 @@
     "jac_score": 35.71
   },
   {
-    "id": "viqp_dev_hneg_257c75a71644",
-    "sentence1": "Sân bóng đá lớn nhất thế giới có diện tích bao nhiêu?",
-    "sentence2": "Thành phố đáng sống nhất thế giới có tên là gì?",
+    "id": "viqp_dev_hneg_85ed4557fe46",
+    "sentence1": "Thành phố đáng sống nhất thế giới có tên là gì?",
+    "sentence2": "Sân bóng đá lớn nhất thế giới có diện tích bao nhiêu?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
@@ -14516,9 +14516,9 @@
     "jac_score": 23.08
   },
   {
-    "id": "viqp_dev_hneg_95bf3444bc70",
-    "sentence1": "Tỷ lệ thụ tinh nhân tạo thành công giảm đáng kể ở những đối tượng nào?",
-    "sentence2": "Những đối tượng nào có nguy cơ mắc bệnh bướu tinh hoàn cao?",
+    "id": "viqp_dev_hneg_2d58a9bb609c",
+    "sentence1": "Những đối tượng nào có nguy cơ mắc bệnh bướu tinh hoàn cao?",
+    "sentence2": "Tỷ lệ thụ tinh nhân tạo thành công giảm đáng kể ở những đối tượng nào?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
@@ -14561,9 +14561,9 @@
     "jac_score": 41.18
   },
   {
-    "id": "viqp_dev_hneg_9e045d69aa80",
-    "sentence1": "Quá trình tiêu hủy các chất thải được thông qua bộ phận nào của cơ thể người?",
-    "sentence2": "Quá trình tạo ra và phát triển các tế bào tạo thành máu được thông qua bộ phận nào trong cơ thể người?",
+    "id": "viqp_dev_hneg_68ab21a9897c",
+    "sentence1": "Quá trình tạo ra và phát triển các tế bào tạo thành máu được thông qua bộ phận nào trong cơ thể người?",
+    "sentence2": "Quá trình tiêu hủy các chất thải được thông qua bộ phận nào của cơ thể người?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
@@ -14588,27 +14588,27 @@
     "jac_score": 47.06
   },
   {
-    "id": "viqp_dev_hneg_94e3dbf7ab73",
-    "sentence1": "Nơi công tác và làm việc chồng của Hương chỗ nào?",
-    "sentence2": "Quá trình học tập và làm việc của bác sĩ thế nào?",
+    "id": "viqp_dev_hneg_733244417aa9",
+    "sentence1": "Quá trình học tập và làm việc của bác sĩ thế nào?",
+    "sentence2": "Nơi công tác và làm việc chồng của Hương chỗ nào?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
     "jac_score": 27.78
   },
   {
-    "id": "viqp_dev_hneg_79521062c23f",
-    "sentence1": "Đỉnh núi cao thứ hai trên thế giới là gì?",
-    "sentence2": "Tên của loài hoa nhỏ nhất trên thế giới là gì?",
+    "id": "viqp_dev_hneg_a16516aacd89",
+    "sentence1": "Tên của loài hoa nhỏ nhất trên thế giới là gì?",
+    "sentence2": "Đỉnh núi cao thứ hai trên thế giới là gì?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
     "jac_score": 31.25
   },
   {
-    "id": "viqp_dev_hneg_617a32e23b2f",
-    "sentence1": "Bóng đè là gì?",
-    "sentence2": "Khoảng thời gian bị bóng đè cơ thể sẽ ra sao?",
+    "id": "viqp_dev_hneg_4b3d7ffe4d08",
+    "sentence1": "Khoảng thời gian bị bóng đè cơ thể sẽ ra sao?",
+    "sentence2": "Bóng đè là gì?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
@@ -14624,18 +14624,18 @@
     "jac_score": 22.22
   },
   {
-    "id": "viqp_dev_hneg_0f9d13893557",
-    "sentence1": "Việc khảo sát giúp đỡ các cơ sở y tế như thế nào?",
-    "sentence2": "Các bệnh viện đã nhận được đề nghị nào từ Sở Y tế?",
+    "id": "viqp_dev_hneg_1dacb36d2f61",
+    "sentence1": "Các bệnh viện đã nhận được đề nghị nào từ Sở Y tế?",
+    "sentence2": "Việc khảo sát giúp đỡ các cơ sở y tế như thế nào?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
     "jac_score": 23.81
   },
   {
-    "id": "viqp_dev_hneg_b800824dc6e9",
-    "sentence1": "Người ta nghiên cứu chuột như thế nào?",
-    "sentence2": "Nghiên cứu ở Anh cho thấy những gì?",
+    "id": "viqp_dev_hneg_0031f9d37210",
+    "sentence1": "Nghiên cứu ở Anh cho thấy những gì?",
+    "sentence2": "Người ta nghiên cứu chuột như thế nào?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
@@ -14651,15 +14651,6 @@
     "jac_score": 13.33
   },
   {
-    "id": "viqp_dev_hneg_1c426dfbf44c",
-    "sentence1": "Tsubaki là ai?",
-    "sentence2": "Henry Butler là ai?",
-    "label": 0,
-    "type": "viqp__hard_neg",
-    "source": "ViQP",
-    "jac_score": 40.0
-  },
-  {
     "id": "viqp_dev_hneg_304bc725846a",
     "sentence1": "Jean Nicolet là ai?",
     "sentence2": "Tsubaki là ai?",
@@ -14669,9 +14660,18 @@
     "jac_score": 40.0
   },
   {
-    "id": "viqp_dev_hneg_3b0bdd041ff1",
-    "sentence1": "Người ta hay nhầm lẫn tiếng Nhật với tiếng nào?",
-    "sentence2": "Bao nhiêu phần trăm người Việt biết tiếng Nhật?",
+    "id": "viqp_dev_hneg_1c426dfbf44c",
+    "sentence1": "Tsubaki là ai?",
+    "sentence2": "Henry Butler là ai?",
+    "label": 0,
+    "type": "viqp__hard_neg",
+    "source": "ViQP",
+    "jac_score": 40.0
+  },
+  {
+    "id": "viqp_dev_hneg_124f0f34da71",
+    "sentence1": "Bao nhiêu phần trăm người Việt biết tiếng Nhật?",
+    "sentence2": "Người ta hay nhầm lẫn tiếng Nhật với tiếng nào?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
@@ -14714,9 +14714,9 @@
     "jac_score": 18.75
   },
   {
-    "id": "viqp_dev_hneg_432743a6398f",
-    "sentence1": "Đối tượng nào có nguy cơ mắc bướu tinh hoàn cao?",
-    "sentence2": "Tỷ lệ thụ tinh thành công giảm đáng kể ở đối tượng nào?",
+    "id": "viqp_dev_hneg_f551ade3fe23",
+    "sentence1": "Tỷ lệ thụ tinh thành công giảm đáng kể ở đối tượng nào?",
+    "sentence2": "Đối tượng nào có nguy cơ mắc bướu tinh hoàn cao?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
@@ -14732,9 +14732,9 @@
     "jac_score": 18.75
   },
   {
-    "id": "viqp_dev_hneg_27a094c0b3d5",
-    "sentence1": "Thử độ căng của nệm bằng phương pháp nào?",
-    "sentence2": "Nấm mốc thường lây lan và sinh sản bằng phương pháp nào?",
+    "id": "viqp_dev_hneg_9e8a3f03a022",
+    "sentence1": "Nấm mốc thường lây lan và sinh sản bằng phương pháp nào?",
+    "sentence2": "Thử độ căng của nệm bằng phương pháp nào?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
@@ -14759,36 +14759,36 @@
     "jac_score": 25.0
   },
   {
-    "id": "viqp_dev_hneg_4ad79287c523",
-    "sentence1": "Quá trình học tập và làm việc của bác sĩ Đức như thế nào?",
-    "sentence2": "Nơi công tác và làm việc chồng của Hương chỗ nào?",
+    "id": "viqp_dev_hneg_5fee6dfc47d7",
+    "sentence1": "Nơi công tác và làm việc chồng của Hương chỗ nào?",
+    "sentence2": "Quá trình học tập và làm việc của bác sĩ Đức như thế nào?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
     "jac_score": 25.0
   },
   {
-    "id": "viqp_dev_hneg_6dd06d5ca835",
-    "sentence1": "Việc khảo sát giúp đỡ các cơ sở y tế ra sao?",
-    "sentence2": "Các bệnh viện đã nhận được đề nghị nào từ Sở Y tế?",
+    "id": "viqp_dev_hneg_d88a4f6d1e5f",
+    "sentence1": "Các bệnh viện đã nhận được đề nghị nào từ Sở Y tế?",
+    "sentence2": "Việc khảo sát giúp đỡ các cơ sở y tế ra sao?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
     "jac_score": 19.05
   },
   {
-    "id": "viqp_dev_hneg_e118783b12e3",
-    "sentence1": "Kích thước khối u là bao nhiêu?",
-    "sentence2": "Thác Niagara sở hữu kích thước thu nhỏ là bao nhiêu?",
+    "id": "viqp_dev_hneg_2ac0b38b86bf",
+    "sentence1": "Thác Niagara sở hữu kích thước thu nhỏ là bao nhiêu?",
+    "sentence2": "Kích thước khối u là bao nhiêu?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
     "jac_score": 38.46
   },
   {
-    "id": "viqp_dev_hneg_0cbab56361d5",
-    "sentence1": "Các thai phụ nên làm gì để phòng tránh việc thai chết lưu?",
-    "sentence2": "Cách để phòng tránh cúm B là gì?",
+    "id": "viqp_dev_hneg_e7440fd6984f",
+    "sentence1": "Cách để phòng tránh cúm B là gì?",
+    "sentence2": "Các thai phụ nên làm gì để phòng tránh việc thai chết lưu?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
@@ -14813,9 +14813,9 @@
     "jac_score": 35.71
   },
   {
-    "id": "viqp_dev_hneg_59d8ece050bc",
-    "sentence1": "Con trai của chị Liên tên gì?",
-    "sentence2": "Triệu chứng của chị bị gì?",
+    "id": "viqp_dev_hneg_dc7c02dfce4e",
+    "sentence1": "Triệu chứng của chị bị gì?",
+    "sentence2": "Con trai của chị Liên tên gì?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
@@ -14831,18 +14831,18 @@
     "jac_score": 12.5
   },
   {
-    "id": "viqp_dev_hneg_1c31092ee526",
-    "sentence1": "Cỏ mấy lá được xem là cỏ may mắn?",
-    "sentence2": "Điều may mắn đối với người bệnh nhân này là gì?",
+    "id": "viqp_dev_hneg_ae59b36e3463",
+    "sentence1": "Điều may mắn đối với người bệnh nhân này là gì?",
+    "sentence2": "Cỏ mấy lá được xem là cỏ may mắn?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
     "jac_score": 18.75
   },
   {
-    "id": "viqp_dev_hneg_34423f99eee8",
-    "sentence1": "Bác sĩ làm gì để giải quyết tình trạng của bé?",
-    "sentence2": "Bác sĩ làm gì để khám cho trẻ để phát hiện rối loạn tăng trưởng?",
+    "id": "viqp_dev_hneg_5e69597837b5",
+    "sentence1": "Bác sĩ làm gì để khám cho trẻ để phát hiện rối loạn tăng trưởng?",
+    "sentence2": "Bác sĩ làm gì để giải quyết tình trạng của bé?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
@@ -14858,9 +14858,9 @@
     "jac_score": 15.79
   },
   {
-    "id": "viqp_dev_hneg_c6512d944a68",
-    "sentence1": "Bảy kỳ quan thế giới là gì?",
-    "sentence2": "Đỉnh núi cao thứ hai trên thế giới là gì?",
+    "id": "viqp_dev_hneg_79cdf10d21f3",
+    "sentence1": "Đỉnh núi cao thứ hai trên thế giới là gì?",
+    "sentence2": "Bảy kỳ quan thế giới là gì?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
@@ -14912,18 +14912,18 @@
     "jac_score": 16.67
   },
   {
-    "id": "viqp_dev_hneg_bf99f02b8791",
-    "sentence1": "Bánh xe màu có những màu sắc gì?",
-    "sentence2": "Màu sắc là gì?",
+    "id": "viqp_dev_hneg_25a87d862ab9",
+    "sentence1": "Màu sắc là gì?",
+    "sentence2": "Bánh xe màu có những màu sắc gì?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
     "jac_score": 37.5
   },
   {
-    "id": "viqp_dev_hneg_359c148429c5",
-    "sentence1": "Bệnh nhân bao nhiêu tuổi?",
-    "sentence2": "Lý do bệnh nhân tới bệnh viện khám?",
+    "id": "viqp_dev_hneg_26a961fc4d31",
+    "sentence1": "Lý do bệnh nhân tới bệnh viện khám?",
+    "sentence2": "Bệnh nhân bao nhiêu tuổi?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
@@ -14948,18 +14948,18 @@
     "jac_score": 14.29
   },
   {
-    "id": "viqp_dev_hneg_335ce0e2fb3c",
-    "sentence1": "Bánh xe màu có những màu sắc gì?",
-    "sentence2": "Có những loại xe 4 bánh nào?",
+    "id": "viqp_dev_hneg_4902a543d856",
+    "sentence1": "Có những loại xe 4 bánh nào?",
+    "sentence2": "Bánh xe màu có những màu sắc gì?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
     "jac_score": 40.0
   },
   {
-    "id": "viqp_dev_hneg_aed6faf23a3a",
-    "sentence1": "Tình trạng bé gái hiện tại như thế nào?",
-    "sentence2": "Sau khi dùng thuốc cam được bảy ngày thì bé xuất hiện tình trạng gì?",
+    "id": "viqp_dev_hneg_9c4a0df9b873",
+    "sentence1": "Sau khi dùng thuốc cam được bảy ngày thì bé xuất hiện tình trạng gì?",
+    "sentence2": "Tình trạng bé gái hiện tại như thế nào?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
@@ -14975,9 +14975,9 @@
     "jac_score": 15.38
   },
   {
-    "id": "viqp_dev_hneg_9d9a95c0dae1",
-    "sentence1": "Có bao nhiêu cư dân trong ngôi này đâng được điều trị?",
-    "sentence2": "Những bệnh lí cần được điều trị trước khi mang thai?",
+    "id": "viqp_dev_hneg_aec04bb5c918",
+    "sentence1": "Những bệnh lí cần được điều trị trước khi mang thai?",
+    "sentence2": "Có bao nhiêu cư dân trong ngôi này đâng được điều trị?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
@@ -15002,63 +15002,63 @@
     "jac_score": 18.42
   },
   {
-    "id": "viqp_dev_hneg_212a8b7bde4d",
-    "sentence1": "Căn hộ chung cư tại Vinhome có giá thấp nhất là bao nhiêu?",
-    "sentence2": "Phương tiện nào có tải trọng thấp nhất?",
+    "id": "viqp_dev_hneg_df560bb9fbae",
+    "sentence1": "Phương tiện nào có tải trọng thấp nhất?",
+    "sentence2": "Căn hộ chung cư tại Vinhome có giá thấp nhất là bao nhiêu?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
     "jac_score": 16.67
   },
   {
-    "id": "viqp_dev_hneg_3204f17252c1",
-    "sentence1": "Tiếng gọi trong phòng họp có âm lượng lớn nhất là bao nhiêu decibel?",
-    "sentence2": "Trữ lượng lớn nhất được phát hiện ở thành phố nào của Nga?",
+    "id": "viqp_dev_hneg_8698a4acca1e",
+    "sentence1": "Trữ lượng lớn nhất được phát hiện ở thành phố nào của Nga?",
+    "sentence2": "Tiếng gọi trong phòng họp có âm lượng lớn nhất là bao nhiêu decibel?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
     "jac_score": 12.5
   },
   {
-    "id": "viqp_dev_hneg_9e212bce1668",
-    "sentence1": "Liên Hợp Quốc có tên viết tắt là gì?",
-    "sentence2": "Chị Liên có con trai tên là gì?",
+    "id": "viqp_dev_hneg_9224dd4ee8f1",
+    "sentence1": "Chị Liên có con trai tên là gì?",
+    "sentence2": "Liên Hợp Quốc có tên viết tắt là gì?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
     "jac_score": 41.67
   },
   {
-    "id": "viqp_dev_hneg_5768731f09b3",
-    "sentence1": "Bao nhiêu phần trăm con người Việt Nam bị đái tháo đường là bao nhiêu?",
-    "sentence2": "Những chất dinh dưỡng mà người Việt Nam thường bị thiếu hụt?",
+    "id": "viqp_dev_hneg_0022d1f75e91",
+    "sentence1": "Những chất dinh dưỡng mà người Việt Nam thường bị thiếu hụt?",
+    "sentence2": "Bao nhiêu phần trăm con người Việt Nam bị đái tháo đường là bao nhiêu?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
     "jac_score": 19.05
   },
   {
-    "id": "viqp_dev_hneg_d55c89cfc213",
-    "sentence1": "Cần bao nhiêu tiền để mua được một con ngựa?",
-    "sentence2": "Làm sao để huấn luyện một con mèo?",
+    "id": "viqp_dev_hneg_da1a4cdc32fb",
+    "sentence1": "Làm sao để huấn luyện một con mèo?",
+    "sentence2": "Cần bao nhiêu tiền để mua được một con ngựa?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
     "jac_score": 20.0
   },
   {
-    "id": "viqp_dev_hneg_25a52f8b0283",
-    "sentence1": "Có bao nhiêu cư dân trong ngôi này đâng được điều trị?",
-    "sentence2": "Những bệnh lí nào cần được điều trị trước khi mang thai?",
+    "id": "viqp_dev_hneg_814f8e9669d5",
+    "sentence1": "Những bệnh lí nào cần được điều trị trước khi mang thai?",
+    "sentence2": "Có bao nhiêu cư dân trong ngôi này đâng được điều trị?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
     "jac_score": 14.29
   },
   {
-    "id": "viqp_dev_hneg_4d41f9386968",
-    "sentence1": "Lý do gì mà ngay sau khi ăn thực phẩm có tính axit thì không nên đánh răng?",
-    "sentence2": "Thực phẩm cần có trong bữa ăn hằng ngày là gì?",
+    "id": "viqp_dev_hneg_ee0b658428cc",
+    "sentence1": "Thực phẩm cần có trong bữa ăn hằng ngày là gì?",
+    "sentence2": "Lý do gì mà ngay sau khi ăn thực phẩm có tính axit thì không nên đánh răng?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
@@ -15128,18 +15128,18 @@
     "jac_score": 40.0
   },
   {
-    "id": "viqp_dev_hneg_2bff07b8b5ca",
-    "sentence1": "Estrogen và Progestin có trong thuốc tránh thai khi được sử dụng trong một thời gian dài thì nó sẽ có các ảnh hưởng ra sao?",
-    "sentence2": "Các tác dụng ngoài mong muốn của loại thuốc tránh thai cho nam đã được đưa ra thị trường thước đây là gì?",
+    "id": "viqp_dev_hneg_375b10e9c203",
+    "sentence1": "Các tác dụng ngoài mong muốn của loại thuốc tránh thai cho nam đã được đưa ra thị trường thước đây là gì?",
+    "sentence2": "Estrogen và Progestin có trong thuốc tránh thai khi được sử dụng trong một thời gian dài thì nó sẽ có các ảnh hưởng ra sao?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
     "jac_score": 17.5
   },
   {
-    "id": "viqp_dev_hneg_ef4b9a9c6b3e",
-    "sentence1": "Ai là người giữ vị trí chủ tịch của Hội Đột quỵ TP HCM?",
-    "sentence2": "Trong một dự án, PM là viết tắt của vị trí nào?",
+    "id": "viqp_dev_hneg_47a15eecc70c",
+    "sentence1": "Trong một dự án, PM là viết tắt của vị trí nào?",
+    "sentence2": "Ai là người giữ vị trí chủ tịch của Hội Đột quỵ TP HCM?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
@@ -15164,9 +15164,9 @@
     "jac_score": 30.0
   },
   {
-    "id": "viqp_dev_hneg_9a2c1fc69616",
-    "sentence1": "Trình duyệt Firefox có biểu tượng là gì?",
-    "sentence2": "Đại học Công nghệ thông tin có biểu tượng là gì?",
+    "id": "viqp_dev_hneg_b71b0c33f7bd",
+    "sentence1": "Đại học Công nghệ thông tin có biểu tượng là gì?",
+    "sentence2": "Trình duyệt Firefox có biểu tượng là gì?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
@@ -15182,9 +15182,9 @@
     "jac_score": 40.0
   },
   {
-    "id": "viqp_dev_hneg_9d1ec4718170",
-    "sentence1": "Loài cua ẩn sĩ sinh sản như thế nào?",
-    "sentence2": "Khi nào thì nam giới nên đi khám sức khỏe sinh sản?",
+    "id": "viqp_dev_hneg_4a42fee657d2",
+    "sentence1": "Khi nào thì nam giới nên đi khám sức khỏe sinh sản?",
+    "sentence2": "Loài cua ẩn sĩ sinh sản như thế nào?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
@@ -15200,9 +15200,9 @@
     "jac_score": 26.67
   },
   {
-    "id": "viqp_dev_hneg_334f3ee14de8",
-    "sentence1": "Việt Nam có tỉnh nào là nơi có nhiều địa danh du lịch nổi tiếng nhất?",
-    "sentence2": "Một chuyến du lịch tại Phú Quốc có giá bao nhiêu?",
+    "id": "viqp_dev_hneg_da24cf3ccac9",
+    "sentence1": "Một chuyến du lịch tại Phú Quốc có giá bao nhiêu?",
+    "sentence2": "Việt Nam có tỉnh nào là nơi có nhiều địa danh du lịch nổi tiếng nhất?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
@@ -15227,27 +15227,27 @@
     "jac_score": 33.33
   },
   {
-    "id": "viqp_dev_hneg_70221ddc3771",
-    "sentence1": "Theo giám đốc bệnh viện, bệnh viện cơ sở 2 khi hoàn thành sẽ như thế nào?",
-    "sentence2": "Bệnh viện triển khai kỹ thuật nào?",
+    "id": "viqp_dev_hneg_05c672435c88",
+    "sentence1": "Bệnh viện triển khai kỹ thuật nào?",
+    "sentence2": "Theo giám đốc bệnh viện, bệnh viện cơ sở 2 khi hoàn thành sẽ như thế nào?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
     "jac_score": 15.79
   },
   {
-    "id": "viqp_dev_hneg_90c5b36e071a",
-    "sentence1": "AI trong y tế đóng vai trò như thế nào?",
-    "sentence2": "SDT của bộ y tế là bao nhiêu?",
+    "id": "viqp_dev_hneg_f1fc7c612850",
+    "sentence1": "SDT của bộ y tế là bao nhiêu?",
+    "sentence2": "AI trong y tế đóng vai trò như thế nào?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
     "jac_score": 12.5
   },
   {
-    "id": "viqp_dev_hneg_f1ac6642ba7f",
-    "sentence1": "Trinitrotoluene gọi tắt như thế nào?",
-    "sentence2": "Thiếu ngủ gây hại như thế nào?",
+    "id": "viqp_dev_hneg_53bf0116fd54",
+    "sentence1": "Thiếu ngủ gây hại như thế nào?",
+    "sentence2": "Trinitrotoluene gọi tắt như thế nào?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
@@ -15263,9 +15263,9 @@
     "jac_score": 16.67
   },
   {
-    "id": "viqp_dev_hneg_a327ca9adfd2",
-    "sentence1": "Màu sắc nào ảnh hưởng đến tâm trạng của con người?",
-    "sentence2": "Việc gì ảnh hưởng đến sự cương cứng ở nam giới?",
+    "id": "viqp_dev_hneg_24a8ec20ca8e",
+    "sentence1": "Việc gì ảnh hưởng đến sự cương cứng ở nam giới?",
+    "sentence2": "Màu sắc nào ảnh hưởng đến tâm trạng của con người?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
@@ -15281,27 +15281,27 @@
     "jac_score": 23.81
   },
   {
-    "id": "viqp_dev_hneg_3c0dc2434948",
-    "sentence1": "Lý do Botet lo ngại người xem phim sẽ không hứng thú với phim?",
-    "sentence2": "Lý do cho việc lo ngại gián mang mầm bệnh?",
+    "id": "viqp_dev_hneg_2c88144153f4",
+    "sentence1": "Lý do cho việc lo ngại gián mang mầm bệnh?",
+    "sentence2": "Lý do Botet lo ngại người xem phim sẽ không hứng thú với phim?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
     "jac_score": 21.05
   },
   {
-    "id": "viqp_dev_hneg_5e2b28b3f596",
-    "sentence1": "Bộ phận nào trong cơ thể người giúp tạo ra và phát triển các tế bào tạo thành máu?",
-    "sentence2": "Bộ phận nào của cơ thể người giúp tiêu hủy các chất thải?",
+    "id": "viqp_dev_hneg_c9065ac51dcd",
+    "sentence1": "Bộ phận nào của cơ thể người giúp tiêu hủy các chất thải?",
+    "sentence2": "Bộ phận nào trong cơ thể người giúp tạo ra và phát triển các tế bào tạo thành máu?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
     "jac_score": 34.78
   },
   {
-    "id": "viqp_dev_hneg_d93c317e0331",
-    "sentence1": "Nấm mốc thường lây lan và sinh sản bằng cách nào?",
-    "sentence2": "Thử độ căng của nệm bằng cách nào?",
+    "id": "viqp_dev_hneg_1cc585cba947",
+    "sentence1": "Thử độ căng của nệm bằng cách nào?",
+    "sentence2": "Nấm mốc thường lây lan và sinh sản bằng cách nào?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
@@ -15353,18 +15353,18 @@
     "jac_score": 36.36
   },
   {
-    "id": "viqp_dev_hneg_24c1acae0fab",
-    "sentence1": "Người ta đã dập lửa bằng gì?",
-    "sentence2": "Người ta đã phát hiện trữ lượng lớn nhất tại thành phố nào của Nga?",
+    "id": "viqp_dev_hneg_39879e84dbc3",
+    "sentence1": "Người ta đã phát hiện trữ lượng lớn nhất tại thành phố nào của Nga?",
+    "sentence2": "Người ta đã dập lửa bằng gì?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
     "jac_score": 15.79
   },
   {
-    "id": "viqp_dev_hneg_489d784245d9",
-    "sentence1": "Trên xe Tesla có những kỹ thuật tiên tiến nào được áp dụng?",
-    "sentence2": "Các biện pháp nào có thể được áp dụng để bảo vệ thông tin bí mật?",
+    "id": "viqp_dev_hneg_ef5ce8e66318",
+    "sentence1": "Các biện pháp nào có thể được áp dụng để bảo vệ thông tin bí mật?",
+    "sentence2": "Trên xe Tesla có những kỹ thuật tiên tiến nào được áp dụng?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
@@ -15380,36 +15380,36 @@
     "jac_score": 38.46
   },
   {
-    "id": "viqp_dev_hneg_d5773f1d9b31",
-    "sentence1": "Trụ sở chính của FPT tọa lạc ở nơi nào?",
-    "sentence2": "Trong khu vực Andes có ngọn núi nào tọa lạc tại đó?",
+    "id": "viqp_dev_hneg_6a8530209749",
+    "sentence1": "Trong khu vực Andes có ngọn núi nào tọa lạc tại đó?",
+    "sentence2": "Trụ sở chính của FPT tọa lạc ở nơi nào?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
     "jac_score": 15.79
   },
   {
-    "id": "viqp_dev_hneg_14b2f67f7134",
-    "sentence1": "Kí hiệu hóa học của Nitơ là gì?",
-    "sentence2": "Kí hiệu của Đức quốc xã là gì?",
+    "id": "viqp_dev_hneg_91c20a1149f8",
+    "sentence1": "Kí hiệu của Đức quốc xã là gì?",
+    "sentence2": "Kí hiệu hóa học của Nitơ là gì?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
     "jac_score": 45.45
   },
   {
-    "id": "viqp_dev_hneg_ce8efe54bef8",
-    "sentence1": "Trứng chứa cholesterol làm tăng nguy cơ bị gì?",
-    "sentence2": "Bé bị gì?",
+    "id": "viqp_dev_hneg_7d5e4eb316d3",
+    "sentence1": "Bé bị gì?",
+    "sentence2": "Trứng chứa cholesterol làm tăng nguy cơ bị gì?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
     "jac_score": 20.0
   },
   {
-    "id": "viqp_dev_hneg_1fd85ab336f5",
-    "sentence1": "Bệnh nhân có tiền sử sỏi thận cách đây bao nhiêu năm?",
-    "sentence2": "Hiện tại bệnh nhân đã sống được bao nhiêu năm?",
+    "id": "viqp_dev_hneg_30b5bb2ccf98",
+    "sentence1": "Hiện tại bệnh nhân đã sống được bao nhiêu năm?",
+    "sentence2": "Bệnh nhân có tiền sử sỏi thận cách đây bao nhiêu năm?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
@@ -15425,9 +15425,9 @@
     "jac_score": 19.23
   },
   {
-    "id": "viqp_dev_hneg_f63381171357",
-    "sentence1": "Lợi ích khi sử dụng kem cạo râu là gì?",
-    "sentence2": "Ích lợi mà nội soi mang lại là gì?",
+    "id": "viqp_dev_hneg_d0223fd7f777",
+    "sentence1": "Ích lợi mà nội soi mang lại là gì?",
+    "sentence2": "Lợi ích khi sử dụng kem cạo râu là gì?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
@@ -15461,9 +15461,9 @@
     "jac_score": 17.39
   },
   {
-    "id": "viqp_dev_hneg_4a9e1130568d",
-    "sentence1": "SVĐ Mile High nằm ở đâu?",
-    "sentence2": "Thủ đô Stuttgart của nước Đức nằm ở bang nào?",
+    "id": "viqp_dev_hneg_fbe40d32a1f9",
+    "sentence1": "Thủ đô Stuttgart của nước Đức nằm ở bang nào?",
+    "sentence2": "SVĐ Mile High nằm ở đâu?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
@@ -15488,9 +15488,9 @@
     "jac_score": 23.08
   },
   {
-    "id": "viqp_dev_hneg_2c7fd2bafc8c",
-    "sentence1": "Tên ngọn núi nằm trong khu vực Andes là gì?",
-    "sentence2": "6 khu vực xuất hiện hội chứng là những khu vực nào?",
+    "id": "viqp_dev_hneg_d6bfb1c7c232",
+    "sentence1": "6 khu vực xuất hiện hội chứng là những khu vực nào?",
+    "sentence2": "Tên ngọn núi nằm trong khu vực Andes là gì?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
@@ -15524,9 +15524,9 @@
     "jac_score": 17.39
   },
   {
-    "id": "viqp_dev_hneg_03c5107fa375",
-    "sentence1": "Tờ tiền có giá tương đương với đô la Mỹ ở thời điểm hiện tại là gì?",
-    "sentence2": "Loại tiền điện tử nào có giá trị thanh toán ngang với đô la Mỹ?",
+    "id": "viqp_dev_hneg_b9ff5d8289b6",
+    "sentence1": "Loại tiền điện tử nào có giá trị thanh toán ngang với đô la Mỹ?",
+    "sentence2": "Tờ tiền có giá tương đương với đô la Mỹ ở thời điểm hiện tại là gì?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
@@ -15596,18 +15596,18 @@
     "jac_score": 17.39
   },
   {
-    "id": "viqp_dev_hneg_35489e021254",
-    "sentence1": "Một số nghệ sĩ nổi tiếng với lĩnh vực trống tên là gì?",
-    "sentence2": "ADN và ARN là các từ viết tắt thuộc lĩnh vực nào?",
+    "id": "viqp_dev_hneg_e6ebcd47fa04",
+    "sentence1": "ADN và ARN là các từ viết tắt thuộc lĩnh vực nào?",
+    "sentence2": "Một số nghệ sĩ nổi tiếng với lĩnh vực trống tên là gì?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
     "jac_score": 13.64
   },
   {
-    "id": "viqp_dev_hneg_0b0f01f7b354",
-    "sentence1": "Muốn cơ to hơn cần ăn những loại thức ăn gì?",
-    "sentence2": "Thịt gà có thể tạo ra các loại thức ăn nhanh nào?",
+    "id": "viqp_dev_hneg_8124ce3f7dda",
+    "sentence1": "Thịt gà có thể tạo ra các loại thức ăn nhanh nào?",
+    "sentence2": "Muốn cơ to hơn cần ăn những loại thức ăn gì?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
@@ -15623,18 +15623,18 @@
     "jac_score": 15.79
   },
   {
-    "id": "viqp_dev_hneg_5a75969eb8f1",
-    "sentence1": "Tên đồng tiền mà Nga sử dụng là gì?",
-    "sentence2": "Thứ tiếng mà game \"The Sims\" sử dụng là loại ngôn ngữ nào?",
+    "id": "viqp_dev_hneg_57b77c1ef282",
+    "sentence1": "Thứ tiếng mà game \"The Sims\" sử dụng là loại ngôn ngữ nào?",
+    "sentence2": "Tên đồng tiền mà Nga sử dụng là gì?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
     "jac_score": 22.22
   },
   {
-    "id": "viqp_dev_hneg_188b25d0dcfd",
-    "sentence1": "Các từ mượn từ Tiếng Pháp được dùng trong Tiếng Việt ngày nay là những từ nào?",
-    "sentence2": "Thứ tiếng được dùng trong game \"The Sims\" là loại ngôn ngữ nào?",
+    "id": "viqp_dev_hneg_fe44ffa39e39",
+    "sentence1": "Thứ tiếng được dùng trong game \"The Sims\" là loại ngôn ngữ nào?",
+    "sentence2": "Các từ mượn từ Tiếng Pháp được dùng trong Tiếng Việt ngày nay là những từ nào?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
@@ -15650,27 +15650,27 @@
     "jac_score": 26.67
   },
   {
-    "id": "viqp_dev_hneg_bd011e18d2ee",
-    "sentence1": "Bệnh Marfan có tỷ lệ người mắc bệnh lên đến con số bao nhiêu?",
-    "sentence2": "Số người mắc bệnh tiểu đường dưới 70 tuổi dự kiến vào năm 2050 là bao nhiêu?",
+    "id": "viqp_dev_hneg_0c11f26252a6",
+    "sentence1": "Số người mắc bệnh tiểu đường dưới 70 tuổi dự kiến vào năm 2050 là bao nhiêu?",
+    "sentence2": "Bệnh Marfan có tỷ lệ người mắc bệnh lên đến con số bao nhiêu?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
     "jac_score": 25.0
   },
   {
-    "id": "viqp_dev_hneg_ff6f29158e3c",
-    "sentence1": "Loại phương tiện giao thông đường bộ nào cần vào số thì mới di chuyển được?",
-    "sentence2": "Phương tiện giao thông nào có tải trọng thấp nhất?",
+    "id": "viqp_dev_hneg_3d28eab088b3",
+    "sentence1": "Phương tiện giao thông nào có tải trọng thấp nhất?",
+    "sentence2": "Loại phương tiện giao thông đường bộ nào cần vào số thì mới di chuyển được?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
     "jac_score": 23.81
   },
   {
-    "id": "viqp_dev_hneg_4267744b5210",
-    "sentence1": "Sữa bò được sản xuất thành các loại thức uống nào?",
-    "sentence2": "Hãng xe Vinfast sản xuất những loại xe nào?",
+    "id": "viqp_dev_hneg_a0ef25f1b149",
+    "sentence1": "Hãng xe Vinfast sản xuất những loại xe nào?",
+    "sentence2": "Sữa bò được sản xuất thành các loại thức uống nào?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
@@ -15704,27 +15704,27 @@
     "jac_score": 20.0
   },
   {
-    "id": "viqp_dev_hneg_63481d30facc",
-    "sentence1": "Đất nước Thái Lan giáp với biển nào?",
-    "sentence2": "Đang diễn ra chiến tranh vũ trang với Nga là đất nước nào?",
+    "id": "viqp_dev_hneg_b9836ff68041",
+    "sentence1": "Đang diễn ra chiến tranh vũ trang với Nga là đất nước nào?",
+    "sentence2": "Đất nước Thái Lan giáp với biển nào?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
     "jac_score": 23.53
   },
   {
-    "id": "viqp_dev_hneg_4f781a09c378",
-    "sentence1": "Thai nhi sau 28 tuần nếu bị chết lưu thì làm sao để biết?",
-    "sentence2": "Các thai phụ nên làm gì để phòng tránh việc thai chết lưu?",
+    "id": "viqp_dev_hneg_335c0e230c2c",
+    "sentence1": "Các thai phụ nên làm gì để phòng tránh việc thai chết lưu?",
+    "sentence2": "Thai nhi sau 28 tuần nếu bị chết lưu thì làm sao để biết?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
     "jac_score": 23.81
   },
   {
-    "id": "viqp_dev_hneg_b466832664d9",
-    "sentence1": "Tôn giáo bắt nguồn ngày lễ Giáng Sinh có tên là gì?",
-    "sentence2": "Tôn giáo yêu cầu phải tôn kính cha mẹ có tên là gì?",
+    "id": "viqp_dev_hneg_42bd78740d5c",
+    "sentence1": "Tôn giáo yêu cầu phải tôn kính cha mẹ có tên là gì?",
+    "sentence2": "Tôn giáo bắt nguồn ngày lễ Giáng Sinh có tên là gì?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
@@ -15749,36 +15749,36 @@
     "jac_score": 18.75
   },
   {
-    "id": "viqp_dev_hneg_a3f59d113e6e",
-    "sentence1": "Sau khi tốt nghiệp THPT, tỉ lệ học sinh tiếp tục học đại học là bao nhiêu phần trăm?",
-    "sentence2": "Thương tật mà Lan Vy gánh chịu là bao nhiêu phần trăm?",
+    "id": "viqp_dev_hneg_7ee2ddcdb53a",
+    "sentence1": "Thương tật mà Lan Vy gánh chịu là bao nhiêu phần trăm?",
+    "sentence2": "Sau khi tốt nghiệp THPT, tỉ lệ học sinh tiếp tục học đại học là bao nhiêu phần trăm?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
     "jac_score": 20.83
   },
   {
-    "id": "viqp_dev_hneg_daf98bc026f3",
-    "sentence1": "Bác sĩ giải thích như thế nào về sự cố?",
-    "sentence2": "Loài cua ẩn sĩ sinh sản như thế nào?",
+    "id": "viqp_dev_hneg_5d641776f3cf",
+    "sentence1": "Loài cua ẩn sĩ sinh sản như thế nào?",
+    "sentence2": "Bác sĩ giải thích như thế nào về sự cố?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
     "jac_score": 26.67
   },
   {
-    "id": "viqp_dev_hneg_689daa5926ef",
-    "sentence1": "Mã bưu điện của tỉnh Quảng Châu là bao nhiêu?",
-    "sentence2": "Bờ biển của tỉnh Vũng Tàu kéo dài bao nhiêu kilomet?",
+    "id": "viqp_dev_hneg_a2e335a50e8b",
+    "sentence1": "Bờ biển của tỉnh Vũng Tàu kéo dài bao nhiêu kilomet?",
+    "sentence2": "Mã bưu điện của tỉnh Quảng Châu là bao nhiêu?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
     "jac_score": 23.53
   },
   {
-    "id": "viqp_dev_hneg_6fde8417c6b7",
-    "sentence1": "Bé bị gì?",
-    "sentence2": "Hình ảnh X-quang cho thấy bệnh nhi bị gì?",
+    "id": "viqp_dev_hneg_5ffa3c91e5e9",
+    "sentence1": "Hình ảnh X-quang cho thấy bệnh nhi bị gì?",
+    "sentence2": "Bé bị gì?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
@@ -15803,36 +15803,36 @@
     "jac_score": 17.65
   },
   {
-    "id": "viqp_dev_hneg_861b003e9790",
-    "sentence1": "Thiếu ngủ gây hại như thế nào?",
-    "sentence2": "ISO 17025 là tiêu chuẩn như thế nào?",
+    "id": "viqp_dev_hneg_6732e6c7a768",
+    "sentence1": "ISO 17025 là tiêu chuẩn như thế nào?",
+    "sentence2": "Thiếu ngủ gây hại như thế nào?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
     "jac_score": 25.0
   },
   {
-    "id": "viqp_dev_hneg_044bbf74a7bf",
-    "sentence1": "Để bảo vệ sức khoẻ, các chuyên gia khuyến cáo những gì về việc sử dụng điện thoại?",
-    "sentence2": "Các biện pháp nào có thể được áp dụng để bảo vệ thông tin bí mật?",
+    "id": "viqp_dev_hneg_a5811af6eb24",
+    "sentence1": "Các biện pháp nào có thể được áp dụng để bảo vệ thông tin bí mật?",
+    "sentence2": "Để bảo vệ sức khoẻ, các chuyên gia khuyến cáo những gì về việc sử dụng điện thoại?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
     "jac_score": 17.24
   },
   {
-    "id": "viqp_dev_hneg_2297a1600362",
-    "sentence1": "Khi đói, tại sao ta không nên ăn trái cây?",
-    "sentence2": "Tại sao không nên uống rượu bia sau khi tập luyện?",
+    "id": "viqp_dev_hneg_55b80b21ff24",
+    "sentence1": "Tại sao không nên uống rượu bia sau khi tập luyện?",
+    "sentence2": "Khi đói, tại sao ta không nên ăn trái cây?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
     "jac_score": 31.25
   },
   {
-    "id": "viqp_dev_hneg_f4f9bc28ca59",
-    "sentence1": "Gà có thể chế biến được ra những món ăn nhanh nào?",
-    "sentence2": "Trong chế biến gỗ cần những loại máy có kỹ thuật gì để cho ra một thành phẩm tốt?",
+    "id": "viqp_dev_hneg_c797e5f2ff23",
+    "sentence1": "Trong chế biến gỗ cần những loại máy có kỹ thuật gì để cho ra một thành phẩm tốt?",
+    "sentence2": "Gà có thể chế biến được ra những món ăn nhanh nào?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
@@ -15857,9 +15857,9 @@
     "jac_score": 35.29
   },
   {
-    "id": "viqp_dev_hneg_6176a7903511",
-    "sentence1": "Nam giới nên đi khám sức khỏe sinh sản vào thời điểm nào?",
-    "sentence2": "Thời gian mà Bác Hồ sinh ra là vào thời gian nào?",
+    "id": "viqp_dev_hneg_5625db02f58e",
+    "sentence1": "Thời gian mà Bác Hồ sinh ra là vào thời gian nào?",
+    "sentence2": "Nam giới nên đi khám sức khỏe sinh sản vào thời điểm nào?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
@@ -15884,9 +15884,9 @@
     "jac_score": 16.0
   },
   {
-    "id": "viqp_dev_hneg_7eea1454f11f",
-    "sentence1": "Màu sắc chủ đạo trong thời trang và quần áo gồm những màu nào?",
-    "sentence2": "Thiết bị nào hỗ trợ con người trong việc giặt quần áo?",
+    "id": "viqp_dev_hneg_3780b475d7e6",
+    "sentence1": "Thiết bị nào hỗ trợ con người trong việc giặt quần áo?",
+    "sentence2": "Màu sắc chủ đạo trong thời trang và quần áo gồm những màu nào?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
@@ -15902,18 +15902,18 @@
     "jac_score": 18.18
   },
   {
-    "id": "viqp_dev_hneg_d181a808a507",
-    "sentence1": "Một trong những lý do dẫn đến chuột rút là gì?",
-    "sentence2": "Điều gì dẫn đến suy thoái kinh tế?",
+    "id": "viqp_dev_hneg_f18249880bf9",
+    "sentence1": "Điều gì dẫn đến suy thoái kinh tế?",
+    "sentence2": "Một trong những lý do dẫn đến chuột rút là gì?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
     "jac_score": 18.75
   },
   {
-    "id": "viqp_dev_hneg_d8f462f3214e",
-    "sentence1": "Cụm từ \"last universal common ancestor\" trong sinh học có tên viết tắt là gì?",
-    "sentence2": "Tổ chức Giáo dục, Khoa học và Văn hóa của Liên Hợp Quốc có tên viết tắt là gì?",
+    "id": "viqp_dev_hneg_aaf8ae13a2a8",
+    "sentence1": "Tổ chức Giáo dục, Khoa học và Văn hóa của Liên Hợp Quốc có tên viết tắt là gì?",
+    "sentence2": "Cụm từ \"last universal common ancestor\" trong sinh học có tên viết tắt là gì?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
@@ -15929,9 +15929,9 @@
     "jac_score": 13.64
   },
   {
-    "id": "viqp_dev_hneg_eb57842e2f72",
-    "sentence1": "Thời trang và quần áo có những màu sắc nào là chủ đạo?",
-    "sentence2": "Thiết bị nào hỗ trợ con người trong việc giặt quần áo?",
+    "id": "viqp_dev_hneg_23ba6a3b3cfc",
+    "sentence1": "Thiết bị nào hỗ trợ con người trong việc giặt quần áo?",
+    "sentence2": "Thời trang và quần áo có những màu sắc nào là chủ đạo?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
@@ -15992,18 +15992,18 @@
     "jac_score": 21.43
   },
   {
-    "id": "viqp_dev_hneg_c9dcef1d1f92",
-    "sentence1": "Trẻ dậy thì sớm quá sẽ để lại hậu quả gì?",
-    "sentence2": "Nếu không phát hiện kịp thời thì tắc tá tràng sẽ gây nên hậu quả gì?",
+    "id": "viqp_dev_hneg_1fa90b98e51c",
+    "sentence1": "Nếu không phát hiện kịp thời thì tắc tá tràng sẽ gây nên hậu quả gì?",
+    "sentence2": "Trẻ dậy thì sớm quá sẽ để lại hậu quả gì?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
     "jac_score": 22.73
   },
   {
-    "id": "viqp_dev_hneg_507d1fcb0f8d",
-    "sentence1": "Lý do ta không nên ăn trái cây khi để bụng đói?",
-    "sentence2": "Lý do nào mà ngay sau khi ăn thực phẩm có tính axit thì không nên đánh răng?",
+    "id": "viqp_dev_hneg_3d552bf1b0c4",
+    "sentence1": "Lý do nào mà ngay sau khi ăn thực phẩm có tính axit thì không nên đánh răng?",
+    "sentence2": "Lý do ta không nên ăn trái cây khi để bụng đói?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
@@ -16037,27 +16037,27 @@
     "jac_score": 17.65
   },
   {
-    "id": "viqp_dev_hneg_85324e98c8e3",
-    "sentence1": "Màu sắc nào ảnh hưởng đến tâm trạng của con người?",
-    "sentence2": "Ước mơ thường tượng trưng bởi màu sắc nào?",
+    "id": "viqp_dev_hneg_ecb453450745",
+    "sentence1": "Ước mơ thường tượng trưng bởi màu sắc nào?",
+    "sentence2": "Màu sắc nào ảnh hưởng đến tâm trạng của con người?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
     "jac_score": 17.65
   },
   {
-    "id": "viqp_dev_hneg_dc9f0e40489d",
-    "sentence1": "Hiệu suất phần mềm có thể dùng các kỹ thuật nào để cải thiện?",
-    "sentence2": "Bệnh viện triển khai kỹ thuật nào?",
+    "id": "viqp_dev_hneg_cb0f481a9f07",
+    "sentence1": "Bệnh viện triển khai kỹ thuật nào?",
+    "sentence2": "Hiệu suất phần mềm có thể dùng các kỹ thuật nào để cải thiện?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
     "jac_score": 16.67
   },
   {
-    "id": "viqp_dev_hneg_d550dc075d01",
-    "sentence1": "Mark đã mô tả như thế nào về 20 năm họ bên nhau?",
-    "sentence2": "Bác sĩ giải thích như thế nào về sự cố?",
+    "id": "viqp_dev_hneg_7c458924e8dd",
+    "sentence1": "Bác sĩ giải thích như thế nào về sự cố?",
+    "sentence2": "Mark đã mô tả như thế nào về 20 năm họ bên nhau?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
@@ -16073,18 +16073,18 @@
     "jac_score": 20.0
   },
   {
-    "id": "viqp_dev_hneg_553352dc4a4d",
-    "sentence1": "Ngoài những trường hợp tử vong do hội chứ Guillain_Barré, hiện đã có bao nhiêu ca bệnh?",
-    "sentence2": "Trường UIT đã có bao nhiêu người đã ra trường với bằng cử nhân?",
+    "id": "viqp_dev_hneg_fa10c32c94eb",
+    "sentence1": "Trường UIT đã có bao nhiêu người đã ra trường với bằng cử nhân?",
+    "sentence2": "Ngoài những trường hợp tử vong do hội chứ Guillain_Barré, hiện đã có bao nhiêu ca bệnh?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
     "jac_score": 20.83
   },
   {
-    "id": "viqp_dev_hneg_a05184fe1915",
-    "sentence1": "Đồng Yen quy đổi ra đồng USD là bao nhiêu?",
-    "sentence2": "Giá trị tiền Việt sẽ là bao nhiêu khi chuyển đổi từ đồng Baht sang?",
+    "id": "viqp_dev_hneg_83bc1c08db47",
+    "sentence1": "Giá trị tiền Việt sẽ là bao nhiêu khi chuyển đổi từ đồng Baht sang?",
+    "sentence2": "Đồng Yen quy đổi ra đồng USD là bao nhiêu?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
@@ -16100,36 +16100,36 @@
     "jac_score": 23.81
   },
   {
-    "id": "viqp_dev_hneg_d734217a0834",
-    "sentence1": "Suy thoái kinh tế là do nguyên nhân gì gây ra?",
-    "sentence2": "Chuột rút nguyên nhân do đâu?",
+    "id": "viqp_dev_hneg_1b58017740c4",
+    "sentence1": "Chuột rút nguyên nhân do đâu?",
+    "sentence2": "Suy thoái kinh tế là do nguyên nhân gì gây ra?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
     "jac_score": 21.43
   },
   {
-    "id": "viqp_dev_hneg_c69aec40e4b1",
-    "sentence1": "Trường UIT đã có bao nhiêu người đã ra trường với bằng cử nhân?",
-    "sentence2": "Bao nhiêu người đã biểu tình ủng hộ cựu tổng thống Bolsonaro?",
+    "id": "viqp_dev_hneg_f303c52f1b4e",
+    "sentence1": "Bao nhiêu người đã biểu tình ủng hộ cựu tổng thống Bolsonaro?",
+    "sentence2": "Trường UIT đã có bao nhiêu người đã ra trường với bằng cử nhân?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
     "jac_score": 20.0
   },
   {
-    "id": "viqp_dev_hneg_e32a3cafbdef",
-    "sentence1": "John T Scopes có phán quyết trong phiên toà năm 1925 là gì?",
-    "sentence2": "Tòa Phá Án Pháp phán quyết điều gì?",
+    "id": "viqp_dev_hneg_72d8ffa66d56",
+    "sentence1": "Tòa Phá Án Pháp phán quyết điều gì?",
+    "sentence2": "John T Scopes có phán quyết trong phiên toà năm 1925 là gì?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
     "jac_score": 16.67
   },
   {
-    "id": "viqp_dev_hneg_2efbb4a66053",
-    "sentence1": "Tại sao cuộc họp bị hủy bỏ trước 2 ngày?",
-    "sentence2": "Tại sao mối quan hệ giữa 2 người kết thúc?",
+    "id": "viqp_dev_hneg_1e02d22b6c90",
+    "sentence1": "Tại sao mối quan hệ giữa 2 người kết thúc?",
+    "sentence2": "Tại sao cuộc họp bị hủy bỏ trước 2 ngày?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
@@ -16154,9 +16154,9 @@
     "jac_score": 15.79
   },
   {
-    "id": "viqp_dev_hneg_a2b4cd2568f7",
-    "sentence1": "Quỹ bảo hiểm y tế thanh toán bao nhiêu tỷ đồng chi phí điều trị cho bệnh nhân?",
-    "sentence2": "Chi phí để Tang Shaolong thực hiện phẫu thuật hiến tuỷ cho con là bao nhiêu?",
+    "id": "viqp_dev_hneg_19d0c97ad569",
+    "sentence1": "Chi phí để Tang Shaolong thực hiện phẫu thuật hiến tuỷ cho con là bao nhiêu?",
+    "sentence2": "Quỹ bảo hiểm y tế thanh toán bao nhiêu tỷ đồng chi phí điều trị cho bệnh nhân?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
@@ -16172,9 +16172,9 @@
     "jac_score": 30.43
   },
   {
-    "id": "viqp_dev_hneg_057d190039e9",
-    "sentence1": "Phòng khám đa khoa Mayo bị đưa ra quyết định xử phạt khi nào?",
-    "sentence2": "UBND TPHCM đã ra quyết định xử phạt như thế nào?",
+    "id": "viqp_dev_hneg_8dde926942c2",
+    "sentence1": "UBND TPHCM đã ra quyết định xử phạt như thế nào?",
+    "sentence2": "Phòng khám đa khoa Mayo bị đưa ra quyết định xử phạt khi nào?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
@@ -16190,9 +16190,9 @@
     "jac_score": 21.74
   },
   {
-    "id": "viqp_dev_hneg_7c3614fb29a9",
-    "sentence1": "Dựa trên kết quả thí nghiệm thì các nhà khoa học đã đưa ra kết luận như thế nào?",
-    "sentence2": "Các nhà khoa học đã phân tích trên bao nhiêu người Anh?",
+    "id": "viqp_dev_hneg_2194ffedc5fb",
+    "sentence1": "Các nhà khoa học đã phân tích trên bao nhiêu người Anh?",
+    "sentence2": "Dựa trên kết quả thí nghiệm thì các nhà khoa học đã đưa ra kết luận như thế nào?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
@@ -16217,9 +16217,9 @@
     "jac_score": 41.18
   },
   {
-    "id": "viqp_dev_hneg_9a8a779933b6",
-    "sentence1": "Các bác sĩ đã làm cách nào để cứu chữa bệnh nhân?",
-    "sentence2": "Bác sĩ đã làm gì để giải quyết tình trạng của bé?",
+    "id": "viqp_dev_hneg_2d571bf3f459",
+    "sentence1": "Bác sĩ đã làm gì để giải quyết tình trạng của bé?",
+    "sentence2": "Các bác sĩ đã làm cách nào để cứu chữa bệnh nhân?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
@@ -16262,9 +16262,9 @@
     "jac_score": 18.52
   },
   {
-    "id": "viqp_dev_hneg_6ad0548e71b4",
-    "sentence1": "Mỗi năm có mấy người chết vì nguyên nhân là ô nhiễm không khí trong nhà?",
-    "sentence2": "Ở những nước nào trên thế giới có mức độ ô nhiễm không khí cao?",
+    "id": "viqp_dev_hneg_df853e3a16d7",
+    "sentence1": "Ở những nước nào trên thế giới có mức độ ô nhiễm không khí cao?",
+    "sentence2": "Mỗi năm có mấy người chết vì nguyên nhân là ô nhiễm không khí trong nhà?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
@@ -16289,27 +16289,27 @@
     "jac_score": 27.78
   },
   {
-    "id": "viqp_dev_hneg_0934d48b7d57",
-    "sentence1": "Tình trạng của bệnh nhi khi nhập viện?",
-    "sentence2": "Tình trạng sức khoẻ của bệnh nhân đầu năm nay ra sao?",
+    "id": "viqp_dev_hneg_a5e128ae6fed",
+    "sentence1": "Tình trạng sức khoẻ của bệnh nhân đầu năm nay ra sao?",
+    "sentence2": "Tình trạng của bệnh nhi khi nhập viện?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
     "jac_score": 25.0
   },
   {
-    "id": "viqp_dev_hneg_e4a0cfadd301",
-    "sentence1": "Triệu chứng của bệnh như thế nào?",
-    "sentence2": "Trong tháng 3 bệnh nhân đã có những triệu chứng gì?",
+    "id": "viqp_dev_hneg_ee55f7913cb3",
+    "sentence1": "Trong tháng 3 bệnh nhân đã có những triệu chứng gì?",
+    "sentence2": "Triệu chứng của bệnh như thế nào?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
     "jac_score": 20.0
   },
   {
-    "id": "viqp_dev_hneg_9ae4955d8094",
-    "sentence1": "Bác sĩ xác định bà bị gì?",
-    "sentence2": "Bà Lynn đã được bác sĩ chỉ định gì?",
+    "id": "viqp_dev_hneg_5ab21e0be0e7",
+    "sentence1": "Bà Lynn đã được bác sĩ chỉ định gì?",
+    "sentence2": "Bác sĩ xác định bà bị gì?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
@@ -16343,9 +16343,9 @@
     "jac_score": 37.5
   },
   {
-    "id": "viqp_dev_hneg_2d9eb8d0299e",
-    "sentence1": "Phụ nữ mang thai cần lưu ý điều gì?",
-    "sentence2": "Những bệnh lí cần được điều trị trước khi mang thai?",
+    "id": "viqp_dev_hneg_4399b31c6e1b",
+    "sentence1": "Những bệnh lí cần được điều trị trước khi mang thai?",
+    "sentence2": "Phụ nữ mang thai cần lưu ý điều gì?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
@@ -16370,9 +16370,9 @@
     "jac_score": 19.05
   },
   {
-    "id": "viqp_dev_hneg_c30df0297991",
-    "sentence1": "Đơn vị nào đã tiếp nhận bệnh nhân ngay sau khi bệnh nhân được chuyển đến Bệnh viện Nguyễn Tri Phương?",
-    "sentence2": "Bệnh viện tiếp nhận bao nhiêu túi máu?",
+    "id": "viqp_dev_hneg_2e8f1559dd29",
+    "sentence1": "Bệnh viện tiếp nhận bao nhiêu túi máu?",
+    "sentence2": "Đơn vị nào đã tiếp nhận bệnh nhân ngay sau khi bệnh nhân được chuyển đến Bệnh viện Nguyễn Tri Phương?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
@@ -16388,18 +16388,18 @@
     "jac_score": 17.65
   },
   {
-    "id": "viqp_dev_hneg_ba332e590413",
-    "sentence1": "Yếu tố nào ảnh hưởng đến sự phát triển của cây?",
-    "sentence2": "Nguồn gốc phát triển của mỗi miếng vá?",
+    "id": "viqp_dev_hneg_45b801894ab9",
+    "sentence1": "Nguồn gốc phát triển của mỗi miếng vá?",
+    "sentence2": "Yếu tố nào ảnh hưởng đến sự phát triển của cây?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
     "jac_score": 18.75
   },
   {
-    "id": "viqp_dev_hneg_971f52612c69",
-    "sentence1": "Cao rắn hổ có tác dụng gì?",
-    "sentence2": "Loại kính hiển vi được trang bị có tác dụng như thế nào?",
+    "id": "viqp_dev_hneg_e83761d06cec",
+    "sentence1": "Loại kính hiển vi được trang bị có tác dụng như thế nào?",
+    "sentence2": "Cao rắn hổ có tác dụng gì?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
@@ -16415,9 +16415,9 @@
     "jac_score": 26.67
   },
   {
-    "id": "viqp_dev_hneg_eeb3e2976823",
-    "sentence1": "Thời gian mà Bác Hồ sinh ra là vào thời gian nào?",
-    "sentence2": "Khoảng thời gian bị bóng đè cơ thể sẽ ra sao?",
+    "id": "viqp_dev_hneg_3c99e40e6ec9",
+    "sentence1": "Khoảng thời gian bị bóng đè cơ thể sẽ ra sao?",
+    "sentence2": "Thời gian mà Bác Hồ sinh ra là vào thời gian nào?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
@@ -16433,18 +16433,18 @@
     "jac_score": 25.0
   },
   {
-    "id": "viqp_dev_hneg_d507a41df37a",
-    "sentence1": "Nơi nào ở Pháp có tên gọi là \"Pays Basque\"?",
-    "sentence2": "Tên gọi nào là tên gọi đầy đủ của đơn vị Hz?",
+    "id": "viqp_dev_hneg_a76ff8606a39",
+    "sentence1": "Tên gọi nào là tên gọi đầy đủ của đơn vị Hz?",
+    "sentence2": "Nơi nào ở Pháp có tên gọi là \"Pays Basque\"?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
     "jac_score": 25.0
   },
   {
-    "id": "viqp_dev_hneg_124b0d62235a",
-    "sentence1": "Những thứ mà bệnh nhân được chuẩn đoán?",
-    "sentence2": "Chuẩn đoán ban đầu của bác sĩ là gì?",
+    "id": "viqp_dev_hneg_fb821b60217e",
+    "sentence1": "Chuẩn đoán ban đầu của bác sĩ là gì?",
+    "sentence2": "Những thứ mà bệnh nhân được chuẩn đoán?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
@@ -16487,9 +16487,9 @@
     "jac_score": 33.33
   },
   {
-    "id": "viqp_dev_hneg_7f00e1147f04",
-    "sentence1": "Việc khảo sát giúp đỡ các cơ sở y tế như thế nào?",
-    "sentence2": "Các bệnh viện đã nhận được đề nghị gì từ Sở Y tế?",
+    "id": "viqp_dev_hneg_24b99b8c1368",
+    "sentence1": "Các bệnh viện đã nhận được đề nghị gì từ Sở Y tế?",
+    "sentence2": "Việc khảo sát giúp đỡ các cơ sở y tế như thế nào?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
@@ -16514,9 +16514,9 @@
     "jac_score": 18.18
   },
   {
-    "id": "viqp_dev_hneg_4c6689431ac2",
-    "sentence1": "Cúp Championship có tên gọi khác bằng thuật ngữ là gì?",
-    "sentence2": "Tên gọi khác của thuật ngữ \"dân xì phố\" là gì?",
+    "id": "viqp_dev_hneg_bb61652e02ba",
+    "sentence1": "Tên gọi khác của thuật ngữ \"dân xì phố\" là gì?",
+    "sentence2": "Cúp Championship có tên gọi khác bằng thuật ngữ là gì?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
@@ -16541,27 +16541,27 @@
     "jac_score": 46.67
   },
   {
-    "id": "viqp_dev_hneg_e64ed433af82",
-    "sentence1": "Điều may mắn với bệnh nhân là gì?",
-    "sentence2": "Số lượng lá của cỏ để được xem như cỏ may mắn là bao nhiêu?",
+    "id": "viqp_dev_hneg_f7088c27878e",
+    "sentence1": "Số lượng lá của cỏ để được xem như cỏ may mắn là bao nhiêu?",
+    "sentence2": "Điều may mắn với bệnh nhân là gì?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
     "jac_score": 15.79
   },
   {
-    "id": "viqp_dev_hneg_2b2d93a706bf",
-    "sentence1": "Phụ nữ mang thai cần lưu ý gì?",
-    "sentence2": "Những bệnh lí cần được điều trị trước khi mang thai?",
+    "id": "viqp_dev_hneg_c8b30a3adc3c",
+    "sentence1": "Những bệnh lí cần được điều trị trước khi mang thai?",
+    "sentence2": "Phụ nữ mang thai cần lưu ý gì?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
     "jac_score": 18.75
   },
   {
-    "id": "viqp_dev_hneg_db10efaa0748",
-    "sentence1": "Tỷ lệ thụ tinh nhân tạo thành công giảm đáng kể ở những đối tượng nào?",
-    "sentence2": "Đối tượng nào có nguy cơ mắc bướu tinh hoàn cao?",
+    "id": "viqp_dev_hneg_f9e1f4cfb23c",
+    "sentence1": "Đối tượng nào có nguy cơ mắc bướu tinh hoàn cao?",
+    "sentence2": "Tỷ lệ thụ tinh nhân tạo thành công giảm đáng kể ở những đối tượng nào?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
@@ -16622,36 +16622,36 @@
     "jac_score": 15.79
   },
   {
-    "id": "viqp_dev_hneg_5876c3a55374",
-    "sentence1": "Bác sĩ đã làm gì nhằm bảo toàn thai nhi trong tử cung?",
-    "sentence2": "Bác sĩ đã làm gì để giải quyết tình trạng của bé?",
+    "id": "viqp_dev_hneg_639ad19161d2",
+    "sentence1": "Bác sĩ đã làm gì để giải quyết tình trạng của bé?",
+    "sentence2": "Bác sĩ đã làm gì nhằm bảo toàn thai nhi trong tử cung?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
     "jac_score": 25.0
   },
   {
-    "id": "viqp_dev_hneg_88eb18171fe9",
-    "sentence1": "Bệnh nhân bao nhiêu tuổi?",
-    "sentence2": "Bệnh nhân được xác định bị bệnh gì?",
+    "id": "viqp_dev_hneg_0d1b3559f0f9",
+    "sentence1": "Bệnh nhân được xác định bị bệnh gì?",
+    "sentence2": "Bệnh nhân bao nhiêu tuổi?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
     "jac_score": 20.0
   },
   {
-    "id": "viqp_dev_hneg_cb424bbafe91",
-    "sentence1": "Loài hoa nào nhỏ nhất trên thế giới?",
-    "sentence2": "Báo nào có lượng độc giả cao nhất trên thế giới?",
+    "id": "viqp_dev_hneg_ad11b8895252",
+    "sentence1": "Báo nào có lượng độc giả cao nhất trên thế giới?",
+    "sentence2": "Loài hoa nào nhỏ nhất trên thế giới?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
     "jac_score": 35.71
   },
   {
-    "id": "viqp_dev_hneg_f71f8f2de9cd",
-    "sentence1": "Hội chứng mà bác sĩ chuẩn đoán cho bé là gì?",
-    "sentence2": "Để cấp cứu cho bé Duy thì đã có mấy y bác sĩ tham gia?",
+    "id": "viqp_dev_hneg_134734049282",
+    "sentence1": "Để cấp cứu cho bé Duy thì đã có mấy y bác sĩ tham gia?",
+    "sentence2": "Hội chứng mà bác sĩ chuẩn đoán cho bé là gì?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
@@ -16685,18 +16685,18 @@
     "jac_score": 16.67
   },
   {
-    "id": "viqp_dev_hneg_99494a203da8",
-    "sentence1": "Số lượng người Việt biết tiếng Nhật chiếm bao nhiêu phần trăm?",
-    "sentence2": "Người ta hay nhầm lẫn tiếng Nhật với tiếng nào?",
+    "id": "viqp_dev_hneg_64151a295e52",
+    "sentence1": "Người ta hay nhầm lẫn tiếng Nhật với tiếng nào?",
+    "sentence2": "Số lượng người Việt biết tiếng Nhật chiếm bao nhiêu phần trăm?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
     "jac_score": 16.67
   },
   {
-    "id": "viqp_dev_hneg_5b586cb9784d",
-    "sentence1": "Giữa tháng 6 bà xuất hiện những tình trạng gì?",
-    "sentence2": "Sau khi dùng thuốc cam được bảy ngày thì bé xuất hiện tình trạng gì?",
+    "id": "viqp_dev_hneg_203bfa69ed55",
+    "sentence1": "Sau khi dùng thuốc cam được bảy ngày thì bé xuất hiện tình trạng gì?",
+    "sentence2": "Giữa tháng 6 bà xuất hiện những tình trạng gì?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
@@ -16721,9 +16721,9 @@
     "jac_score": 25.0
   },
   {
-    "id": "viqp_dev_hneg_fe1d24ff2d44",
-    "sentence1": "Sân bóng đá lớn nhất thế giới có diện tích bao nhiêu?",
-    "sentence2": "Trên thế giới có 7 kỳ quan nào?",
+    "id": "viqp_dev_hneg_51107e3e69b7",
+    "sentence1": "Trên thế giới có 7 kỳ quan nào?",
+    "sentence2": "Sân bóng đá lớn nhất thế giới có diện tích bao nhiêu?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
@@ -16739,9 +16739,9 @@
     "jac_score": 33.33
   },
   {
-    "id": "viqp_dev_hneg_fd662788c52b",
-    "sentence1": "Những người làm việc theo ca dễ mắc bệnh gì hơn người bình thường?",
-    "sentence2": "Tốc độ chạy của một người bình thường có thể đạt đến là bao nhiêu?",
+    "id": "viqp_dev_hneg_16b5983ab59a",
+    "sentence1": "Tốc độ chạy của một người bình thường có thể đạt đến là bao nhiêu?",
+    "sentence2": "Những người làm việc theo ca dễ mắc bệnh gì hơn người bình thường?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
@@ -16775,18 +16775,18 @@
     "jac_score": 25.0
   },
   {
-    "id": "viqp_dev_hneg_f1a98c764565",
-    "sentence1": "Nguyên nhân nào khiến con người nhiễm vi khuẩn ăn thịt người?",
-    "sentence2": "Bác sĩ Nam nói những nguyên nhân nào khiến cho con người giảm tuổi tác và bị bệnh hiểm nghèo?",
+    "id": "viqp_dev_hneg_a3ee70ade9e8",
+    "sentence1": "Bác sĩ Nam nói những nguyên nhân nào khiến cho con người giảm tuổi tác và bị bệnh hiểm nghèo?",
+    "sentence2": "Nguyên nhân nào khiến con người nhiễm vi khuẩn ăn thịt người?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
     "jac_score": 24.0
   },
   {
-    "id": "viqp_dev_hneg_43fc32cded78",
-    "sentence1": "Henry Butler là người như thế nào?",
-    "sentence2": "Người ta nghiên cứu chuột như thế nào?",
+    "id": "viqp_dev_hneg_3fba9c356f77",
+    "sentence1": "Người ta nghiên cứu chuột như thế nào?",
+    "sentence2": "Henry Butler là người như thế nào?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
@@ -16811,18 +16811,18 @@
     "jac_score": 21.05
   },
   {
-    "id": "viqp_dev_hneg_09a3be0e26a8",
-    "sentence1": "Bệnh nhân tới bệnh viện khám vì điều gì?",
-    "sentence2": "Bệnh nhân bao nhiêu tuổi?",
+    "id": "viqp_dev_hneg_7c02e754f553",
+    "sentence1": "Bệnh nhân bao nhiêu tuổi?",
+    "sentence2": "Bệnh nhân tới bệnh viện khám vì điều gì?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
     "jac_score": 18.18
   },
   {
-    "id": "viqp_dev_hneg_135d417cf6d4",
-    "sentence1": "Số điện thoại của mẹ bạn là bao nhiêu?",
-    "sentence2": "Mẹ của bạn và bạn có cân nặng là bao nhiêu kg?",
+    "id": "viqp_dev_hneg_760b2fa00e6d",
+    "sentence1": "Mẹ của bạn và bạn có cân nặng là bao nhiêu kg?",
+    "sentence2": "Số điện thoại của mẹ bạn là bao nhiêu?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
@@ -16838,18 +16838,18 @@
     "jac_score": 16.67
   },
   {
-    "id": "viqp_dev_hneg_e9c6c0459e5a",
-    "sentence1": "Ai là người thường sử dụng mỹ phẩm không rõ nguồn gốc?",
-    "sentence2": "Để thể hiện văn phông của một con người cương trực thì thường sử dụng loại từ nào?",
+    "id": "viqp_dev_hneg_28f61b4458fd",
+    "sentence1": "Để thể hiện văn phông của một con người cương trực thì thường sử dụng loại từ nào?",
+    "sentence2": "Ai là người thường sử dụng mỹ phẩm không rõ nguồn gốc?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
     "jac_score": 15.38
   },
   {
-    "id": "viqp_dev_hneg_b11b92e465a2",
-    "sentence1": "Bao nhiêu phần trăm con người Việt Nam bị đái tháo đường là bao nhiêu?",
-    "sentence2": "Bao nhiêu phần trăm người Việt biết tiếng Nhật?",
+    "id": "viqp_dev_hneg_1e9054505a16",
+    "sentence1": "Bao nhiêu phần trăm người Việt biết tiếng Nhật?",
+    "sentence2": "Bao nhiêu phần trăm con người Việt Nam bị đái tháo đường là bao nhiêu?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
@@ -16865,18 +16865,18 @@
     "jac_score": 13.64
   },
   {
-    "id": "viqp_dev_hneg_ce5df6e8af78",
-    "sentence1": "Loại sách nào được đọc nhiều nhất trên toàn thế giới?",
-    "sentence2": "1 cuốn sách có thể được đọc trong 1 tuần cần tốc độ đọc trung bình là bao nhiêu?",
+    "id": "viqp_dev_hneg_555803e722a0",
+    "sentence1": "1 cuốn sách có thể được đọc trong 1 tuần cần tốc độ đọc trung bình là bao nhiêu?",
+    "sentence2": "Loại sách nào được đọc nhiều nhất trên toàn thế giới?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
     "jac_score": 12.0
   },
   {
-    "id": "viqp_dev_hneg_bb0a6cbf1ce0",
-    "sentence1": "ICER cho rằng giá của Zolgensma như thế nào?",
-    "sentence2": "Giá của một liệu pháp của Novartis là bao nhiêu?",
+    "id": "viqp_dev_hneg_f282b1e71859",
+    "sentence1": "Giá của một liệu pháp của Novartis là bao nhiêu?",
+    "sentence2": "ICER cho rằng giá của Zolgensma như thế nào?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
@@ -16892,18 +16892,18 @@
     "jac_score": 13.79
   },
   {
-    "id": "viqp_dev_hneg_5196ff8acb46",
-    "sentence1": "Vì sao các bệnh viện phải tăng cường giám sát cán bộ nhân viên?",
-    "sentence2": "Những người sếp cần phải làm gì đối với những nhân viên hay làm việc tăng ca?",
+    "id": "viqp_dev_hneg_2574aa411c4e",
+    "sentence1": "Những người sếp cần phải làm gì đối với những nhân viên hay làm việc tăng ca?",
+    "sentence2": "Vì sao các bệnh viện phải tăng cường giám sát cán bộ nhân viên?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
     "jac_score": 16.0
   },
   {
-    "id": "viqp_dev_hneg_0bf5920bb5b5",
-    "sentence1": "Việt Nam có tỷ lệ bệnh nhân đái tháo đường là bao nhiêu?",
-    "sentence2": "Việt Nam có tỉnh nào là nơi có nhiều địa danh du lịch nổi tiếng nhất?",
+    "id": "viqp_dev_hneg_1be3a2606841",
+    "sentence1": "Việt Nam có tỉnh nào là nơi có nhiều địa danh du lịch nổi tiếng nhất?",
+    "sentence2": "Việt Nam có tỷ lệ bệnh nhân đái tháo đường là bao nhiêu?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
@@ -16928,18 +16928,18 @@
     "jac_score": 15.38
   },
   {
-    "id": "viqp_dev_hneg_73a8836e090c",
-    "sentence1": "Những thông tin về men gan là gì?",
-    "sentence2": "Biểu tượng của trường Đại học Công nghệ thông tin là gì?",
+    "id": "viqp_dev_hneg_48e8e17cfbf1",
+    "sentence1": "Biểu tượng của trường Đại học Công nghệ thông tin là gì?",
+    "sentence2": "Những thông tin về men gan là gì?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
     "jac_score": 25.0
   },
   {
-    "id": "viqp_dev_hneg_230314cbfec5",
-    "sentence1": "Sản phụ nhập viện ngày nào?",
-    "sentence2": "Sản phụ đã mang bầu lần thứ mấy?",
+    "id": "viqp_dev_hneg_89d8460dbc23",
+    "sentence1": "Sản phụ đã mang bầu lần thứ mấy?",
+    "sentence2": "Sản phụ nhập viện ngày nào?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
@@ -16955,36 +16955,36 @@
     "jac_score": 35.71
   },
   {
-    "id": "viqp_dev_hneg_d965658e08cc",
-    "sentence1": "Quỹ bảo hiểm y tế thanh toán bao nhiêu tỷ đồng chi phí điều trị cho bệnh nhân?",
-    "sentence2": "Sau khi hội chẩn các bác sĩ đã thực hiện cách nào để chữa trị cho bệnh nhân?",
+    "id": "viqp_dev_hneg_dea9561c7d8b",
+    "sentence1": "Sau khi hội chẩn các bác sĩ đã thực hiện cách nào để chữa trị cho bệnh nhân?",
+    "sentence2": "Quỹ bảo hiểm y tế thanh toán bao nhiêu tỷ đồng chi phí điều trị cho bệnh nhân?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
     "jac_score": 12.5
   },
   {
-    "id": "viqp_dev_hneg_aba8252c4f2d",
-    "sentence1": "Mẹ của bạn và bạn có cân nặng là bao nhiêu kg?",
-    "sentence2": "Cân nặng của con của Tracey khi chào đời là bao nhiêu kg?",
+    "id": "viqp_dev_hneg_fbc6384cb0e1",
+    "sentence1": "Cân nặng của con của Tracey khi chào đời là bao nhiêu kg?",
+    "sentence2": "Mẹ của bạn và bạn có cân nặng là bao nhiêu kg?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
     "jac_score": 43.75
   },
   {
-    "id": "viqp_dev_hneg_be1c9f401177",
-    "sentence1": "Số điện thoại của bộ y tế là bao nhiêu?",
-    "sentence2": "AI trong y tế có vai trò gì?",
+    "id": "viqp_dev_hneg_04e18260265a",
+    "sentence1": "AI trong y tế có vai trò gì?",
+    "sentence2": "Số điện thoại của bộ y tế là bao nhiêu?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
     "jac_score": 12.5
   },
   {
-    "id": "viqp_dev_hneg_95817b67bf97",
-    "sentence1": "Bánh xe màu có những màu nào?",
-    "sentence2": "Có những màu sáng nào trong một bảng màu?",
+    "id": "viqp_dev_hneg_4620edee666d",
+    "sentence1": "Có những màu sáng nào trong một bảng màu?",
+    "sentence2": "Bánh xe màu có những màu nào?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
@@ -17018,27 +17018,27 @@
     "jac_score": 26.09
   },
   {
-    "id": "viqp_dev_hneg_3dbb0e454a98",
-    "sentence1": "Triệu chứng của chị bị gì?",
-    "sentence2": "Cháu bé bị gì?",
+    "id": "viqp_dev_hneg_cadea1543375",
+    "sentence1": "Cháu bé bị gì?",
+    "sentence2": "Triệu chứng của chị bị gì?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
     "jac_score": 25.0
   },
   {
-    "id": "viqp_dev_hneg_761762ebabee",
-    "sentence1": "Trinitrotoluene gọi tắt như thế nào?",
-    "sentence2": "ISO 17025 là tiêu chuẩn như thế nào?",
+    "id": "viqp_dev_hneg_71fd36976b06",
+    "sentence1": "ISO 17025 là tiêu chuẩn như thế nào?",
+    "sentence2": "Trinitrotoluene gọi tắt như thế nào?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
     "jac_score": 27.27
   },
   {
-    "id": "viqp_dev_hneg_31e09265ec81",
-    "sentence1": "Tuổi đời của một chú chó là bao nhiêu?",
-    "sentence2": "Giá của một liệu pháp của Novartis là bao nhiêu?",
+    "id": "viqp_dev_hneg_ea6377f3a4d6",
+    "sentence1": "Giá của một liệu pháp của Novartis là bao nhiêu?",
+    "sentence2": "Tuổi đời của một chú chó là bao nhiêu?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
@@ -17081,9 +17081,9 @@
     "jac_score": 18.75
   },
   {
-    "id": "viqp_dev_hneg_37a820e51d78",
-    "sentence1": "Thử độ căng của nệm bằng cách nào?",
-    "sentence2": "Bằng cách nào tạo ra sự hiện diện của các đám mây trên bầu trời?",
+    "id": "viqp_dev_hneg_ac15a4a01d85",
+    "sentence1": "Bằng cách nào tạo ra sự hiện diện của các đám mây trên bầu trời?",
+    "sentence2": "Thử độ căng của nệm bằng cách nào?",
     "label": 0,
     "type": "viqp__hard_neg",
     "source": "ViQP",
@@ -18546,5 +18546,437 @@
     "type": "vianli__equiv",
     "source": "ViANLI",
     "jac_score": 52.17
+  },
+  {
+    "id": "ai_dneg_dev_e05d98905c_pos",
+    "sentence1": "Tất cả bác sĩ trong khoa cấp cứu đều làm việc hết sức khẩn trương đêm qua.",
+    "sentence2": "Không bác sĩ nào trong khoa cấp cứu không làm việc hết sức khẩn trương đêm qua.",
+    "label": 1,
+    "type": "ai__double_neg_pos",
+    "source": "AI_DoubleNeg",
+    "jac_score": 73.68
+  },
+  {
+    "id": "ai_dneg_dev_56f493b85b_neg",
+    "sentence1": "Khi bước vào mùa tuyển dụng sinh viên mới ra trường, các công ty công nghệ hoàn toàn không tạo cơ hội cho ứng viên chưa có nhiều kinh nghiệm.",
+    "sentence2": "Khi bước vào mùa tuyển dụng sinh viên mới ra trường, nhiều công ty công nghệ không phải không sẵn sàng tạo cơ hội cho ứng viên ít kinh nghiệm nếu họ có tư duy giải quyết vấn đề tốt.",
+    "label": 0,
+    "type": "ai__double_neg_neg",
+    "source": "AI_DoubleNeg",
+    "jac_score": 58.54
+  },
+  {
+    "id": "ai_dneg_dev_8a553b4905_pos",
+    "sentence1": "Tất cả các công trình chung cư cao tầng xây dựng mới trong nội đô đều bắt buộc phải có hệ thống lối thoát hiểm riêng biệt.",
+    "sentence2": "Không công trình chung cư cao tầng xây dựng mới nào trong nội đô mà không có hệ thống lối thoát hiểm riêng biệt.",
+    "label": 1,
+    "type": "ai__double_neg_pos",
+    "source": "AI_DoubleNeg",
+    "jac_score": 66.67
+  },
+  {
+    "id": "ai_dneg_dev_86612e786b_neg",
+    "sentence1": "Không phòng nghỉ nào tại khu du lịch sinh thái không hướng mặt ra phía biển.",
+    "sentence2": "Không phòng nghỉ nào tại khu du lịch sinh thái hướng mặt ra phía biển.",
+    "label": 0,
+    "type": "ai__double_neg_neg",
+    "source": "AI_DoubleNeg",
+    "jac_score": 100.0
+  },
+  {
+    "id": "ai_dneg_dev_276c34e916_pos",
+    "sentence1": "Huấn luyện viên chưa bao giờ không dành mười phút khởi động kỹ cho toàn đội trước buổi tập.",
+    "sentence2": "Huấn luyện viên luôn dành mười phút khởi động kỹ cho toàn đội trước buổi tập.",
+    "label": 1,
+    "type": "ai__double_neg_pos",
+    "source": "AI_DoubleNeg",
+    "jac_score": 75.0
+  },
+  {
+    "id": "ai_dneg_dev_fefebbb8e1_pos",
+    "sentence1": "Đối với một nhóm phát triển phần mềm đang chuẩn bị phát hành phiên bản lớn cho hàng triệu người dùng, mọi lập trình viên trong đội đều hiểu rõ tầm quan trọng của bước kiểm thử tự động.",
+    "sentence2": "Đối với một nhóm phát triển phần mềm đang chuẩn bị phát hành phiên bản lớn cho hàng triệu người dùng, chẳng lập trình viên nào trong đội lại không hiểu rõ tầm quan trọng của bước kiểm thử tự động.",
+    "label": 1,
+    "type": "ai__double_neg_pos",
+    "source": "AI_DoubleNeg",
+    "jac_score": 85.71
+  },
+  {
+    "id": "ai_dneg_dev_63ca57ca8e_pos",
+    "sentence1": "Ý tưởng kết hợp du lịch sinh thái với trải nghiệm làng nghề truyền thống không phải là không có sức hút với khách quốc tế.",
+    "sentence2": "Ý tưởng kết hợp du lịch sinh thái với trải nghiệm làng nghề truyền thống thực sự có sức hút lớn với khách quốc tế.",
+    "label": 1,
+    "type": "ai__double_neg_pos",
+    "source": "AI_DoubleNeg",
+    "jac_score": 77.78
+  },
+  {
+    "id": "ai_dneg_dev_cd79aa4a14_neg",
+    "sentence1": "Khi xây dựng hệ thống thanh toán trực tuyến, kỹ sư phần mềm không thể không ưu tiên lớp bảo mật dữ liệu khách hàng.",
+    "sentence2": "Khi xây dựng hệ thống thanh toán trực tuyến, kỹ sư phần mềm không ưu tiên lớp bảo mật dữ liệu khách hàng.",
+    "label": 0,
+    "type": "ai__double_neg_neg",
+    "source": "AI_DoubleNeg",
+    "jac_score": 95.83
+  },
+  {
+    "id": "ai_dneg_dev_4afaab0f7f_neg",
+    "sentence1": "Chưa một dịp Tết Nguyên đán nào cận kề mà các bến xe liên tỉnh lớn ở Hà Nội và Thành phố Hồ Chí Minh phải tăng cường thêm chuyến xe khách cho người dân về quê.",
+    "sentence2": "Chưa một dịp Tết Nguyên đán nào cận kề mà các bến xe liên tỉnh lớn ở Hà Nội và Thành phố Hồ Chí Minh không phải tăng cường thêm hàng trăm chuyến xe khách để đáp ứng nhu cầu về quê của người dân.",
+    "label": 0,
+    "type": "ai__double_neg_neg",
+    "source": "AI_DoubleNeg",
+    "jac_score": 77.78
+  },
+  {
+    "id": "ai_dneg_dev_5a0b09679c_neg",
+    "sentence1": "Các bệnh viện tuyến trung ương đã dừng đầu tư thiết bị xét nghiệm tự động rút ngắn thời gian trả kết quả cho người bệnh.",
+    "sentence2": "Các bệnh viện tuyến trung ương không ngừng đầu tư thêm thiết bị xét nghiệm tự động để rút ngắn thời gian trả kết quả cho người bệnh.",
+    "label": 0,
+    "type": "ai__double_neg_neg",
+    "source": "AI_DoubleNeg",
+    "jac_score": 79.31
+  },
+  {
+    "id": "ai_dneg_dev_d1033cdb58_pos",
+    "sentence1": "Bác sĩ luôn giải thích cặn kẽ đơn thuốc cho từng bệnh nhân trước khi ra về.",
+    "sentence2": "Bác sĩ chưa bao giờ không giải thích cặn kẽ đơn thuốc cho bệnh nhân trước khi ra về.",
+    "label": 1,
+    "type": "ai__double_neg_pos",
+    "source": "AI_DoubleNeg",
+    "jac_score": 71.43
+  },
+  {
+    "id": "ai_dneg_dev_56f493b85b_pos",
+    "sentence1": "Khi bước vào mùa tuyển dụng sinh viên mới ra trường, nhiều công ty công nghệ không phải không sẵn sàng tạo cơ hội cho ứng viên ít kinh nghiệm nếu họ có tư duy giải quyết vấn đề tốt.",
+    "sentence2": "Khi bước vào mùa tuyển dụng sinh viên mới ra trường, nhiều công ty công nghệ vẫn sẵn sàng tạo cơ hội cho ứng viên chưa có nhiều kinh nghiệm nếu họ thể hiện tư duy giải quyết vấn đề tốt.",
+    "label": 1,
+    "type": "ai__double_neg_pos",
+    "source": "AI_DoubleNeg",
+    "jac_score": 82.93
+  },
+  {
+    "id": "ai_dneg_dev_a39d525ef7_pos",
+    "sentence1": "Học trực tuyến qua nền tảng số vẫn có những ưu điểm đáng kể đối với sinh viên ở xa trung tâm thành phố.",
+    "sentence2": "Học trực tuyến qua nền tảng số không phải không có những ưu điểm đáng kể đối với sinh viên ở xa trung tâm thành phố.",
+    "label": 1,
+    "type": "ai__double_neg_pos",
+    "source": "AI_DoubleNeg",
+    "jac_score": 88.46
+  },
+  {
+    "id": "ai_dneg_dev_86612e786b_pos",
+    "sentence1": "Tất cả các phòng nghỉ tại khu du lịch sinh thái đều hướng mặt ra phía biển.",
+    "sentence2": "Không phòng nghỉ nào tại khu du lịch sinh thái không hướng mặt ra phía biển.",
+    "label": 1,
+    "type": "ai__double_neg_pos",
+    "source": "AI_DoubleNeg",
+    "jac_score": 68.42
+  },
+  {
+    "id": "ai_dneg_dev_ef7eb666a1_pos",
+    "sentence1": "Chẳng thí sinh nào tham gia vòng chung kết cuộc thi lập trình mà không thể hiện sự tự tin khi trả lời câu hỏi giám khảo.",
+    "sentence2": "Mọi thí sinh tham gia vòng chung kết cuộc thi lập trình đều thể hiện sự tự tin khi trả lời câu hỏi từ ban giám khảo.",
+    "label": 1,
+    "type": "ai__double_neg_pos",
+    "source": "AI_DoubleNeg",
+    "jac_score": 74.19
+  },
+  {
+    "id": "ai_dneg_dev_3712bab636_pos",
+    "sentence1": "Trong kỳ thi đánh giá năng lực học sinh trung học phổ thông vừa kết thúc tuần trước, không cán bộ coi thi nào tại điểm trường không hoàn thành đúng quy chế làm việc.",
+    "sentence2": "Trong kỳ thi đánh giá năng lực học sinh trung học phổ thông vừa kết thúc tuần trước, tất cả cán bộ coi thi tại điểm trường đều hoàn thành đúng quy chế mà không để xảy ra sự cố nào.",
+    "label": 1,
+    "type": "ai__double_neg_pos",
+    "source": "AI_DoubleNeg",
+    "jac_score": 73.17
+  },
+  {
+    "id": "ai_dneg_dev_140bc01615_neg",
+    "sentence1": "Chị ấy chưa từng từ chối hỗ trợ các đồng nghiệp mới vào phòng.",
+    "sentence2": "Chị ấy thường xuyên từ chối hỗ trợ các đồng nghiệp mới vào phòng.",
+    "label": 0,
+    "type": "ai__double_neg_neg",
+    "source": "AI_DoubleNeg",
+    "jac_score": 75.0
+  },
+  {
+    "id": "ai_dneg_dev_a39d525ef7_neg",
+    "sentence1": "Học trực tuyến qua nền tảng số không phải không có những ưu điểm đáng kể đối với sinh viên ở xa trung tâm thành phố.",
+    "sentence2": "Học trực tuyến qua nền tảng số không có ưu điểm nào đối với sinh viên ở xa trung tâm thành phố.",
+    "label": 0,
+    "type": "ai__double_neg_neg",
+    "source": "AI_DoubleNeg",
+    "jac_score": 80.77
+  },
+  {
+    "id": "ai_dneg_dev_e05d98905c_neg",
+    "sentence1": "Không bác sĩ nào trong khoa cấp cứu không làm việc hết sức khẩn trương đêm qua.",
+    "sentence2": "Không bác sĩ nào trong khoa cấp cứu làm việc khẩn trương đêm qua.",
+    "label": 0,
+    "type": "ai__double_neg_neg",
+    "source": "AI_DoubleNeg",
+    "jac_score": 87.5
+  },
+  {
+    "id": "ai_dneg_dev_127a819007_neg",
+    "sentence1": "Trong suốt năm năm làm việc tại công ty, trưởng phòng nhân sự chưa bao giờ không lắng nghe phản hồi của nhân viên mới sau tháng thử việc.",
+    "sentence2": "Trong suốt năm năm làm việc tại công ty, trưởng phòng nhân sự chưa bao giờ lắng nghe phản hồi của nhân viên mới sau tháng thử việc.",
+    "label": 0,
+    "type": "ai__double_neg_neg",
+    "source": "AI_DoubleNeg",
+    "jac_score": 96.15
+  },
+  {
+    "id": "ai_dneg_dev_3bbdc3b9bd_neg",
+    "sentence1": "Ban quản lý tòa nhà không cần kiểm tra hệ thống báo cháy định kỳ hằng tháng.",
+    "sentence2": "Ban quản lý tòa nhà không thể không kiểm tra hệ thống báo cháy định kỳ hằng tháng.",
+    "label": 0,
+    "type": "ai__double_neg_neg",
+    "source": "AI_DoubleNeg",
+    "jac_score": 88.89
+  },
+  {
+    "id": "ai_dneg_dev_8a553b4905_neg",
+    "sentence1": "Không công trình chung cư cao tầng xây dựng mới nào trong nội đô mà không có hệ thống lối thoát hiểm riêng biệt.",
+    "sentence2": "Không công trình chung cư cao tầng xây dựng mới nào trong nội đô có hệ thống lối thoát hiểm riêng biệt.",
+    "label": 0,
+    "type": "ai__double_neg_neg",
+    "source": "AI_DoubleNeg",
+    "jac_score": 95.65
+  },
+  {
+    "id": "ai_dneg_dev_5a0b09679c_pos",
+    "sentence1": "Các bệnh viện tuyến trung ương không ngừng đầu tư thêm thiết bị xét nghiệm tự động để rút ngắn thời gian trả kết quả cho người bệnh.",
+    "sentence2": "Các bệnh viện tuyến trung ương đang liên tục đầu tư thêm thiết bị xét nghiệm tự động để rút ngắn thời gian trả kết quả cho người bệnh.",
+    "label": 1,
+    "type": "ai__double_neg_pos",
+    "source": "AI_DoubleNeg",
+    "jac_score": 83.33
+  },
+  {
+    "id": "ai_dneg_dev_fefebbb8e1_neg",
+    "sentence1": "Đối với một nhóm phát triển phần mềm đang chuẩn bị phát hành phiên bản lớn cho hàng triệu người dùng, chẳng lập trình viên nào trong đội lại không hiểu rõ tầm quan trọng của bước kiểm thử tự động.",
+    "sentence2": "Đối với một nhóm phát triển phần mềm đang chuẩn bị phát hành phiên bản lớn cho hàng triệu người dùng, chẳng lập trình viên nào trong đội hiểu rõ tầm quan trọng của bước kiểm thử tự động.",
+    "label": 0,
+    "type": "ai__double_neg_neg",
+    "source": "AI_DoubleNeg",
+    "jac_score": 95.0
+  },
+  {
+    "id": "ai_dneg_dev_46a153fb18_pos",
+    "sentence1": "Trong bối cảnh giá năng lượng toàn cầu biến động mạnh suốt hai năm qua, các doanh nghiệp vận tải đường bộ không thể không tối ưu hóa lộ trình giao hàng nhằm cắt giảm chi phí nhiên liệu.",
+    "sentence2": "Trong bối cảnh giá năng lượng toàn cầu biến động mạnh suốt hai năm qua, các doanh nghiệp vận tải đường bộ bắt buộc phải tối ưu hóa lộ trình giao hàng nhằm cắt giảm chi phí nhiên liệu.",
+    "label": 1,
+    "type": "ai__double_neg_pos",
+    "source": "AI_DoubleNeg",
+    "jac_score": 87.8
+  },
+  {
+    "id": "ai_dneg_dev_4afaab0f7f_pos",
+    "sentence1": "Chưa một dịp Tết Nguyên đán nào cận kề mà các bến xe liên tỉnh lớn ở Hà Nội và Thành phố Hồ Chí Minh không phải tăng cường thêm hàng trăm chuyến xe khách để đáp ứng nhu cầu về quê của người dân.",
+    "sentence2": "Mỗi dịp Tết Nguyên đán cận kề, các bến xe liên tỉnh lớn ở Hà Nội và Thành phố Hồ Chí Minh lúc nào cũng phải tăng cường thêm hàng trăm chuyến xe khách để đáp ứng nhu cầu về quê của người dân.",
+    "label": 1,
+    "type": "ai__double_neg_pos",
+    "source": "AI_DoubleNeg",
+    "jac_score": 85.11
+  },
+  {
+    "id": "ai_dneg_dev_2071c2d1e1_neg",
+    "sentence1": "Người lái xe máy không thể không đội mũ bảo hiểm khi ra đường.",
+    "sentence2": "Người lái xe máy không phải đội mũ bảo hiểm khi ra đường.",
+    "label": 0,
+    "type": "ai__double_neg_neg",
+    "source": "AI_DoubleNeg",
+    "jac_score": 85.71
+  },
+  {
+    "id": "ai_dneg_dev_15484e6de8_neg",
+    "sentence1": "Khi nhìn lại quá trình xây dựng thương hiệu cho các sản phẩm thủ công mỹ nghệ truyền thống tại làng lụa, không có mẫu thiết kế mới nào giữ lại họa tiết của văn hóa dân gian.",
+    "sentence2": "Khi nhìn lại quá trình xây dựng thương hiệu cho các sản phẩm thủ công mỹ nghệ truyền thống tại làng lụa, không có mẫu thiết kế mới nào ra mắt thị trường mà không giữ lại họa tiết đặc trưng của văn hóa dân gian.",
+    "label": 0,
+    "type": "ai__double_neg_neg",
+    "source": "AI_DoubleNeg",
+    "jac_score": 84.09
+  },
+  {
+    "id": "ai_dneg_dev_d1033cdb58_neg",
+    "sentence1": "Bác sĩ chưa bao giờ không giải thích cặn kẽ đơn thuốc cho bệnh nhân trước khi ra về.",
+    "sentence2": "Bác sĩ chưa bao giờ giải thích cặn kẽ đơn thuốc cho bệnh nhân trước khi ra về.",
+    "label": 0,
+    "type": "ai__double_neg_neg",
+    "source": "AI_DoubleNeg",
+    "jac_score": 94.74
+  },
+  {
+    "id": "ai_dneg_dev_127a819007_pos",
+    "sentence1": "Trong suốt năm năm làm việc tại công ty, trưởng phòng nhân sự luôn lắng nghe phản hồi của nhân viên mới sau tháng thử việc.",
+    "sentence2": "Trong suốt năm năm làm việc tại công ty, trưởng phòng nhân sự chưa bao giờ không lắng nghe phản hồi của nhân viên mới sau tháng thử việc.",
+    "label": 1,
+    "type": "ai__double_neg_pos",
+    "source": "AI_DoubleNeg",
+    "jac_score": 81.48
+  },
+  {
+    "id": "ai_dneg_dev_63ca57ca8e_neg",
+    "sentence1": "Ý tưởng kết hợp du lịch sinh thái với trải nghiệm làng nghề truyền thống hoàn toàn không có sức hút với khách quốc tế.",
+    "sentence2": "Ý tưởng kết hợp du lịch sinh thái với trải nghiệm làng nghề truyền thống không phải là không có sức hút với khách quốc tế.",
+    "label": 0,
+    "type": "ai__double_neg_neg",
+    "source": "AI_DoubleNeg",
+    "jac_score": 84.62
+  },
+  {
+    "id": "ai_dneg_dev_ef7eb666a1_neg",
+    "sentence1": "Chẳng thí sinh nào tham gia vòng chung kết cuộc thi lập trình thể hiện sự tự tin khi trả lời câu hỏi giám khảo.",
+    "sentence2": "Chẳng thí sinh nào tham gia vòng chung kết cuộc thi lập trình mà không thể hiện sự tự tin khi trả lời câu hỏi giám khảo.",
+    "label": 0,
+    "type": "ai__double_neg_neg",
+    "source": "AI_DoubleNeg",
+    "jac_score": 92.59
+  },
+  {
+    "id": "ai_dneg_dev_15484e6de8_pos",
+    "sentence1": "Khi nhìn lại quá trình xây dựng thương hiệu cho các sản phẩm thủ công mỹ nghệ truyền thống tại làng lụa, không có mẫu thiết kế mới nào ra mắt thị trường mà không giữ lại họa tiết đặc trưng của văn hóa dân gian.",
+    "sentence2": "Khi nhìn lại quá trình xây dựng thương hiệu cho các sản phẩm thủ công mỹ nghệ truyền thống tại làng lụa, mọi mẫu thiết kế mới ra mắt thị trường đều giữ lại họa tiết đặc trưng của văn hóa dân gian.",
+    "label": 1,
+    "type": "ai__double_neg_pos",
+    "source": "AI_DoubleNeg",
+    "jac_score": 86.96
+  },
+  {
+    "id": "ai_dneg_dev_7a4b13ff8b_pos",
+    "sentence1": "Bộ phim tài liệu tối qua nhìn chung cũng khá cuốn hút người xem.",
+    "sentence2": "Bộ phim tài liệu tối qua không phải là không cuốn hút người xem.",
+    "label": 1,
+    "type": "ai__double_neg_pos",
+    "source": "AI_DoubleNeg",
+    "jac_score": 58.82
+  },
+  {
+    "id": "ai_dneg_dev_d3de79c4ca_pos",
+    "sentence1": "Sau khi xem xong bản báo cáo tổng kết lượng rác thải tái chế tăng gấp ba lần chỉ sau sáu tháng triển khai phân loại tại nguồn, ban quản lý khu đô thị không khỏi phấn khởi và quyết định nhân rộng mô hình.",
+    "sentence2": "Sau khi xem xong bản báo cáo tổng kết lượng rác thải tái chế tăng gấp ba lần chỉ sau sáu tháng triển khai phân loại tại nguồn, ban quản lý khu đô thị cảm thấy phấn khởi và quyết định nhân rộng mô hình.",
+    "label": 1,
+    "type": "ai__double_neg_pos",
+    "source": "AI_DoubleNeg",
+    "jac_score": 91.3
+  },
+  {
+    "id": "ai_dneg_dev_140bc01615_pos",
+    "sentence1": "Chị ấy luôn sẵn sàng nhận lời hỗ trợ các đồng nghiệp mới vào phòng.",
+    "sentence2": "Chị ấy chưa từng từ chối hỗ trợ các đồng nghiệp mới vào phòng.",
+    "label": 1,
+    "type": "ai__double_neg_pos",
+    "source": "AI_DoubleNeg",
+    "jac_score": 52.63
+  },
+  {
+    "id": "ai_dneg_dev_031dec6ac2_pos",
+    "sentence1": "Khi chứng kiến tốc độ hồi phục ấn tượng của lượng khách quốc tế đến các tỉnh miền Trung ngay sau đợt quảng bá du lịch mùa hè, nhiều chuyên gia kinh tế cảm thấy lạc quan về triển vọng ngành dịch vụ.",
+    "sentence2": "Khi chứng kiến tốc độ hồi phục ấn tượng của lượng khách quốc tế đến các tỉnh miền Trung ngay sau đợt quảng bá du lịch mùa hè, nhiều chuyên gia kinh tế không khỏi lạc quan về triển vọng ngành dịch vụ.",
+    "label": 1,
+    "type": "ai__double_neg_pos",
+    "source": "AI_DoubleNeg",
+    "jac_score": 90.91
+  },
+  {
+    "id": "ai_dneg_dev_3712bab636_neg",
+    "sentence1": "Trong kỳ thi đánh giá năng lực học sinh trung học phổ thông vừa kết thúc tuần trước, không cán bộ coi thi nào tại điểm trường hoàn thành đúng quy chế làm việc.",
+    "sentence2": "Trong kỳ thi đánh giá năng lực học sinh trung học phổ thông vừa kết thúc tuần trước, không cán bộ coi thi nào tại điểm trường không hoàn thành đúng quy chế làm việc.",
+    "label": 0,
+    "type": "ai__double_neg_neg",
+    "source": "AI_DoubleNeg",
+    "jac_score": 100.0
+  },
+  {
+    "id": "ai_dneg_dev_3bbdc3b9bd_pos",
+    "sentence1": "Ban quản lý tòa nhà không thể không kiểm tra hệ thống báo cháy định kỳ hằng tháng.",
+    "sentence2": "Ban quản lý tòa nhà phải kiểm tra hệ thống báo cháy định kỳ hằng tháng.",
+    "label": 1,
+    "type": "ai__double_neg_pos",
+    "source": "AI_DoubleNeg",
+    "jac_score": 83.33
+  },
+  {
+    "id": "ai_dneg_dev_d42adda380_pos",
+    "sentence1": "Không có hợp đồng vay mua nhà nào tại ngân hàng thương mại mà không quy định rõ biên độ điều chỉnh lãi suất sau thời gian ưu đãi.",
+    "sentence2": "Mọi hợp đồng vay mua nhà tại ngân hàng thương mại đều quy định rõ biên độ điều chỉnh lãi suất sau thời gian ưu đãi ban đầu.",
+    "label": 1,
+    "type": "ai__double_neg_pos",
+    "source": "AI_DoubleNeg",
+    "jac_score": 75.0
+  },
+  {
+    "id": "ai_dneg_dev_7a4b13ff8b_neg",
+    "sentence1": "Bộ phim tài liệu tối qua không phải là không cuốn hút người xem.",
+    "sentence2": "Bộ phim tài liệu tối qua hoàn toàn không cuốn hút người xem.",
+    "label": 0,
+    "type": "ai__double_neg_neg",
+    "source": "AI_DoubleNeg",
+    "jac_score": 73.33
+  },
+  {
+    "id": "ai_dneg_dev_cd79aa4a14_pos",
+    "sentence1": "Khi xây dựng hệ thống thanh toán trực tuyến, kỹ sư phần mềm bắt buộc phải ưu tiên lớp bảo mật dữ liệu khách hàng.",
+    "sentence2": "Khi xây dựng hệ thống thanh toán trực tuyến, kỹ sư phần mềm không thể không ưu tiên lớp bảo mật dữ liệu khách hàng.",
+    "label": 1,
+    "type": "ai__double_neg_pos",
+    "source": "AI_DoubleNeg",
+    "jac_score": 81.48
+  },
+  {
+    "id": "ai_dneg_dev_46a153fb18_neg",
+    "sentence1": "Trong bối cảnh giá năng lượng toàn cầu biến động mạnh suốt hai năm qua, các doanh nghiệp vận tải đường bộ không cần tối ưu hóa lộ trình giao hàng để giảm chi phí nhiên liệu.",
+    "sentence2": "Trong bối cảnh giá năng lượng toàn cầu biến động mạnh suốt hai năm qua, các doanh nghiệp vận tải đường bộ không thể không tối ưu hóa lộ trình giao hàng nhằm cắt giảm chi phí nhiên liệu.",
+    "label": 0,
+    "type": "ai__double_neg_neg",
+    "source": "AI_DoubleNeg",
+    "jac_score": 87.5
+  },
+  {
+    "id": "ai_dneg_dev_2071c2d1e1_pos",
+    "sentence1": "Người lái xe máy bắt buộc phải đội mũ bảo hiểm khi ra đường.",
+    "sentence2": "Người lái xe máy không thể không đội mũ bảo hiểm khi ra đường.",
+    "label": 1,
+    "type": "ai__double_neg_pos",
+    "source": "AI_DoubleNeg",
+    "jac_score": 68.75
+  },
+  {
+    "id": "ai_dneg_dev_d3de79c4ca_neg",
+    "sentence1": "Sau khi xem bản báo cáo tổng kết lượng rác thải tái chế tăng gấp ba lần sau sáu tháng phân loại tại nguồn, ban quản lý khu đô thị không hề phấn khởi và từ chối nhân rộng mô hình.",
+    "sentence2": "Sau khi xem xong bản báo cáo tổng kết lượng rác thải tái chế tăng gấp ba lần chỉ sau sáu tháng triển khai phân loại tại nguồn, ban quản lý khu đô thị không khỏi phấn khởi và quyết định nhân rộng mô hình.",
+    "label": 0,
+    "type": "ai__double_neg_neg",
+    "source": "AI_DoubleNeg",
+    "jac_score": 78.72
+  },
+  {
+    "id": "ai_dneg_dev_276c34e916_neg",
+    "sentence1": "Huấn luyện viên chưa bao giờ dành mười phút khởi động cho toàn đội trước buổi tập.",
+    "sentence2": "Huấn luyện viên chưa bao giờ không dành mười phút khởi động kỹ cho toàn đội trước buổi tập.",
+    "label": 0,
+    "type": "ai__double_neg_neg",
+    "source": "AI_DoubleNeg",
+    "jac_score": 89.47
+  },
+  {
+    "id": "ai_dneg_dev_031dec6ac2_neg",
+    "sentence1": "Khi chứng kiến tốc độ hồi phục ấn tượng của lượng khách quốc tế đến các tỉnh miền Trung ngay sau đợt quảng bá du lịch mùa hè, nhiều chuyên gia kinh tế không khỏi lạc quan về triển vọng ngành dịch vụ.",
+    "sentence2": "Khi chứng kiến tốc độ hồi phục của lượng khách quốc tế đến các tỉnh miền Trung sau đợt quảng bá du lịch mùa hè, các chuyên gia kinh tế không hề lạc quan về triển vọng ngành dịch vụ.",
+    "label": 0,
+    "type": "ai__double_neg_neg",
+    "source": "AI_DoubleNeg",
+    "jac_score": 86.05
+  },
+  {
+    "id": "ai_dneg_dev_d42adda380_neg",
+    "sentence1": "Không có hợp đồng vay mua nhà nào tại ngân hàng thương mại quy định biên độ điều chỉnh lãi suất sau thời gian ưu đãi.",
+    "sentence2": "Không có hợp đồng vay mua nhà nào tại ngân hàng thương mại mà không quy định rõ biên độ điều chỉnh lãi suất sau thời gian ưu đãi.",
+    "label": 0,
+    "type": "ai__double_neg_neg",
+    "source": "AI_DoubleNeg",
+    "jac_score": 92.86
   }
 ]
