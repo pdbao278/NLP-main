@@ -1,0 +1,29 @@
+{
+  "config_path": "configs/tfidf_gop_3_bo_config.yaml",
+  "data_dir": "data\\gop_3_bo",
+  "artifacts_dir": "artifacts\\tfidf_gop_3_bo",
+  "reports_dir": "reports\\tfidf_gop_3_bo",
+  "seed": 42,
+  "preprocessing": {
+    "use_word_segmentation": true,
+    "tokenizer_backend": "pyvi",
+    "lowercase": false
+  },
+  "tfidf": {
+    "ngram_range": [
+      1,
+      2
+    ],
+    "sublinear_tf": true,
+    "lowercase": true,
+    "token_pattern": "(?u)\\b\\w+\\b"
+  },
+  "n_train_pairs": 15150,
+  "n_train_unique_sentences": 23629,
+  "n_dev_pairs": 1986,
+  "vocab_size": 159012,
+  "fit_seconds": 0.735,
+  "best_dev_threshold": 0.4475,
+  "best_dev_f1": 0.701853,
+  "total_runtime_seconds": 13.5362
+}
