@@ -13,7 +13,8 @@
 | **`lan1`** / **`data/lan1`** | **Giai đoạn 1** — Huấn luyện chỉ trên **1 bộ dữ liệu `ViePAWS`** | `ViePAWS` (`8.860` train / `1.106` dev / `1.096` test); bản `v1` dùng `canonical_sort`, `thr=0.2411` | Phiên bản tinh chỉnh đầu tiên (cơ sở để thấy rõ 3 điểm mù ngoài miền). |
 | **`lan1_v2`** *(Lần 1 v2)* | Bản cải tiến của Giai đoạn 1 trên `ViePAWS` | `vinai/phobert-base-v2` Cross-Encoder + `bidirectional_avg` + `label_smoothing=0.05` + trọng số `role_permutation=1.4` (`T=1.2691`, `thr=0.4269`) | Mô hình Cross-Encoder cũ mạnh nhất trên 1 bộ `ViePAWS`, dùng để so sánh trực tiếp với `gop_3_bo`. |
 | **`tfidf_gop_3_bo`** | Baseline từ vựng truyền thống trên bộ 3 gộp | `TF-IDF` (1–2 gram, `159.012` vocab) + `Cosine` (`thr=0.4475`) | Mốc đối chứng tốc độ cao (`0.038 ms/cặp`) và giới hạn *Bag-of-Words*. |
-| **`gop_3_bo`** *(Mô hình mới)* | **Giai đoạn 2** — Fine-tune trên **tập gộp đa nguồn** (`data/gop_3_bo/`) | `vinai/phobert-base-v2` Cross-Encoder huấn luyện trên `15.150` cặp (`ViePAWS` + `ViQP` + `ViANLI` + `AI_DoubleNeg`), `T=1.0839`, `thr=0.4083` | **Mô hình chính cuối cùng của đồ án** (đạt hiệu năng cao nhất trên cả 5 mặt cắt). |
+| **`bi_encoder_gop_3_bo`** *(Mới)* | **Giai đoạn 2** — Bi-Encoder fine-tune trên bộ 3 gộp | `bkai-foundation-models/vietnamese-bi-encoder` + Cosine Contrastive Loss (`margin=0.5`, `ep3_step1894`, `thr=0.8562`) | Đối chứng công bằng kiến trúc Bi-Encoder trên `data/gop_3_bo/` (`3.31 ms/cặp`, sẵn sàng làm tầng *Retrieve*). |
+| **`gop_3_bo`** *(Mô hình mới)* | **Giai đoạn 2** — Cross-Encoder fine-tune trên **tập gộp đa nguồn** (`data/gop_3_bo/`) | `vinai/phobert-base-v2` Cross-Encoder huấn luyện trên `15.150` cặp (`ViePAWS` + `ViQP` + `ViANLI` + `AI_DoubleNeg`), `T=1.0839`, `thr=0.4083` | **Mô hình chính cuối cùng của đồ án** (đạt hiệu năng cao nhất trên `test` tổng `96.05%`). |
 
 ---
 
@@ -228,22 +229,24 @@
 
 ---
 
-## Slide 12: Kết quả Giai đoạn 2 — So sánh 5 Mô hình trên 5 Mặt cắt `data/gop_3_bo/`
+## Slide 12: Kết quả Giai đoạn 2 — So sánh 6 Mô hình trên 5 Mặt cắt `data/gop_3_bo/`
 
 ### Nội dung trên slide
-| Mặt cắt Test | Số mẫu | `lan0_gop_3_bo` (PhoBERT gốc) Acc / F1 / AUC | `tfidf_gop_3_bo` (TF-IDF) Acc / F1 / AUC | `lan0_v2` (Bi-Enc gốc) Acc / F1 / AUC | `lan1_v2` (CE cũ 1 bộ) Acc / F1 / AUC | **`gop_3_bo` (CE mới 3 bộ) Acc / F1 / AUC** |
-| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
-| **`test` (tổng hợp)** | `2.328` | `50.30%` / `47.14%` / `0.5023` | `65.85%` / `71.54%` / `0.6442` | `66.37%` / `73.54%` / `0.7659` | `81.66%` / `81.44%` / `0.9033` | **`96.05%` / `95.77%` / `0.9914`** |
-| **`test_viepaws`** | `1.096` | `49.73%` / `48.46%` / `0.4884` | `49.82%` / `66.50%` / `0.5975` | `49.91%` / `66.54%` / `0.7322` | `93.89%` / `94.01%` / `0.9813` | **`95.44%` / `95.43%` / `0.9886`** |
-| **`test_viqp`** | `1.000` | `49.80%` / `47.93%` / `0.5199` | `87.30%` / `86.53%` / `0.9399` | `92.70%` / `93.15%` / `0.9905` | `77.20%` / `77.15%` / `0.8325` | **`97.20%` / `97.19%` / `0.9965`** |
-| **`test_vianli`** | `160` | `55.62%` / `7.79%` / `0.4420` | `48.75%` / `18.00%` / `0.7007` | `21.88%` / `13.79%` / `0.8567` | `45.00%` / `10.20%` / `0.4993` | **`93.75%` / `37.50%` / `0.7493`** |
-| **`test_double_neg`** | `72` | `54.17%` / `58.23%` / `0.5023` | `50.00%` / `66.67%` / `0.3032` | `50.00%` / `66.67%` / `0.4676` | `38.89%` / `48.84%` / `0.3063` | **`94.44%` / `94.12%` / `0.9977`** |
+| Mặt cắt Test | Số mẫu | `lan0_gop_3_bo` (PhoBERT gốc) | `tfidf_gop_3_bo` (TF-IDF) | `lan0_v2` (Bi-Enc gốc) | `lan1_v2` (CE cũ 1 bộ) | `bi_encoder_gop_3_bo` (Bi-Enc FT 3 bộ) | **`gop_3_bo` (CE mới 3 bộ)** |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **`test` (tổng hợp)** | `2.328` | `50.30%` / `47.14%` / `0.5023` | `65.85%` / `71.54%` / `0.6442` | `66.37%` / `73.54%` / `0.7659` | `81.66%` / `81.44%` / `0.9033` | `89.91%` / `89.44%` / `0.9587` | **`96.05%` / `95.77%` / `0.9914`** |
+| **`test_viepaws`** | `1.096` | `49.73%` / `48.46%` / `0.4884` | `49.82%` / `66.50%` / `0.5975` | `49.91%` / `66.54%` / `0.7322` | `93.89%` / `94.01%` / `0.9813` | `85.31%` / `86.37%` / `0.9407` | **`95.44%` / `95.43%` / `0.9886`** |
+| **`test_viqp`** | `1.000` | `49.80%` / `47.93%` / `0.5199` | `87.30%` / `86.53%` / `0.9399` | `92.70%` / `93.15%` / `0.9905` | `77.20%` / `77.15%` / `0.8325` | `94.20%` / `93.91%` / `0.9941` | **`97.20%` / `97.19%` / `0.9965`** |
+| **`test_vianli`** | `160` | `55.62%` / `7.79%` / `0.4420` | `48.75%` / `18.00%` / `0.7007` | `21.88%` / `13.79%` / `0.8567` | `45.00%` / `10.20%` / `0.4993` | `91.25%` / `36.36%` / `0.7147` | **`93.75%` / `37.50%` / `0.7493`** |
+| **`test_double_neg`** | `72` | `54.17%` / `58.23%` / `0.5023` | `50.00%` / `66.67%` / `0.3032` | `50.00%` / `66.67%` / `0.4676` | `38.89%` / `48.84%` / `0.3063` | **`97.22%` / `97.14%` / `0.9985`** | `94.44%` / `94.12%` / `0.9977` |
+
+*(Mỗi ô hiển thị `Acc / F1 / ROC-AUC`.)*
 
 - **Điểm nhấn rút ra:**
-  - `gop_3_bo` thắng tuyệt đối cả 5 mặt cắt, vượt `lan1_v2` **`+14.39%` Accuracy** và **`+14.33%` F1** trên `test` tổng (giảm lỗi từ `427 → 92`).
-  - `lan1_v2` bộc lộ rõ **lệch miền (*domain shift*)** khi rớt mạnh xuống `77.20%` trên `ViQP`, `45.00%` trên `ViANLI` và `38.89%` trên `AI_DoubleNeg`.
-  - `TF-IDF` (`0.0381 ms/cặp`) và `Bi-Encoder Zero-shot` làm tốt ở `ViQP` nhưng sụp đổ về `~50%` ở `ViePAWS` và `AI_DoubleNeg`.
-- **Ghi chú ký hiệu trên slide:** `lan0_gop_3_bo` = PhoBERT gốc chưa fine-tune; `lan0_v2` = Bi-Encoder tiếng Việt chưa fine-tune (Zero-shot); `lan1_v2` = Cross-Encoder fine-tune Giai đoạn 1 trên 1 bộ `ViePAWS`; `gop_3_bo` = Cross-Encoder fine-tune Giai đoạn 2 trên bộ gộp đa nguồn.
+  - `gop_3_bo` (Cross-Encoder) đạt đỉnh tổng thể **`96.05%` Acc / `95.77%` F1**, vượt **`bi_encoder_gop_3_bo` (`+6.14%` Acc, đặc biệt `+10.13%` trên `ViePAWS`)** và vượt `lan1_v2` **`+14.39%` Acc** (giảm lỗi `427 → 235 → 92`).
+  - `bi_encoder_gop_3_bo` nhảy vọt từ `66.37% → 89.91%` (mạnh trên `ViQP` `94.20%` và `AI_DoubleNeg` **`97.22%`** với tốc độ `1.99–3.31 ms/cặp`), nhưng vẫn gặp trần kiến trúc trên bẫy đảo từ `ViePAWS` (`85.31%`).
+  - `lan1_v2` bộc lộ rõ **lệch miền (*domain shift*)** ngoài `ViePAWS`; `TF-IDF` và `Bi-Encoder Zero-shot` sụp đổ về `~50%` ở `ViePAWS` và `AI_DoubleNeg`.
+- **Ghi chú ký hiệu trên slide:** `lan0_gop_3_bo` = PhoBERT gốc chưa fine-tune; `lan0_v2` = Bi-Encoder chưa fine-tune (Zero-shot); `lan1_v2` = Cross-Encoder fine-tune Giai đoạn 1 trên 1 bộ `ViePAWS`; `bi_encoder_gop_3_bo` = Bi-Encoder fine-tune Giai đoạn 2 trên 3 bộ gộp; `gop_3_bo` = Cross-Encoder fine-tune Giai đoạn 2 trên 3 bộ gộp.
 
 ---
 
@@ -256,6 +259,7 @@
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: |
 | `PhoBERTbase` *(bài báo ViePAWS)* | `ViePAWS` (`8.860`) | `91.61%` | — | — | — | — |
 | `PhoBERTlarge` *(bài báo ViePAWS)* | `ViePAWS` (`8.860`) | `92.52%` | — | — | — | — |
+| `bi_encoder_gop_3_bo` *(đồ án, Bi-Enc FT)* | 3 bộ gộp (`15.150`) | `85.31%` | `86.37%` | `0.9407` | — | `161` (`125 + 36`) |
 | `lan1_v2` *(đồ án, cùng tập train)* | `ViePAWS` (`8.860`) | `93.89%` | `94.01%` | `0.9813` | `0.0315` | `67` (`47 + 20`) |
 | **`gop_3_bo` (đồ án, 3 bộ gộp)** | **3 bộ gộp (`15.150`)** | **`95.44%`** | **`95.43%`** | **`0.9886`** | **`0.0097`** | **`50`** (`26 + 24`) |
 
@@ -270,20 +274,22 @@
 
 ---
 
-## Slide 14: Ví dụ Đối chiếu Điểm số Thực tế Giữa 4 Mô hình (`data/gop_3_bo/test.json`)
+## Slide 14: Ví dụ Đối chiếu Điểm số Thực tế Giữa 5 Mô hình (`data/gop_3_bo/test.json`)
 
 ### Nội dung trên slide
-*Chấm trực tiếp trên 7 cặp câu thật thuộc cả 4 nguồn (`TF-IDF thr=0.448` · `Bi-Enc gốc thr=0.500` · `lan1_v2 thr=0.427` · **`gop_3_bo thr=0.408`**):*
+*Chấm trực tiếp trên 7 cặp câu thật thuộc cả 4 nguồn (`TF-IDF thr=0.448` · `Bi-Enc gốc thr=0.500` · `lan1_v2 thr=0.427` · `Bi-Enc FT thr=0.856` · **`gop_3_bo thr=0.408`**):*
 
-| Nhóm (`type`) | Nhãn | Cặp câu kiểm thử thật | `TF-IDF` | `Bi-Enc gốc` | `lan1_v2` | **`gop_3_bo`** |
-| :--- | :---: | :--- | :---: | :---: | :---: | :---: |
-| `np__role_permutation` | `0` | *"Nhiệm vụ thiết kế nhà thờ **được giao cho** kiến trúc sư Christopher Wren…"* ↔ *"Kiến trúc sư Christopher Wren **giao** nhiệm vụ thiết kế…"* | `0.930` ❌ | `0.982` ❌ | `0.939` ❌ | **`0.031` ✅** |
-| `viqp__pos` | `1` | *"Người tên Elon Musk là ai?"* ↔ *"Elon Musk là người nào?"* | `0.612` ✅ | `0.923` ✅ | `0.070` ❌ | **`0.972` ✅** |
-| `viqp__pos_neg` | `1` | *"Cần tránh làm gì khi bị ong chích?"* ↔ *"Khi bị ong đốt không nên làm gì?"* | `0.452` ✅ | `0.875` ✅ | `0.327` ❌ | **`0.967` ✅** |
-| `viqp__hard_neg` | `0` | *"Tác dụng của vitamin K là gì?"* ↔ *"ART có tác dụng như thế nào?"* | `0.175` ✅ | `0.580` ❌ | `0.927` ❌ | **`0.032` ✅** |
-| `vianli__contra_neg` | `0` | *""10 năm nữa ư, chắc là không", Tim Cook đáp."* ↔ *"Ông Cook cho rằng nó sẽ diễn ra sau 10 năm."* | `0.119` ✅ | `0.794` ❌ | `0.860` ❌ | **`0.032` ✅** |
-| `ai__double_neg_pos` | `1` | *"Đội bóng **buộc phải** giành chiến thắng…"* ↔ *"Đội bóng **không thể không** giành chiến thắng…"* | `0.818` ✅ | `0.927` ✅ | `0.064` ❌ | **`0.966` ✅** |
-| `ai__double_neg_neg` | `0` | *"**Không ai** từng ghé quán phở này **mà không** khen nước dùng…"* ↔ *"**Không ai** từng ghé quán phở này khen nước dùng…"* | `0.933` ❌ | `0.991` ❌ | `0.944` ❌ | **`0.032` ✅** |
+| Nhóm (`type`) | Nhãn | Cặp câu kiểm thử thật | `TF-IDF` | `Bi-Enc gốc` | `lan1_v2` | `Bi-Enc FT` | **`gop_3_bo`** |
+| :--- | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
+| `np__role_permutation` | `0` | *"Nhiệm vụ thiết kế nhà thờ **được giao cho** kiến trúc sư Christopher Wren…"* ↔ *"Kiến trúc sư Christopher Wren **giao** nhiệm vụ thiết kế…"* | `0.930` ❌ | `0.982` ❌ | `0.939` ❌ | `0.932` ❌ | **`0.031` ✅** |
+| `viqp__pos` | `1` | *"Người tên Elon Musk là ai?"* ↔ *"Elon Musk là người nào?"* | `0.612` ✅ | `0.923` ✅ | `0.070` ❌ | `0.986` ✅ | **`0.972` ✅** |
+| `viqp__pos_neg` | `1` | *"Cần tránh làm gì khi bị ong chích?"* ↔ *"Khi bị ong đốt không nên làm gì?"* | `0.452` ✅ | `0.875` ✅ | `0.327` ❌ | `0.903` ✅ | **`0.967` ✅** |
+| `viqp__hard_neg` | `0` | *"Tác dụng của vitamin K là gì?"* ↔ *"ART có tác dụng như thế nào?"* | `0.175` ✅ | `0.580` ❌ | `0.927` ❌ | `0.402` ✅ | **`0.032` ✅** |
+| `vianli__contra_neg` | `0` | *""10 năm nữa ư, chắc là không", Tim Cook đáp."* ↔ *"Ông Cook cho rằng nó sẽ diễn ra sau 10 năm."* | `0.119` ✅ | `0.794` ❌ | `0.860` ❌ | `0.668` ✅ | **`0.032` ✅** |
+| `ai__double_neg_pos` | `1` | *"Đội bóng **buộc phải** giành chiến thắng…"* ↔ *"Đội bóng **không thể không** giành chiến thắng…"* | `0.818` ✅ | `0.927` ✅ | `0.064` ❌ | `0.876` ✅ | **`0.966` ✅** |
+| `ai__double_neg_neg` | `0` | *"**Không ai** từng ghé quán phở này **mà không** khen nước dùng…"* ↔ *"**Không ai** từng ghé quán phở này khen nước dùng…"* | `0.933` ❌ | `0.991` ❌ | `0.944` ❌ | `-0.004` ✅ | **`0.032` ✅** |
+
+> **Nhận xét trực quan:** `Bi-Enc FT` (`bi_encoder_gop_3_bo`) khắc phục được 6/7 bẫy (kể cả phủ định kép `-0.004`), nhưng vẫn bị đánh lừa ở bẫy đảo chủ–bị động (`0.932` ❌); chỉ duy nhất **`gop_3_bo` Cross-Encoder** giải quyết trọn vẹn 7/7 (`0.031` ✅).
 
 ---
 
@@ -303,7 +309,7 @@
   ```
 - **Tính năng giao diện Demo:** Nhập trực tiếp 2 câu tiếng Việt, chuyển đổi các phiên bản mô hình, tùy chỉnh ngưỡng quyết định `τ`, xem xác suất trùng ý và độ trễ (`ms`).
 - **Kiến nghị kiến trúc triển khai thực tế quy mô lớn:**
-  - Dùng mô hình **2 tầng (Retrieve & Rerank)**: lọc nhanh Top-K ứng viên bằng `TF-IDF` (`0,04 ms/cặp`) hoặc `Bi-Encoder` + FAISS ($O(N)$), sau đó dùng **`gop_3_bo` Cross-Encoder** chấm điểm chính xác cuối cùng.
+  - Dùng mô hình **2 tầng (Retrieve & Rerank)**: lọc nhanh Top-K ứng viên bằng `TF-IDF` (`0,04 ms/cặp`) hoặc **`bi_encoder_gop_3_bo`** (`1,99–3,31 ms/cặp`, `94.20%` trên `ViQP`) + FAISS ($O(N)$), sau đó dùng **`gop_3_bo` Cross-Encoder** chấm điểm chính xác cuối cùng.
 
 ---
 

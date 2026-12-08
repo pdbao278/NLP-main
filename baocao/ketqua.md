@@ -40,7 +40,7 @@ Khi đưa `lan1_v2` kiểm thử trên `data/hard_pairs.json` ([diemyeu.md](file
 
 ## 3. Giai đoạn 2: Kết quả Toàn diện trên Tập Dữ liệu Gộp (`data/gop_3_bo/`)
 
-> **Nguồn số liệu:** [gop_3_bo_cross_encoder_report.md](file:///e:/NLP-main/reports/gop_3_bo/gop_3_bo_cross_encoder_report.md) · [so_sanh_lan1_v2_vs_gop_3_bo.md](file:///e:/NLP-main/reports/gop_3_bo/so_sanh_lan1_v2_vs_gop_3_bo.md) · [lan0_v2_on_gop_3_bo_report.md](file:///e:/NLP-main/reports/gop_3_bo/lan0_v2_on_gop_3_bo_report.md) · [tfidf_gop_3_bo_report.md](file:///e:/NLP-main/reports/tfidf_gop_3_bo/tfidf_gop_3_bo_report.md) · [lan0_gop_3_bo_report.md](file:///e:/NLP-main/reports/lan0_gop_3_bo/lan0_gop_3_bo_report.md)
+> **Nguồn số liệu:** [gop_3_bo_cross_encoder_report.md](file:///e:/NLP-main/reports/gop_3_bo/gop_3_bo_cross_encoder_report.md) · [bi_encoder_gop_3_bo_report.md](file:///e:/NLP-main/reports/bi_encoder_gop_3_bo/bi_encoder_gop_3_bo_report.md) · [so_sanh_lan1_v2_vs_gop_3_bo.md](file:///e:/NLP-main/reports/gop_3_bo/so_sanh_lan1_v2_vs_gop_3_bo.md) · [lan0_v2_on_gop_3_bo_report.md](file:///e:/NLP-main/reports/gop_3_bo/lan0_v2_on_gop_3_bo_report.md) · [tfidf_gop_3_bo_report.md](file:///e:/NLP-main/reports/tfidf_gop_3_bo/tfidf_gop_3_bo_report.md) · [lan0_gop_3_bo_report.md](file:///e:/NLP-main/reports/lan0_gop_3_bo/lan0_gop_3_bo_report.md)
 
 ### 3.1. Cấu hình, Quá trình Huấn luyện & Hiệu chuẩn Mô hình Mới (`gop_3_bo`)
 - **Kiến trúc & tiền xử lý:** `vinai/phobert-base-v2` Cross-Encoder, tách từ `pyvi`, `lowercase: false`, `max_length = 256` (`longest_first`), đối xứng hóa 2 chiều (`bidirectional_augment: true` khi train → `30.287` mẫu từ `15.150` cặp gốc; `symmetry_mode: bidirectional_avg` khi suy luận).
@@ -52,24 +52,27 @@ Khi đưa `lan1_v2` kiểm thử trên `data/hard_pairs.json` ([diemyeu.md](file
 
 ---
 
-### 3.2. So sánh Đầy đủ 5 Mô hình trên Cả 5 Mặt cắt Test (`data/gop_3_bo/`)
+### 3.2. So sánh Đầy đủ 6 Mô hình trên Cả 5 Mặt cắt Test (`data/gop_3_bo/`)
 
 Các mô hình tham gia đối chiếu trên cùng 5 tập kiểm thử của `data/gop_3_bo/`:
 1. **`lan0_gop_3_bo`**: `vinai/phobert-base-v2` chưa fine-tune (`seed=42`, `thr=0.5000`).
 2. **`tfidf_gop_3_bo`**: TF-IDF (1–2 gram, `159.012` từ vựng fit trên `train.json`) + Cosine (`thr=0.4475` chọn trên `dev`).
 3. **`lan0_v2`**: `bkai-foundation-models/vietnamese-bi-encoder` chưa fine-tune (`thr=0.5000`).
 4. **`lan1_v2`**: PhoBERT Cross-Encoder cũ chỉ fine-tune trên `ViePAWS` (`T=1.2691`, `thr=0.4269`).
-5. **`gop_3_bo` (Mới)**: PhoBERT Cross-Encoder fine-tune trên bộ gộp 3 nguồn + phủ định kép (`T=1.0839`, `thr=0.4083`).
+5. **`bi_encoder_gop_3_bo` (Mới)**: `bkai-foundation-models/vietnamese-bi-encoder` fine-tune trên bộ gộp 3 nguồn (`ep3_step1894`, Cosine Contrastive Loss `margin=0.5`, `thr=0.8562`, tốc độ `3.31 ms/cặp`).
+6. **`gop_3_bo` (Mới)**: PhoBERT Cross-Encoder fine-tune trên bộ gộp 3 nguồn + phủ định kép (`T=1.0839`, `thr=0.4083`).
 
-| Mặt cắt Test | Số mẫu | `lan0_gop_3_bo` (PhoBERT gốc) Acc / F1 / AUC | `tfidf_gop_3_bo` (TF-IDF) Acc / F1 / AUC | `lan0_v2` (Bi-Encoder gốc) Acc / F1 / AUC | `lan1_v2` (CE cũ 1 bộ) Acc / F1 / AUC | **`gop_3_bo` (CE mới 3 bộ) Acc / F1 / AUC** |
-| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
-| **`test` (tổng hợp)** | `2.328` | `50.30%` / `47.14%` / `0.5023` | `65.85%` / `71.54%` / `0.6442` | `66.37%` / `73.54%` / `0.7659` | `81.66%` / `81.44%` / `0.9033` | **`96.05%` / `95.77%` / `0.9914`** |
-| **`test_viepaws`** | `1.096` | `49.73%` / `48.46%` / `0.4884` | `49.82%` / `66.50%` / `0.5975` | `49.91%` / `66.54%` / `0.7322` | `93.89%` / `94.01%` / `0.9813` | **`95.44%` / `95.43%` / `0.9886`** |
-| **`test_viqp`** | `1.000` | `49.80%` / `47.93%` / `0.5199` | `87.30%` / `86.53%` / `0.9399` | `92.70%` / `93.15%` / `0.9905` | `77.20%` / `77.15%` / `0.8325` | **`97.20%` / `97.19%` / `0.9965`** |
-| **`test_vianli`** | `160` | `55.62%` / `7.79%` / `0.4420` | `48.75%` / `18.00%` / `0.7007` | `21.88%` / `13.79%` / `0.8567` | `45.00%` / `10.20%` / `0.4993` | **`93.75%` / `37.50%` / `0.7493`** |
-| **`test_double_neg`** | `72` | `54.17%` / `58.23%` / `0.5023` | `50.00%` / `66.67%` / `0.3032` | `50.00%` / `66.67%` / `0.4676` | `38.89%` / `48.84%` / `0.3063` | **`94.44%` / `94.12%` / `0.9977`** |
+| Mặt cắt Test | Số mẫu | `lan0_gop_3_bo` (PhoBERT gốc) | `tfidf_gop_3_bo` (TF-IDF) | `lan0_v2` (Bi-Enc gốc) | `lan1_v2` (CE cũ 1 bộ) | `bi_encoder_gop_3_bo` (Bi-Enc FT 3 bộ) | **`gop_3_bo` (CE mới 3 bộ)** |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **`test` (tổng hợp)** | `2.328` | `50.30%` / `47.14%` / `0.5023` | `65.85%` / `71.54%` / `0.6442` | `66.37%` / `73.54%` / `0.7659` | `81.66%` / `81.44%` / `0.9033` | `89.91%` / `89.44%` / `0.9587` | **`96.05%` / `95.77%` / `0.9914`** |
+| **`test_viepaws`** | `1.096` | `49.73%` / `48.46%` / `0.4884` | `49.82%` / `66.50%` / `0.5975` | `49.91%` / `66.54%` / `0.7322` | `93.89%` / `94.01%` / `0.9813` | `85.31%` / `86.37%` / `0.9407` | **`95.44%` / `95.43%` / `0.9886`** |
+| **`test_viqp`** | `1.000` | `49.80%` / `47.93%` / `0.5199` | `87.30%` / `86.53%` / `0.9399` | `92.70%` / `93.15%` / `0.9905` | `77.20%` / `77.15%` / `0.8325` | `94.20%` / `93.91%` / `0.9941` | **`97.20%` / `97.19%` / `0.9965`** |
+| **`test_vianli`** | `160` | `55.62%` / `7.79%` / `0.4420` | `48.75%` / `18.00%` / `0.7007` | `21.88%` / `13.79%` / `0.8567` | `45.00%` / `10.20%` / `0.4993` | `91.25%` / `36.36%` / `0.7147` | **`93.75%` / `37.50%` / `0.7493`** |
+| **`test_double_neg`** | `72` | `54.17%` / `58.23%` / `0.5023` | `50.00%` / `66.67%` / `0.3032` | `50.00%` / `66.67%` / `0.4676` | `38.89%` / `48.84%` / `0.3063` | **`97.22%` / `97.14%` / `0.9985`** | `94.44%` / `94.12%` / `0.9977` |
 
-> **Nhận xét nhanh:** Trên `test` tổng (`2.328` mẫu), `TF-IDF` nhanh vượt trội (`0.0381 ms/cặp`, chỉ `0.089s` cho toàn bộ 2.328 cặp) và đạt `87.30%` trên `test_viqp`, nhưng sụp đổ về `~50%` trên `test_viepaws` và `test_double_neg` vì mù thứ tự từ và phủ định kép. Ngược lại, `gop_3_bo` dẫn đầu tuyệt đối trên cả 5 mặt cắt.
+*(Mỗi ô hiển thị `Acc / F1 / ROC-AUC`.)*
+
+> **Nhận xét nhanh:** Fine-tune `bi_encoder_gop_3_bo` nâng Bi-Encoder từ `66.37% → 89.91%` Acc (`+23.54%`), thậm chí đạt **`97.22%`** trên `test_double_neg` và **`94.20%`** trên `test_viqp` với tốc độ `1.99–3.31 ms/cặp` (rất phù hợp làm tầng *Retrieve*). Tuy nhiên trên `test_viepaws` (`85.31%` vs `95.44%`) và `test` tổng (`89.91%` vs `96.05%`), **Cross-Encoder `gop_3_bo` vẫn vượt `+6.14%` Acc (`+10.13%` trên `ViePAWS`)** nhờ cơ chế *cross-attention* bắt chính xác đảo vai trò/hành động/ngữ cảnh.
 
 ---
 
@@ -82,6 +85,7 @@ Các mô hình tham gia đối chiếu trên cùng 5 tập kiểm thử của `d
 | `lan0_gop_3_bo` *(PhoBERT gốc)* | Không fine-tune | `49.73%` | `49.52%` | `47.44%` | `48.46%` | `0.4884` | `0.5052` | `0.0178` | `551` (`264 + 287`) |
 | `tfidf_gop_3_bo` *(TF-IDF + Cosine)* | `vocab` trên `15.150` | `49.82%` | `49.82%` | `100.00%` | `66.50%` | `0.5975` | `0.6211` | — | `550` (`550 + 0`) |
 | `lan0_v2` *(Bi-Encoder zero-shot)* | Không fine-tune | `49.91%` | `49.86%` | `100.00%` | `66.54%` | `0.7322` | `0.6558` | — | `549` (`549 + 0`) |
+| `bi_encoder_gop_3_bo` *(Bi-Encoder FT)* | 3 bộ gộp (`15.150`) | `85.31%` | `80.31%` | `93.41%` | `86.37%` | `0.9407` | `0.9327` | — | `161` (`125 + 36`) |
 | `lan1_v2` *(Cross-Encoder cũ)* | `ViePAWS` (`8.860`) | `93.89%` | `91.80%` | **`96.34%`** | `94.01%` | `0.9813` | `0.9808` | `0.0315` | `67` (`47 + 20`) |
 | **`gop_3_bo` (Mô hình mới)** | **3 bộ gộp (`15.150`)** | **`95.44%`** | **`95.26%`** | `95.60%` | **`95.43%`** | **`0.9886`** | **`0.9873`** | **`0.0097`** | **`50`** (`26 + 24`) |
 
@@ -112,6 +116,6 @@ Các mô hình tham gia đối chiếu trên cùng 5 tập kiểm thử của `d
 
 ## 4. Kết luận Tổng hợp
 
-1. **Vượt trội toàn diện so với mọi baseline và mô hình cũ:** Trên tập `test` tổng (`2.328` mẫu), `gop_3_bo` vượt `lan1_v2` **`+14.39%` Accuracy** và **`+14.33%` F1**, vượt `lan0_v2` **`+29.68%` Accuracy**, vượt `tfidf_gop_3_bo` **`+30.20%` Accuracy**, đồng thời giảm `ECE` từ `0.0794` xuống **`0.0090`**.
+1. **Vượt trội toàn diện so với mọi baseline và kiến trúc khác:** Trên tập `test` tổng (`2.328` mẫu), `gop_3_bo` vượt `bi_encoder_gop_3_bo` **`+6.14%` Accuracy** (`+6.33%` F1), vượt `lan1_v2` **`+14.39%` Accuracy** (`+14.33%` F1), vượt `lan0_v2` **`+29.68%` Accuracy**, vượt `tfidf_gop_3_bo` **`+30.20%` Accuracy**, đồng thời giảm `ECE` từ `0.0794` xuống **`0.0090`**.
 2. **Không quên kiến thức cũ mà còn mạnh hơn trên `ViePAWS`:** Giảm tổng lỗi trên `ViePAWS test` từ `67 → 50` ca, cải thiện mạnh `np__role_permutation` (`86.98% → 92.19%`) và `np__action_permutation` (`92.74% → 98.32%`).
 3. **Giải quyết tốt 3 điểm mù thực tế:** Xử lý chính xác câu hỏi tự nhiên (`97.20%`), phủ định/mâu thuẫn ngữ nghĩa (`>97%` trên 2 nhánh âm `ViANLI`) và phủ định kép (`94.44%`, `0` False Positive).
