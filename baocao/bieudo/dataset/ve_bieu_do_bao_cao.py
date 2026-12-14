@@ -19,6 +19,7 @@ from collections import Counter
 from pathlib import Path
 
 import matplotlib.pyplot as plt
+from matplotlib.patches import FancyArrowPatch, FancyBboxPatch
 import numpy as np
 
 # Cấu hình font hỗ trợ đầy đủ tiếng Việt & giao diện chuẩn báo cáo học thuật
@@ -302,153 +303,180 @@ def plot_03_vianli(stats: dict) -> None:
 
 
 def plot_04_truoc_ca_3_bo(stats: dict) -> None:
-    """Ảnh 4: Tổng quan TRƯỚC khi lọc/gộp của cả 3 bộ gốc (`data/raw/`)."""
-    fig, axes = plt.subplots(1, 3, figsize=(14, 5.0), dpi=300)
+    """Ảnh 4: Tổng quan TRƯỚC khi lọc/gộp của cả 3 bộ gốc (rõ, thoáng, ít thuật ngữ)."""
+    fig, axes = plt.subplots(1, 3, figsize=(15.0, 5.8), dpi=300)
     splits = ["Train", "Dev", "Test"]
     sp_keys = ["train", "dev", "test"]
     x = np.arange(len(splits))
+    w = 0.50
+
+    def add_card_badge(ax: plt.Axes, text: str, bg: str, fg: str) -> None:
+        ax.text(
+            0.5, -0.20, text,
+            transform=ax.transAxes, ha="center", va="top",
+            fontsize=9.8, fontweight="bold", color=fg,
+            bbox=dict(boxstyle="round,pad=0.45", facecolor=bg, edgecolor="none"),
+        )
 
     # 1. ViePAWS gốc
     ax = axes[0]
-    v1 = [stats["raw"]["ViePAWS"][k]["l1"] for k in sp_keys]
-    v0 = [stats["raw"]["ViePAWS"][k]["l0"] for k in sp_keys]
-    ax.bar(x, v1, 0.52, label="Nhãn 1 (Đồng nghĩa)", color=C_POS, zorder=3)
-    ax.bar(x, v0, 0.52, bottom=v1, label="Nhãn 0 (Không đồng nghĩa)", color=C_NEG, zorder=3)
+    v1 = np.array([stats["raw"]["ViePAWS"][k]["l1"] for k in sp_keys])
+    v0 = np.array([stats["raw"]["ViePAWS"][k]["l0"] for k in sp_keys])
+    ax.bar(x, v1, w, label="Trùng ý (Nhãn 1)", color=C_POS, zorder=3)
+    ax.bar(x, v0, w, bottom=v1, label="Khác ý (Nhãn 0)", color=C_NEG, zorder=3)
     style_ax(ax)
     ax.set_xticks(x)
-    ax.set_xticklabels(splits, fontsize=9.5, fontweight="bold")
-    ax.set_ylabel("Số cặp câu", fontsize=10)
-    ax.set_title("ViePAWS gốc\n(Tổng: 11.062 — Cân ~50/50)", fontsize=10.5, fontweight="bold", pad=8)
-    ax.set_ylim(0, max(v1[0] + v0[0], 1) * 1.18)
-    ax.legend(frameon=False, fontsize=8.2, loc="upper right")
+    ax.set_xticklabels(splits, fontsize=11, fontweight="bold")
+    ax.set_ylabel("Số cặp câu", fontsize=11, fontweight="bold")
+    ax.set_title("1. ViePAWS (11.062 cặp)\nĐảo vai trò & trật tự từ", fontsize=12, fontweight="bold", pad=12, color="#0F172A")
+    ax.set_ylim(0, (v1[0] + v0[0]) * 1.24)
+    ax.legend(frameon=False, fontsize=9.8, loc="upper right")
     for i in range(3):
-        tot = v1[i] + v0[i]
-        ax.text(x[i], tot + 180, fmt_int(tot), ha="center", va="bottom", fontsize=8.5, fontweight="bold")
+        tot = int(v1[i] + v0[i])
+        ax.text(x[i], tot + 220, fmt_int(tot), ha="center", va="bottom", fontsize=10.5, fontweight="bold", color="#0F172A")
+        if v1[i] > 1800:
+            ax.text(x[i], v1[i] / 2, fmt_int(int(v1[i])), ha="center", va="center", fontsize=9.2, fontweight="bold", color="white")
+            ax.text(x[i], v1[i] + v0[i] / 2, fmt_int(int(v0[i])), ha="center", va="center", fontsize=9.2, fontweight="bold", color="white")
+    add_card_badge(ax, "Cân ~50/50 · Nhưng gần như không có câu hỏi (?)", "#EFF6FF", "#1D4ED8")
 
     # 2. ViQP gốc
     ax = axes[1]
-    q1 = [stats["raw"]["ViQP"][k]["l1"] for k in sp_keys]
-    ax.bar(x, q1, 0.52, label="Nhãn 1 (100% đồng nghĩa)", color=C_POS, zorder=3)
+    q1 = np.array([stats["raw"]["ViQP"][k]["l1"] for k in sp_keys])
+    ax.bar(x, q1, w, label="Trùng ý (100% Nhãn 1)", color=C_POS, zorder=3)
     style_ax(ax)
     ax.set_xticks(x)
-    ax.set_xticklabels(splits, fontsize=9.5, fontweight="bold")
-    ax.set_title("ViQP gốc (.jsonl)\n(Tổng: 56.068 — 0 Nhãn 0, 0 Dev)", fontsize=10.5, fontweight="bold", pad=8)
-    ax.set_ylim(0, max(q1) * 1.18)
-    ax.legend(frameon=False, fontsize=8.2, loc="upper right")
+    ax.set_xticklabels(splits, fontsize=11, fontweight="bold")
+    ax.set_title("2. ViQP (56.068 dòng gốc)\nCâu hỏi tự nhiên (2.907 cụm)", fontsize=12, fontweight="bold", pad=12, color="#0F172A")
+    ax.set_ylim(0, max(q1) * 1.24)
+    ax.legend(frameon=False, fontsize=9.8, loc="upper right")
     for i, v in enumerate(q1):
-        ax.text(x[i], v + 700, fmt_int(v) if v > 0 else "0 (thiếu Dev)", ha="center", va="bottom", fontsize=8.5, fontweight="bold")
+        if v > 0:
+            ax.text(x[i], v + 900, fmt_int(int(v)), ha="center", va="bottom", fontsize=10.5, fontweight="bold", color="#0F172A")
+        else:
+            ax.text(x[i], 1400, "0\n(Thiếu Dev)", ha="center", va="bottom", fontsize=10, fontweight="bold", color="#DC2626")
+    add_card_badge(ax, "Thiếu hoàn toàn nhãn Khác ý (0) & chưa có Dev", "#FEF2F2", "#B91C1C")
 
     # 3. ViANLI gốc
     ax = axes[2]
-    e = [stats["raw"]["ViANLI"][k]["entailment"] for k in sp_keys]
-    c = [stats["raw"]["ViANLI"][k]["contradiction"] for k in sp_keys]
-    n = [stats["raw"]["ViANLI"][k]["neutral"] for k in sp_keys]
-    ax.bar(x, e, 0.52, label="Entailment", color=C_POS, zorder=3)
-    ax.bar(x, c, 0.52, bottom=e, label="Contradiction", color=C_NEG, zorder=3)
-    ax.bar(x, n, 0.52, bottom=np.array(e) + np.array(c), label="Neutral", color=C_NEU, zorder=3)
+    e = np.array([stats["raw"]["ViANLI"][k]["entailment"] for k in sp_keys])
+    c = np.array([stats["raw"]["ViANLI"][k]["contradiction"] for k in sp_keys])
+    n = np.array([stats["raw"]["ViANLI"][k]["neutral"] for k in sp_keys])
+    ax.bar(x, e, w, label="Suy diễn (Entailment)", color=C_POS, zorder=3)
+    ax.bar(x, c, w, bottom=e, label="Trái nghĩa (Contradiction)", color=C_NEG, zorder=3)
+    ax.bar(x, n, w, bottom=e + c, label="Trung lập (Neutral)", color=C_NEU, zorder=3)
     style_ax(ax)
     ax.set_xticks(x)
-    ax.set_xticklabels(splits, fontsize=9.5, fontweight="bold")
-    ax.set_title("ViANLI gốc (NLI 3 lớp)\n(Tổng: 10.012 — Chưa quy đổi 0/1)", fontsize=10.5, fontweight="bold", pad=8)
-    ax.set_ylim(0, (e[0] + c[0] + n[0]) * 1.18)
-    ax.legend(frameon=False, fontsize=8.2, loc="upper right")
+    ax.set_xticklabels(splits, fontsize=11, fontweight="bold")
+    ax.set_title("3. ViANLI (10.012 cặp)\nPhủ định & mâu thuẫn (3 lớp)", fontsize=12, fontweight="bold", pad=12, color="#0F172A")
+    ax.set_ylim(0, (e[0] + c[0] + n[0]) * 1.24)
+    ax.legend(frameon=False, fontsize=9.5, loc="upper right")
     for i in range(3):
-        tot = e[i] + c[i] + n[i]
-        ax.text(x[i], tot + 180, fmt_int(tot), ha="center", va="bottom", fontsize=8.5, fontweight="bold")
+        tot = int(e[i] + c[i] + n[i])
+        ax.text(x[i], tot + 200, fmt_int(tot), ha="center", va="bottom", fontsize=10.5, fontweight="bold", color="#0F172A")
+        if tot > 3000:
+            ax.text(x[i], e[i] / 2, fmt_int(int(e[i])), ha="center", va="center", fontsize=9.0, fontweight="bold", color="white")
+            ax.text(x[i], e[i] + c[i] / 2, fmt_int(int(c[i])), ha="center", va="center", fontsize=9.0, fontweight="bold", color="white")
+            ax.text(x[i], e[i] + c[i] + n[i] / 2, fmt_int(int(n[i])), ha="center", va="center", fontsize=9.0, fontweight="bold", color="white")
+    add_card_badge(ax, "Cần bỏ Trung lập & lọc bỏ câu suy diễn 1 chiều", "#FFFBEB", "#B45309")
 
-    fig.suptitle("TRƯỚC KHI LỌC & GỘP: Cơ cấu gốc của cả 3 bộ dữ liệu (data/raw/)", fontsize=13, fontweight="bold", y=0.98)
-    plt.tight_layout(rect=[0, 0, 1, 0.92])
+    fig.suptitle("3 BỘ DỮ LIỆU GỐC TRƯỚC KHI XỬ LÝ & GỘP", fontsize=15, fontweight="bold", y=0.97, color="#0F172A")
+    plt.tight_layout(rect=[0, 0.08, 1, 0.91])
     fig.savefig(OUT_DIR / "04_truoc_ca_3_bo.png", dpi=300)
     plt.close(fig)
 
 
 def plot_05_sau_ca_3_bo(stats: dict) -> None:
-    """Ảnh 5: Tổng quan SAU khi lọc/gộp (3 bộ gốc + AI_DoubleNeg trong `data/gop_3_bo/`)."""
-    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(13.2, 5.4), dpi=300)
-    sp_keys = ["train", "dev", "test"]
-    splits = [
-        f"Train\n({fmt_int(stats['gop3']['train']['total'])})",
-        f"Dev\n({fmt_int(stats['gop3']['dev']['total'])})",
-        f"Test\n({fmt_int(stats['gop3']['test']['total'])})",
+    """Ảnh 5: Tổng quan SAU khi lọc/gộp (gọn, rõ, dễ đọc cho slide)."""
+    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(15.0, 5.9), dpi=300, gridspec_kw={"width_ratios": [1.08, 1.0]})
+
+    # Trái: Biểu đồ ngang cơ cấu 4 nguồn trên tập Train (rõ ràng, không bị dồn chữ)
+    src_info = [
+        ("ViePAWS\n(Đảo vai trò & từ)", "ViePAWS", C_VIEPAWS),
+        ("ViQP\n(Câu hỏi tự nhiên)", "ViQP", C_VIQP),
+        ("ViANLI\n(Phủ định & trái nghĩa)", "ViANLI", C_VIANLI),
+        ("Phủ định kép\n(Bổ sung đối chứng)", "AI_DoubleNeg", C_DNEG),
     ]
-    x = np.arange(len(splits))
+    labels = [s[0] for s in src_info][::-1]
+    vals = [sum(stats["gop3"]["train"]["by_src"].get(s[1], {}).values()) for s in src_info][::-1]
+    colors = [s[2] for s in src_info][::-1]
+    total_tr = sum(vals)
 
-    # Trái: Cơ cấu theo 4 nguồn (Stacked bar)
-    vp = np.array([sum(stats["gop3"][k]["by_src"].get("ViePAWS", {}).values()) for k in sp_keys])
-    vq = np.array([sum(stats["gop3"][k]["by_src"].get("ViQP", {}).values()) for k in sp_keys])
-    va = np.array([sum(stats["gop3"][k]["by_src"].get("ViANLI", {}).values()) for k in sp_keys])
-    dn = np.array([sum(stats["gop3"][k]["by_src"].get("AI_DoubleNeg", {}).values()) for k in sp_keys])
-
-    ax1.bar(x, vp, 0.5, label="ViePAWS (Đảo trật tự từ)", color=C_VIEPAWS, zorder=3)
-    ax1.bar(x, vq, 0.5, bottom=vp, label="ViQP (Câu hỏi tự nhiên)", color=C_VIQP, zorder=3)
-    ax1.bar(x, va, 0.5, bottom=vp + vq, label="ViANLI (Phủ định & Mâu thuẫn)", color=C_VIANLI, zorder=3)
-    ax1.bar(x, dn, 0.5, bottom=vp + vq + va, label="AI_DoubleNeg (Phủ định kép 1,6%)", color=C_DNEG, zorder=3)
-    style_ax(ax1)
-    ax1.set_xticks(x)
-    ax1.set_xticklabels(splits, fontsize=9.5, fontweight="bold")
-    ax1.set_ylabel("Số cặp câu", fontsize=10)
-    t0 = vp[0] + vq[0] + va[0] + dn[0]
+    y = np.arange(len(labels))
+    bars = ax1.barh(y, vals, height=0.58, color=colors, zorder=3)
+    ax1.spines["top"].set_visible(False)
+    ax1.spines["right"].set_visible(False)
+    ax1.grid(axis="x", linestyle="--", alpha=0.45, color="#CBD5E1", zorder=0)
+    ax1.set_axisbelow(True)
+    ax1.set_yticks(y)
+    ax1.set_yticklabels(labels, fontsize=10.5, fontweight="bold", color="#0F172A")
+    ax1.set_xlabel("Số cặp câu (tập Train)", fontsize=10.5, fontweight="bold")
+    ax1.set_xlim(0, max(vals) * 1.32)
     ax1.set_title(
-        f"Cơ cấu 4 nguồn dữ liệu sau khi gộp\n(Train: {vp[0]/t0*100:.1f}% / {vq[0]/t0*100:.1f}% / {va[0]/t0*100:.1f}% / {dn[0]/t0*100:.1f}%)",
-        fontsize=10.8,
-        fontweight="bold",
-        pad=10,
+        f"Tỷ trọng 4 nguồn trong tập Train ({fmt_int(total_tr)} cặp)",
+        fontsize=12.2, fontweight="bold", pad=12, color="#0F172A",
     )
-    ax1.set_ylim(0, t0 * 1.18)
-    ax1.legend(frameon=False, fontsize=8.3, loc="upper right")
 
-    for i in range(3):
-        tot = vp[i] + vq[i] + va[i] + dn[i]
+    for bar, v in zip(bars, vals):
+        pct = v / total_tr * 100
         ax1.text(
-            x[i],
-            tot + 260,
-            f"{fmt_int(int(tot))}\n({vp[i]/tot*100:.0f}% / {vq[i]/tot*100:.0f}% / {va[i]/tot*100:.0f}% / {dn[i]/tot*100:.1f}%)",
-            ha="center",
-            va="bottom",
-            fontsize=8.0,
-            fontweight="bold",
+            v + 180, bar.get_y() + bar.get_height() / 2,
+            f"{fmt_int(v)}  ({pct:.1f}%)",
+            va="center", ha="left", fontsize=10.5, fontweight="bold", color="#0F172A",
         )
 
-    # Phải: Kiểm chứng cân bằng nhãn 0 / 1 trên 3 trục (Tổng thể, Câu hỏi ?, Phủ định) ở tập Train/Dev/Test
+    tot_all = stats["gop3"]["train"]["total"] + stats["gop3"]["dev"]["total"] + stats["gop3"]["test"]["total"]
+    ax1.text(
+        0.5, -0.22,
+        f"Tổng 19.464 cặp  ·  Train: {fmt_int(stats['gop3']['train']['total'])} (77,8%)  |  "
+        f"Dev: {fmt_int(stats['gop3']['dev']['total'])} (10,2%)  |  Test: {fmt_int(stats['gop3']['test']['total'])} (12,0%)",
+        transform=ax1.transAxes, ha="center", va="top",
+        fontsize=9.8, fontweight="bold", color="#0F766E",
+        bbox=dict(boxstyle="round,pad=0.45", facecolor="#F0FDFA", edgecolor="#99F6E4"),
+    )
+
+    # Phải: Cân bằng nhãn Trùng ý (1) / Khác ý (0) trên 5 nhóm chính (gọn, chữ to)
     axes_labels = [
         "Tổng thể\nTrain", "Tổng thể\nDev", "Tổng thể\nTest",
-        "Câu hỏi (?)\nTrain", "Câu hỏi (?)\nTest",
-        "Phủ định\nTrain", "Phủ định\nTest",
+        "Câu hỏi (?)\nTrain", "Phủ định\nTrain",
     ]
     pct_pos = [
         stats["gop3"]["train"]["l1"] / stats["gop3"]["train"]["total"] * 100,
         stats["gop3"]["dev"]["l1"] / stats["gop3"]["dev"]["total"] * 100,
         stats["gop3"]["test"]["l1"] / stats["gop3"]["test"]["total"] * 100,
         stats["gop3"]["train"]["q"][1] / sum(stats["gop3"]["train"]["q"].values()) * 100,
-        stats["gop3"]["test"]["q"][1] / sum(stats["gop3"]["test"]["q"].values()) * 100,
         stats["gop3"]["train"]["neg"][1] / sum(stats["gop3"]["train"]["neg"].values()) * 100,
-        stats["gop3"]["test"]["neg"][1] / sum(stats["gop3"]["test"]["neg"].values()) * 100,
     ]
     pct_neg = [100 - p for p in pct_pos]
     x2 = np.arange(len(axes_labels))
 
-    ax2.bar(x2, pct_pos, 0.58, label="Tỷ lệ Nhãn 1 (%)", color=C_POS, zorder=3)
-    ax2.bar(x2, pct_neg, 0.58, bottom=pct_pos, label="Tỷ lệ Nhãn 0 (%)", color=C_NEG, zorder=3)
-    ax2.axhline(50, color="#0F172A", linestyle="--", linewidth=1.1, zorder=4, label="Mốc cân bằng 50%")
+    ax2.bar(x2, pct_pos, 0.56, label="Trùng ý (Nhãn 1)", color=C_POS, zorder=3)
+    ax2.bar(x2, pct_neg, 0.56, bottom=pct_pos, label="Khác ý (Nhãn 0)", color=C_NEG, zorder=3)
+    ax2.axhline(50, color="#0F172A", linestyle="--", linewidth=1.3, zorder=4, label="Mốc 50%")
     style_ax(ax2)
     ax2.set_xticks(x2)
-    ax2.set_xticklabels(axes_labels, fontsize=8.2, fontweight="bold")
-    ax2.set_ylabel("Tỷ lệ nhãn (%)", fontsize=10)
-    ax2.set_ylim(0, 120)
-    ax2.set_title("Cân bằng Nhãn 0 / 1 sau khi gộp theo các trục kiểm chứng\n(Tổng thể, Câu hỏi ? và Phủ định)", fontsize=11, fontweight="bold", pad=10)
-    ax2.legend(frameon=False, fontsize=8.2, loc="upper right", ncol=2)
+    ax2.set_xticklabels(axes_labels, fontsize=10, fontweight="bold", color="#0F172A")
+    ax2.set_ylabel("Tỷ lệ nhãn (%)", fontsize=10.5, fontweight="bold")
+    ax2.set_ylim(0, 118)
+    ax2.set_title("Cân bằng Trùng ý / Khác ý sau khi gộp", fontsize=12.2, fontweight="bold", pad=12, color="#0F172A")
+    ax2.legend(frameon=False, fontsize=9.8, loc="upper center", ncol=3)
 
     for i, p in enumerate(pct_pos):
-        ax2.text(x2[i], p / 2, f"{p:.1f}%", ha="center", va="center", fontsize=8, fontweight="bold", color="white")
-        ax2.text(x2[i], p + (100 - p) / 2, f"{100 - p:.1f}%", ha="center", va="center", fontsize=8, fontweight="bold", color="white")
+        ax2.text(x2[i], p / 2, f"{p:.1f}%", ha="center", va="center", fontsize=10, fontweight="bold", color="white")
+        ax2.text(x2[i], p + (100 - p) / 2, f"{100 - p:.1f}%", ha="center", va="center", fontsize=10, fontweight="bold", color="white")
+
+    ax2.text(
+        0.5, -0.22,
+        "Kiểm chứng: 0% trùng lặp giữa Train – Dev – Test  ·  Câu hỏi cân tuyệt đối 50/50",
+        transform=ax2.transAxes, ha="center", va="top",
+        fontsize=9.8, fontweight="bold", color="#1D4ED8",
+        bbox=dict(boxstyle="round,pad=0.45", facecolor="#EFF6FF", edgecolor="#BFDBFE"),
+    )
 
     fig.suptitle(
-        f"SAU KHI LỌC & GỘP: data/gop_3_bo/ ({fmt_int(stats['gop3']['train']['total'])} Train / {fmt_int(stats['gop3']['dev']['total'])} Dev / {fmt_int(stats['gop3']['test']['total'])} Test)",
-        fontsize=13,
-        fontweight="bold",
-        y=0.98,
+        f"TẬP DỮ LIỆU SAU KHI GỘP ({fmt_int(tot_all)} cặp từ 3 bộ công khai + bổ sung phủ định kép)",
+        fontsize=14.8, fontweight="bold", y=0.97, color="#0F172A",
     )
-    plt.tight_layout(rect=[0, 0, 1, 0.92])
+    plt.tight_layout(rect=[0, 0.08, 1, 0.91])
     fig.savefig(OUT_DIR / "05_sau_ca_3_bo.png", dpi=300)
     plt.close(fig)
 
@@ -618,6 +646,118 @@ def plot_07_ai_double_neg() -> None:
     plt.close(fig)
 
 
+def plot_08_so_do_gop_3_bo(stats: dict) -> None:
+    """Ảnh 8: Sơ đồ quy trình xử lý & gộp 3 bộ dữ liệu (+ phủ định kép) rõ, dễ nhìn."""
+    fig, ax = plt.subplots(figsize=(15.5, 7.6), dpi=300)
+    ax.set_xlim(0, 100)
+    ax.set_ylim(0, 100)
+    ax.axis("off")
+
+    def draw_box(x, y, w, h, title, body, bg, border, title_color, body_color="#334155", title_fs=11.5, body_fs=9.8, title_ry=0.68, body_ry=0.30):
+        box = FancyBboxPatch(
+            (x, y), w, h,
+            boxstyle="round,pad=0.6,rounding_size=1.8",
+            facecolor=bg, edgecolor=border, linewidth=1.8, zorder=3,
+        )
+        ax.add_patch(box)
+        if body:
+            ax.text(x + w / 2, y + h * title_ry, title, ha="center", va="center",
+                    fontsize=title_fs, fontweight="bold", color=title_color, zorder=4)
+            ax.text(x + w / 2, y + h * body_ry, body, ha="center", va="center",
+                    fontsize=body_fs, color=body_color, linespacing=1.38, zorder=4)
+        else:
+            ax.text(x + w / 2, y + h / 2, title, ha="center", va="center",
+                    fontsize=title_fs, fontweight="bold", color=title_color, zorder=4)
+
+    def draw_arrow(x1, y1, x2, y2, color="#64748B", lw=2.0, rad=0.0):
+        arr = FancyArrowPatch(
+            (x1, y1), (x2, y2),
+            connectionstyle=f"arc3,rad={rad}",
+            arrowstyle="-|>,head_length=8,head_width=5",
+            color=color, linewidth=lw, zorder=2,
+        )
+        ax.add_patch(arr)
+
+    # Tiêu đề chính & nhãn 3 cột
+    ax.text(50, 95.5, "SƠ ĐỒ QUY TRÌNH XỬ LÝ & GỘP 3 BỘ DỮ LIỆU TIẾNG VIỆT",
+            ha="center", va="center", fontsize=16, fontweight="bold", color="#0F172A")
+    ax.text(15.5, 88.5, "1. NGUỒN DỮ LIỆU GỐC", ha="center", va="center",
+            fontsize=11.5, fontweight="bold", color="#475569")
+    ax.text(49.0, 88.5, "2. XỬ LÝ & LÀM SẠCH", ha="center", va="center",
+            fontsize=11.5, fontweight="bold", color="#475569")
+    ax.text(84.5, 88.5, "3. TẬP DỮ LIỆU SAU GỘP", ha="center", va="center",
+            fontsize=11.5, fontweight="bold", color="#475569")
+
+    # 4 hàng nguồn dữ liệu (y từ trên xuống)
+    rows_y = [67.5, 47.0, 26.5, 6.0]
+    row_h = 15.5
+
+    sources = [
+        ("ViePAWS  (11.062 cặp)", "Đảo vai trò, hành động, ngữ cảnh\nGốc đã cân ~50/50", "#EFF6FF", "#2563EB", "#1D4ED8"),
+        ("ViQP  (2.907 cụm câu hỏi)", "Câu hỏi tự nhiên đa miền\nGốc 100% Trùng ý, thiếu Dev", "#ECFDF5", "#059669", "#047857"),
+        ("ViANLI  (10.012 cặp)", "Phủ định & mâu thuẫn ngữ nghĩa\nGốc chia 3 lớp (chưa về 0/1)", "#FFFBEB", "#D97706", "#B45309"),
+        ("Phủ định kép  (180 tình huống)", "Bổ sung câu \"không thể không...\"\n(Chiếm 1,6% tập Train)", "#F5F3FF", "#7C3AED", "#6D28D9"),
+    ]
+    procs = [
+        ("Giữ nguyên 100% tập gốc", "Không sửa câu chữ hay nhãn\nTrain: 8.860 · Dev: 1.106 · Test: 1.096", "#F8FAFC", "#2563EB", "#1D4ED8"),
+        ("Chia cụm & ghép câu hỏi khác ý", "Tách theo cụm (0% lẫn câu)\nGhép cặp khác ý 1:1 → Cân 50/50", "#F8FAFC", "#059669", "#047857"),
+        ("Lọc bỏ Trung lập & quy đổi 0/1", "Trái nghĩa → Nhãn 0 (1.450 cặp)\nLọc chặt câu thật sự đồng nghĩa → 1", "#F8FAFC", "#D97706", "#B45309"),
+        ("Tạo bộ 3 đối chứng cân bằng", "Khẳng định ↔ Phủ định kép (Nhãn 1)\nPhủ định kép ↔ Phủ định đơn (Nhãn 0)", "#F8FAFC", "#7C3AED", "#6D28D9"),
+    ]
+
+    arrow_targets_y = [74.0, 67.5, 61.0, 54.5]
+    for idx, y0 in enumerate(rows_y):
+        st, sb, sbg, sbd, stc = sources[idx]
+        pt, pb, pbg, pbd, ptc = procs[idx]
+        draw_box(2.5, y0, 26.0, row_h, st, sb, sbg, sbd, stc)
+        draw_box(34.5, y0, 29.0, row_h, pt, pb, pbg, pbd, ptc)
+        # Mũi tên Cột 1 -> Cột 2
+        ym = y0 + row_h / 2
+        draw_arrow(29.2, ym, 33.8, ym, color=sbd, lw=2.2)
+        # Mũi tên Cột 2 -> Hộp gộp (Cột 3), tách đều đầu mũi tên
+        draw_arrow(64.2, ym, 70.8, arrow_targets_y[idx], color=sbd, lw=2.0, rad=0.0)
+
+    # Cột 3 - Hộp trên: Gộp & Kiểm soát cân bằng
+    draw_box(
+        71.5, 50.0, 26.0, 31.0,
+        "GỘP & KIỂM SOÁT CÂN BẰNG",
+        "• 0% trùng lặp Train – Dev – Test\n"
+        "• Cân bằng nhãn chung (~47% / 53%)\n"
+        "• Câu hỏi (?) cân tuyệt đối 50 / 50\n"
+        "• Phủ định cân đối 2 chiều\n"
+        "• 98,4% câu nguyên bản công khai",
+        "#F0FDFA", "#0F766E", "#0F766E", body_color="#1E293B", title_fs=11.5, body_fs=9.7,
+        title_ry=0.81, body_ry=0.39,
+    )
+
+    # Mũi tên xuống hộp kết quả cuối
+    draw_arrow(84.5, 49.2, 84.5, 41.5, color="#0F766E", lw=2.6)
+
+    # Cột 3 - Hộp dưới: Kết quả cuối cùng
+    tr_n = fmt_int(stats["gop3"]["train"]["total"])
+    dv_n = fmt_int(stats["gop3"]["dev"]["total"])
+    te_n = fmt_int(stats["gop3"]["test"]["total"])
+    all_n = fmt_int(stats["gop3"]["train"]["total"] + stats["gop3"]["dev"]["total"] + stats["gop3"]["test"]["total"])
+
+    draw_box(
+        71.5, 6.0, 26.0, 34.5,
+        f"TẬP DỮ LIỆU CHUẨN ({all_n} cặp)",
+        f"Train:  {tr_n} cặp  (77,8%)\n"
+        f"Dev:    {dv_n} cặp  (10,2%)\n"
+        f"Test:   {te_n} cặp  (12,0%)\n"
+        "──────────────────────\n"
+        "Tỷ trọng Train:\n"
+        "ViePAWS 58,5% · ViQP 31,7%\n"
+        "ViANLI 8,3% · Phủ định kép 1,6%",
+        "#0F172A", "#0F172A", "#FFFFFF", body_color="#E2E8F0", title_fs=11.8, body_fs=9.8,
+        title_ry=0.83, body_ry=0.40,
+    )
+
+    plt.tight_layout(pad=0.6)
+    fig.savefig(OUT_DIR / "08_so_do_gop_3_bo.png", dpi=300)
+    plt.close(fig)
+
+
 def main() -> None:
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     stats = load_all_stats()
@@ -628,7 +768,8 @@ def main() -> None:
     plot_05_sau_ca_3_bo(stats)
     plot_06_so_sanh_truoc_sau(stats)
     plot_07_ai_double_neg()
-    print("Đã xuất thành công 7 biểu đồ tại:", OUT_DIR)
+    plot_08_so_do_gop_3_bo(stats)
+    print("Đã xuất thành công 8 biểu đồ/sơ đồ tại:", OUT_DIR)
 
 
 if __name__ == "__main__":
