@@ -1,0 +1,18 @@
+{
+  "model_name": "vinai/phobert-base-v2",
+  "alias": "lan0_gop2bo",
+  "fine_tuned": false,
+  "stage": 0,
+  "seed": 42,
+  "device": "cuda",
+  "fp16": false,
+  "max_length": 256,
+  "truncation": "longest_first",
+  "symmetry_mode": "bidirectional_avg",
+  "temperature": 1.0,
+  "threshold": 0.5,
+  "data_dir": "data/gop2bo",
+  "checkpoint_dir": "artifacts\\gop2bo\\phobert_goc\\best",
+  "fingerprint": "c54c32c3c87f8cb906c20dfab093e170f75f72d233aaf430c7a0171f520a3e34",
+  "elapsed_seconds": 58.64
+}

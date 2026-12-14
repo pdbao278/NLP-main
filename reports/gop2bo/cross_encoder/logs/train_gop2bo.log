@@ -1,0 +1,108 @@
+[GOP2BO] Thiết bị: cuda (fp16=True, grad_ckpt=True) | Train=27307 (bidirectional=True) | Dev=1776 | label_smoothing=0.05 | type_weights={'np__role_permutation': 1.4, 'viqp__pos_neg': 1.4}
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 10298.09it/s]
+Bắt đầu Epoch 1/4 (batches=6827)...
+  [Epoch 1/4] step=400/6827 train_loss=0.6946
+  [Epoch 1/4] step=800/6827 train_loss=0.6917
+  [Epoch 1/4] step=1200/6827 train_loss=0.6777
+  [Epoch 1/4] step=1600/6827 train_loss=0.6415
+  [Epoch 1/4] step=2000/6827 train_loss=0.6036
+  [Epoch 1/4] step=2400/6827 train_loss=0.5674
+  [Epoch 1/4] step=2800/6827 train_loss=0.5359
+  [Epoch 1/4] step=3200/6827 train_loss=0.5106
+  [Eval ep1_step3414] loss=0.4993 | dev_AUC=0.9787 | dev_F1@0.5=0.9217 (P=0.9165, R=0.9269)
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  2.89it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  2.89it/s]
+    -> Best mới (ep1_step3414: roc_auc=0.9787, F1@0.5=0.9217) — lưu tại artifacts\gop2bo\cross_encoder\best
+  [Epoch 1/4] step=3600/6827 train_loss=0.4891
+  [Epoch 1/4] step=4000/6827 train_loss=0.4676
+  [Epoch 1/4] step=4400/6827 train_loss=0.4510
+  [Epoch 1/4] step=4800/6827 train_loss=0.4352
+  [Epoch 1/4] step=5200/6827 train_loss=0.4215
+  [Epoch 1/4] step=5600/6827 train_loss=0.4090
+  [Epoch 1/4] step=6000/6827 train_loss=0.3988
+  [Epoch 1/4] step=6400/6827 train_loss=0.3884
+  [Epoch 1/4] step=6800/6827 train_loss=0.3790
+  [Eval ep1_step6827] loss=0.3784 | dev_AUC=0.9868 | dev_F1@0.5=0.9419 (P=0.9597, R=0.9247)
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  2.28it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  2.28it/s]
+    -> Best mới (ep1_step6827: roc_auc=0.9868, F1@0.5=0.9419) — lưu tại artifacts\gop2bo\cross_encoder\best
+Xong Epoch 1 trong 513.1s
+Bắt đầu Epoch 2/4 (batches=6827)...
+  [Epoch 2/4] step=400/6827 train_loss=0.2046
+  [Epoch 2/4] step=800/6827 train_loss=0.2035
+  [Epoch 2/4] step=1200/6827 train_loss=0.2124
+  [Epoch 2/4] step=1600/6827 train_loss=0.2055
+  [Epoch 2/4] step=2000/6827 train_loss=0.2048
+  [Epoch 2/4] step=2400/6827 train_loss=0.2042
+  [Epoch 2/4] step=2800/6827 train_loss=0.2017
+  [Epoch 2/4] step=3200/6827 train_loss=0.1991
+  [Eval ep2_step3414] loss=0.1971 | dev_AUC=0.9874 | dev_F1@0.5=0.9466 (P=0.9324, R=0.9612)
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:01<00:00,  1.08s/it]Writing model shards: 100%|██████████| 1/1 [00:01<00:00,  1.08s/it]
+    -> Best mới (ep2_step3414: roc_auc=0.9874, F1@0.5=0.9466) — lưu tại artifacts\gop2bo\cross_encoder\best
+  [Epoch 2/4] step=3600/6827 train_loss=0.1982
+  [Epoch 2/4] step=4000/6827 train_loss=0.1965
+  [Epoch 2/4] step=4400/6827 train_loss=0.1952
+  [Epoch 2/4] step=4800/6827 train_loss=0.1951
+  [Epoch 2/4] step=5200/6827 train_loss=0.1950
+  [Epoch 2/4] step=5600/6827 train_loss=0.1940
+  [Epoch 2/4] step=6000/6827 train_loss=0.1932
+  [Epoch 2/4] step=6400/6827 train_loss=0.1913
+  [Epoch 2/4] step=6800/6827 train_loss=0.1892
+  [Eval ep2_step6827] loss=0.1892 | dev_AUC=0.9877 | dev_F1@0.5=0.9508 (P=0.9428, R=0.9589)
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.45it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.45it/s]
+    -> Best mới (ep2_step6827: roc_auc=0.9877, F1@0.5=0.9508) — lưu tại artifacts\gop2bo\cross_encoder\best
+Xong Epoch 2 trong 944.7s
+Bắt đầu Epoch 3/4 (batches=6827)...
+  [Epoch 3/4] step=400/6827 train_loss=0.1536
+  [Epoch 3/4] step=800/6827 train_loss=0.1523
+  [Epoch 3/4] step=1200/6827 train_loss=0.1519
+  [Epoch 3/4] step=1600/6827 train_loss=0.1507
+  [Epoch 3/4] step=2000/6827 train_loss=0.1490
+  [Epoch 3/4] step=2400/6827 train_loss=0.1502
+  [Epoch 3/4] step=2800/6827 train_loss=0.1503
+  [Epoch 3/4] step=3200/6827 train_loss=0.1502
+  [Eval ep3_step3414] loss=0.1495 | dev_AUC=0.9890 | dev_F1@0.5=0.9522 (P=0.9500, R=0.9543)
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.97it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.97it/s]
+    -> Best mới (ep3_step3414: roc_auc=0.9890, F1@0.5=0.9522) — lưu tại artifacts\gop2bo\cross_encoder\best
+  [Epoch 3/4] step=3600/6827 train_loss=0.1501
+  [Epoch 3/4] step=4000/6827 train_loss=0.1482
+  [Epoch 3/4] step=4400/6827 train_loss=0.1476
+  [Epoch 3/4] step=4800/6827 train_loss=0.1468
+  [Epoch 3/4] step=5200/6827 train_loss=0.1463
+  [Epoch 3/4] step=5600/6827 train_loss=0.1461
+  [Epoch 3/4] step=6000/6827 train_loss=0.1454
+  [Epoch 3/4] step=6400/6827 train_loss=0.1457
+  [Epoch 3/4] step=6800/6827 train_loss=0.1456
+  [Eval ep3_step6827] loss=0.1455 | dev_AUC=0.9881 | dev_F1@0.5=0.9524 (P=0.9573, R=0.9475)
+Xong Epoch 3 trong 532.2s
+Bắt đầu Epoch 4/4 (batches=6827)...
+  [Epoch 4/4] step=400/6827 train_loss=0.1375
+  [Epoch 4/4] step=800/6827 train_loss=0.1306
+  [Epoch 4/4] step=1200/6827 train_loss=0.1315
+  [Epoch 4/4] step=1600/6827 train_loss=0.1302
+  [Epoch 4/4] step=2000/6827 train_loss=0.1293
+  [Epoch 4/4] step=2400/6827 train_loss=0.1305
+  [Epoch 4/4] step=2800/6827 train_loss=0.1297
+  [Epoch 4/4] step=3200/6827 train_loss=0.1291
+  [Eval ep4_step3414] loss=0.1285 | dev_AUC=0.9893 | dev_F1@0.5=0.9538 (P=0.9522, R=0.9555)
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.78it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.78it/s]
+    -> Best mới (ep4_step3414: roc_auc=0.9893, F1@0.5=0.9538) — lưu tại artifacts\gop2bo\cross_encoder\best
+  [Epoch 4/4] step=3600/6827 train_loss=0.1280
+  [Epoch 4/4] step=4000/6827 train_loss=0.1279
+  [Epoch 4/4] step=4400/6827 train_loss=0.1281
+  [Epoch 4/4] step=4800/6827 train_loss=0.1279
+  [Epoch 4/4] step=5200/6827 train_loss=0.1285
+  [Epoch 4/4] step=5600/6827 train_loss=0.1286
+  [Epoch 4/4] step=6000/6827 train_loss=0.1285
+  [Epoch 4/4] step=6400/6827 train_loss=0.1285
+  [Epoch 4/4] step=6800/6827 train_loss=0.1282
+  [Eval ep4_step6827] loss=0.1283 | dev_AUC=0.9884 | dev_F1@0.5=0.9537 (P=0.9553, R=0.9521)
+Xong Epoch 4 trong 550.7s
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]Loading weights: 100%|██████████| 201/201 [00:00<00:00, 13327.46it/s]
+
+=== HOÀN TẤT HUẤN LUYỆN GOP2BO (train=42.4m, eval=35.1s) ===
+Best=ep4_step3414 | T=1.1559 | thr=0.4029 (khoảng [0.35, 0.65])
+
+[test] (n=2096): Acc=0.9609 | P=0.9522 | R=0.9704 | F1=0.9612 | AUC=0.9889 | PR-AUC=0.9814 | ECE=0.0085 | TP=1015 FP=51 TN=999 FN=31
+
+[test_viepaws] (n=1096): Acc=0.9453 | P=0.9355 | R=0.9560 | F1=0.9457 | AUC=0.9816 | PR-AUC=0.9697 | ECE=0.0155 | TP=522 FP=36 TN=514 FN=24
+
+[test_viqp] (n=1000): Acc=0.9780 | P=0.9705 | R=0.9860 | F1=0.9782 | AUC=0.9930 | PR-AUC=0.9830 | ECE=0.0196 | TP=493 FP=15 TN=485 FN=7
