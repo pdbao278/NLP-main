@@ -1,0 +1,24 @@
+seed: 42
+
+preprocessing:
+  use_word_segmentation: true
+  lowercase: false
+  prefix: ""
+  tokenizer_backend: "pyvi"
+
+model:
+  stage: 0
+  backbone_name: "vinai/phobert-base-v2"
+  max_length: 256
+  truncation: "longest_first"
+  symmetry_mode: "bidirectional_avg"
+  fp16: false
+  output_dir: "artifacts/lan1_viepaws/phobert_goc"
+  best_model_dir: "artifacts/lan1_viepaws/phobert_goc/best"
+
+data:
+  data_dir: "data/lan1"
+
+evaluation:
+  batch_size: 8
+  reports_dir: "reports/lan1_viepaws/phobert_goc"

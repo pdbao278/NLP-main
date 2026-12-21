@@ -1,0 +1,23 @@
+seed: 42
+
+preprocessing:
+  use_word_segmentation: true
+  lowercase: false
+  prefix: ""
+  tokenizer_backend: "pyvi"
+
+data:
+  data_dir: "data/lan1"
+
+tfidf:
+  ngram_range: [1, 2]
+  sublinear_tf: true
+  lowercase: true
+  token_pattern: '(?u)\b\w+\b'
+
+model:
+  artifacts_dir: "artifacts/lan1_viepaws/tfidf"
+  vectorizer_file: "tfidf_vectorizer.joblib"
+
+evaluation:
+  reports_dir: "reports/lan1_viepaws/so_sanh_4_mo_hinh"

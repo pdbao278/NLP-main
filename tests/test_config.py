@@ -7,12 +7,15 @@ import pytest
 import yaml
 
 from src.config import (
-    AppConfig,
+    BiEncoderConfig,
     CrossEncoderAppConfig,
     CrossEncoderRuntimeConfig,
+    TfidfConfig,
+    load_bi_encoder_config,
     load_config,
     load_cross_encoder_config,
     load_cross_encoder_runtime_config,
+    load_tfidf_config,
 )
 
 
@@ -334,3 +337,76 @@ def test_load_cross_encoder_runtime_config_supports_v2() -> None:
     assert v2_cfg.symmetry_mode == "bidirectional_avg"
     assert v2_cfg.best_model_dir == "artifacts/lan1_viepaws/cross_encoder_v2/best"
     assert v2_cfg.fp16 is True
+
+
+def test_load_cross_encoder_runtime_config_supports_phobert_goc() -> None:
+    cfg = load_cross_encoder_runtime_config("configs/lan1_viepaws/phobert_goc.yaml")
+    assert isinstance(cfg, CrossEncoderRuntimeConfig)
+    assert cfg.preprocessing.tokenizer_backend == "pyvi"
+    assert cfg.symmetry_mode == "bidirectional_avg"
+    assert cfg.best_model_dir == "artifacts/lan1_viepaws/phobert_goc/best"
+    assert cfg.fp16 is False
+
+
+def test_load_bi_encoder_config_from_repo() -> None:
+    cfg = load_bi_encoder_config("configs/lan1_viepaws/bi_encoder.yaml")
+    assert isinstance(cfg, BiEncoderConfig)
+    assert cfg.seed == 42
+    assert cfg.model.backbone_name == "bkai-foundation-models/vietnamese-bi-encoder"
+    assert cfg.model.max_seq_length == 256
+    assert cfg.training.epochs == 4
+    assert cfg.training.margin == 0.5
+    assert cfg.data_dir == "data/lan1"
+
+
+@pytest.mark.parametrize(
+    ("section", "field", "bad_value", "pattern"),
+    [
+        ("data", "data_dir", "  ", "data_dir"),
+        ("training", "epochs", 0, "epochs"),
+        ("training", "grad_accum_steps", 0, "grad_accum_steps"),
+        ("training", "margin", 0.0, "margin"),
+        ("evaluation", "batch_size", 0, "evaluation.batch_size"),
+    ],
+)
+def test_load_bi_encoder_config_rejects_invalid_values(
+    tmp_path: Path, section: str, field: str, bad_value: Any, pattern: str
+) -> None:
+    raw = yaml.safe_load(Path("configs/lan1_viepaws/bi_encoder.yaml").read_text(encoding="utf-8"))
+    raw[section][field] = bad_value
+    cfg_path = _write_yaml(tmp_path, raw)
+
+    with pytest.raises(ValueError, match=pattern):
+        load_bi_encoder_config(cfg_path)
+
+
+def test_load_tfidf_config_from_repo() -> None:
+    cfg = load_tfidf_config("configs/lan1_viepaws/tfidf.yaml")
+    assert isinstance(cfg, TfidfConfig)
+    assert cfg.seed == 42
+    assert cfg.preprocessing.tokenizer_backend == "pyvi"
+    assert cfg.tfidf.ngram_range == (1, 2)
+    assert cfg.tfidf.sublinear_tf is True
+    assert cfg.model.artifacts_dir == "artifacts/lan1_viepaws/tfidf"
+    assert cfg.data_dir == "data/lan1"
+
+
+@pytest.mark.parametrize(
+    ("section", "field", "bad_value", "pattern"),
+    [
+        ("data", "data_dir", "", "data_dir"),
+        ("tfidf", "ngram_range", [2, 1], "ngram_range"),
+        ("tfidf", "ngram_range", [1], "ngram_range"),
+        ("tfidf", "token_pattern", " ", "token_pattern"),
+        ("model", "vectorizer_file", "", "vectorizer_file"),
+    ],
+)
+def test_load_tfidf_config_rejects_invalid_values(
+    tmp_path: Path, section: str, field: str, bad_value: Any, pattern: str
+) -> None:
+    raw = yaml.safe_load(Path("configs/lan1_viepaws/tfidf.yaml").read_text(encoding="utf-8"))
+    raw[section][field] = bad_value
+    cfg_path = _write_yaml(tmp_path, raw)
+
+    with pytest.raises(ValueError, match=pattern):
+        load_tfidf_config(cfg_path)

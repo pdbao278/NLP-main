@@ -30,6 +30,7 @@ from sklearn.metrics import (
 from torch.utils.data import DataLoader, Dataset
 from transformers import get_linear_schedule_with_warmup
 
+from src.config import load_bi_encoder_config, load_tfidf_config
 from src.cross_encoder import PhoBERTCrossEncoder
 from src.preprocessing import TextPreprocessor
 from src.train_cross_encoder_v2 import load_v2_config
@@ -193,6 +194,11 @@ def evaluate_tfidf(
     train_items: list[PairItem],
     dev_items: list[PairItem],
     test_items: list[PairItem],
+    *,
+    ngram_range: tuple[int, int] = (1, 2),
+    sublinear_tf: bool = True,
+    lowercase: bool = True,
+    token_pattern: str = r"(?u)\b\w+\b",
 ) -> dict[str, Any]:
     """Fit TF-IDF trên train.json, chọn ngưỡng trên dev.json và đánh giá trên test.json."""
     print("\n=== [1/4] Đánh giá TF-IDF + Cosine Similarity ===", flush=True)
@@ -204,10 +210,10 @@ def evaluate_tfidf(
     corpus = list(seen_corpus.keys())
 
     vectorizer = TfidfVectorizer(
-        ngram_range=(1, 2),
-        sublinear_tf=True,
-        lowercase=True,
-        token_pattern=r"(?u)\b\w+\b",
+        ngram_range=ngram_range,
+        sublinear_tf=sublinear_tf,
+        lowercase=lowercase,
+        token_pattern=token_pattern,
     )
     t_fit0 = time.perf_counter()
     vectorizer.fit(corpus)
@@ -299,16 +305,18 @@ def evaluate_bi_encoder_zeroshot(
     dev_items: list[PairItem],
     test_items: list[PairItem],
     *,
+    model_name: str = BI_ENCODER_MODEL,
+    max_seq_length: int = 256,
     device: str,
     eval_batch_size: int,
 ) -> dict[str, Any]:
     """Đánh giá Bi-Encoder Zero-shot (chỉnh ngưỡng tối ưu F1 trên dev.json)."""
     print(
-        f"\n=== [2/4] Đánh giá Bi-Encoder Zero-shot ({BI_ENCODER_MODEL}) trên {device} ===",
+        f"\n=== [2/4] Đánh giá Bi-Encoder Zero-shot ({model_name}) trên {device} ===",
         flush=True,
     )
-    model = SentenceTransformer(BI_ENCODER_MODEL, device=device)
-    model.max_seq_length = 256
+    model = SentenceTransformer(model_name, device=device)
+    model.max_seq_length = max_seq_length
     model.eval()
 
     # Warm-up GPU
@@ -344,7 +352,7 @@ def evaluate_bi_encoder_zeroshot(
     return {
         "key": "bi_encoder_zeroshot",
         "display_name": "Bi-Encoder (Zero-shot)",
-        "model_name": BI_ENCODER_MODEL,
+        "model_name": model_name,
         "architecture": "bi-encoder",
         "fine_tuned": False,
         "device": device,
@@ -386,6 +394,8 @@ def train_and_evaluate_bi_encoder(
     *,
     output_dir: Path,
     device: str,
+    model_name: str = BI_ENCODER_MODEL,
+    max_seq_length: int = 256,
     seed: int = 42,
     epochs: int = 4,
     batch_size: int = 8,
@@ -415,15 +425,15 @@ def train_and_evaluate_bi_encoder(
             best_dev_auc = float(saved.get("best_dev_roc_auc", -1.0))
     else:
         print(
-            f"\n=== [3/4] Fine-tune Bi-Encoder ({BI_ENCODER_MODEL}) trên data/lan1/train.json ===",
+            f"\n=== [3/4] Fine-tune Bi-Encoder ({model_name}) trên data/lan1/train.json ===",
             flush=True,
         )
         set_seed(seed)
         output_dir.mkdir(parents=True, exist_ok=True)
         best_dir.mkdir(parents=True, exist_ok=True)
 
-        model = SentenceTransformer(BI_ENCODER_MODEL, device=device)
-        model.max_seq_length = 256
+        model = SentenceTransformer(model_name, device=device)
+        model.max_seq_length = max_seq_length
         first_module = model[0]
         if hasattr(first_module, "auto_model") and hasattr(
             first_module.auto_model, "gradient_checkpointing_enable"
@@ -568,7 +578,7 @@ def train_and_evaluate_bi_encoder(
 
         train_elapsed = time.perf_counter() - t_train0
         train_summary = {
-            "base_model": BI_ENCODER_MODEL,
+            "base_model": model_name,
             "data_dir": "data/lan1",
             "seed": seed,
             "epochs": epochs,
@@ -596,7 +606,7 @@ def train_and_evaluate_bi_encoder(
 
     # Nạp checkpoint tốt nhất để hiệu chỉnh ngưỡng trên dev & đánh giá chính thức trên test
     best_model = SentenceTransformer(str(best_dir), device=device)
-    best_model.max_seq_length = 256
+    best_model.max_seq_length = max_seq_length
     best_model.eval()
 
     # Warm-up
@@ -632,7 +642,7 @@ def train_and_evaluate_bi_encoder(
     return {
         "key": "bi_encoder_finetuned",
         "display_name": "Bi-Encoder (Fine-tuned)",
-        "model_name": BI_ENCODER_MODEL,
+        "model_name": model_name,
         "checkpoint_dir": str(best_dir),
         "architecture": "bi-encoder",
         "fine_tuned": True,
@@ -1264,32 +1274,42 @@ def main() -> None:
         help="Đường dẫn cấu hình Cross-Encoder v2 (dùng chung data_dir và preprocessing).",
     )
     parser.add_argument(
+        "--tfidf-config",
+        default="configs/lan1_viepaws/tfidf.yaml",
+        help="Đường dẫn cấu hình TF-IDF baseline.",
+    )
+    parser.add_argument(
+        "--bi-config",
+        default="configs/lan1_viepaws/bi_encoder.yaml",
+        help="Đường dẫn cấu hình Bi-Encoder.",
+    )
+    parser.add_argument(
         "--reports-dir",
         default="reports/lan1_viepaws/so_sanh_4_mo_hinh",
         help="Thư mục lưu JSON kết quả, báo cáo Markdown và biểu đồ.",
     )
     parser.add_argument(
         "--bi-output-dir",
-        default="artifacts/lan1_viepaws/bi_encoder",
-        help="Thư mục lưu checkpoint Bi-Encoder sau khi fine-tune.",
+        default=None,
+        help="Thư mục lưu checkpoint Bi-Encoder sau khi fine-tune (mặc định lấy từ --bi-config).",
     )
     parser.add_argument(
         "--bi-epochs",
         type=int,
-        default=4,
-        help="Số epoch fine-tune Bi-Encoder.",
+        default=None,
+        help="Số epoch fine-tune Bi-Encoder (mặc định lấy từ --bi-config).",
     )
     parser.add_argument(
         "--bi-batch-size",
         type=int,
-        default=8,
-        help="Batch size mỗi bước train Bi-Encoder.",
+        default=None,
+        help="Batch size mỗi bước train Bi-Encoder (mặc định lấy từ --bi-config).",
     )
     parser.add_argument(
         "--bi-grad-accum",
         type=int,
-        default=4,
-        help="Số bước tích lũy gradient cho Bi-Encoder.",
+        default=None,
+        help="Số bước tích lũy gradient cho Bi-Encoder (mặc định lấy từ --bi-config).",
     )
     parser.add_argument(
         "--skip-bi-train",
@@ -1329,6 +1349,8 @@ def main() -> None:
         return
 
     cfg = load_v2_config(args.config)
+    tfidf_cfg = load_tfidf_config(args.tfidf_config)
+    bi_cfg = load_bi_encoder_config(args.bi_config)
     set_seed(cfg.seed)
     device = "cuda" if torch.cuda.is_available() else "cpu"
     gpu_name = torch.cuda.get_device_name(0) if device == "cuda" else "CPU"
@@ -1347,21 +1369,46 @@ def main() -> None:
         flush=True,
     )
 
-    res_tfidf = evaluate_tfidf(train_items, dev_items, test_items)
+    res_tfidf = evaluate_tfidf(
+        train_items,
+        dev_items,
+        test_items,
+        ngram_range=tfidf_cfg.tfidf.ngram_range,
+        sublinear_tf=tfidf_cfg.tfidf.sublinear_tf,
+        lowercase=tfidf_cfg.tfidf.lowercase,
+        token_pattern=tfidf_cfg.tfidf.token_pattern,
+    )
     res_bi_zs = evaluate_bi_encoder_zeroshot(
-        dev_items, test_items, device=device, eval_batch_size=32
+        dev_items,
+        test_items,
+        model_name=bi_cfg.model.backbone_name,
+        max_seq_length=bi_cfg.model.max_seq_length,
+        device=device,
+        eval_batch_size=bi_cfg.evaluation.batch_size,
     )
     res_bi_ft = train_and_evaluate_bi_encoder(
         train_items,
         dev_items,
         test_items,
-        output_dir=Path(args.bi_output_dir),
+        output_dir=Path(args.bi_output_dir or bi_cfg.model.output_dir),
         device=device,
-        seed=cfg.seed,
-        epochs=args.bi_epochs,
-        batch_size=args.bi_batch_size,
-        grad_accum_steps=args.bi_grad_accum,
-        eval_batch_size=32,
+        model_name=bi_cfg.model.backbone_name,
+        max_seq_length=bi_cfg.model.max_seq_length,
+        seed=bi_cfg.seed,
+        epochs=args.bi_epochs if args.bi_epochs is not None else bi_cfg.training.epochs,
+        batch_size=(
+            args.bi_batch_size if args.bi_batch_size is not None else bi_cfg.training.batch_size
+        ),
+        grad_accum_steps=(
+            args.bi_grad_accum
+            if args.bi_grad_accum is not None
+            else bi_cfg.training.grad_accum_steps
+        ),
+        lr=bi_cfg.training.learning_rate,
+        weight_decay=bi_cfg.training.weight_decay,
+        warmup_ratio=bi_cfg.training.warmup_ratio,
+        margin=bi_cfg.training.margin,
+        eval_batch_size=bi_cfg.evaluation.batch_size,
         skip_train_if_exists=args.skip_bi_train,
     )
     res_ce = evaluate_cross_encoder(args.config, preprocessor, dev_items, test_items, device=device)
