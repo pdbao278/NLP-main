@@ -14,7 +14,7 @@ if str(_PROJECT_ROOT) not in sys.path:
 from app.client import ApiClientError, DetectorApiClient  # noqa: E402
 
 DEFAULT_API_URL = os.getenv("VIQP_API_URL", "http://127.0.0.1:8000")
-DEFAULT_THRESHOLD = 0.4083
+DEFAULT_THRESHOLD = 0.4269
 
 
 def fetch_backend_health(client: DetectorApiClient) -> tuple[dict[str, Any] | None, str | None]:

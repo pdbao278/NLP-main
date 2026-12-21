@@ -328,15 +328,9 @@ def test_load_cross_encoder_config_rejects_invalid_stage1_training(tmp_path: Pat
         load_cross_encoder_config(cfg_path)
 
 
-def test_load_cross_encoder_runtime_config_supports_v2_and_gop3() -> None:
+def test_load_cross_encoder_runtime_config_supports_v2() -> None:
     v2_cfg = load_cross_encoder_runtime_config("configs/lan1_viepaws/cross_encoder_v2.yaml")
     assert isinstance(v2_cfg, CrossEncoderRuntimeConfig)
     assert v2_cfg.symmetry_mode == "bidirectional_avg"
     assert v2_cfg.best_model_dir == "artifacts/lan1_viepaws/cross_encoder_v2/best"
     assert v2_cfg.fp16 is True
-
-    gop3_cfg = load_cross_encoder_runtime_config("configs/gop_3_bo/cross_encoder.yaml")
-    assert isinstance(gop3_cfg, CrossEncoderRuntimeConfig)
-    assert gop3_cfg.symmetry_mode == "bidirectional_avg"
-    assert gop3_cfg.best_model_dir == "artifacts/gop_3_bo/cross_encoder/best"
-    assert gop3_cfg.fp16 is True

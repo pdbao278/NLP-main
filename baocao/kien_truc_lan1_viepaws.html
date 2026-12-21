@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kiến trúc Mô hình — lan1_viepaws (PhoBERT Cross-Encoder v2)</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: #FFFFFF;
+      color: #0F172A;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      width: 100%;
+      max-width: 1560px;
+      margin: 0 auto;
+      padding: 20px;
+    }
+    .diagram-frame {
+      width: 100%;
+      overflow-x: auto;
+      border-radius: 12px;
+      border: 1px solid #E2E8F0;
+      background-color: #FFFFFF;
+      padding: 12px;
+    }
+    .diagram-svg {
+      width: 100%;
+      min-width: 1180px;
+      height: auto;
+      display: block;
+      background-color: #FFFFFF;
+    }
+    .caption {
+      margin: 12px 0 0 0;
+      font-size: 13px;
+      line-height: 1.5;
+      text-align: center;
+      color: #475569;
+    }
+    .caption strong,
+    .caption code {
+      color: #0F172A;
+    }
+    .caption code {
+      font-family: Consolas, "Courier New", monospace;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="diagram-frame">
+      <svg viewBox="0 0 1524 508" class="diagram-svg" role="img" aria-label="Sơ đồ kiến trúc 5 cột lan1_viepaws">
+        <defs>
+          <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+            <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#334155" />
+          </marker>
+        </defs>
+
+        <!-- Nền trắng tuyệt đối -->
+        <rect x="0" y="0" width="1524" height="508" fill="#FFFFFF" />
+
+        <!-- ==================== CỘT 01 · ĐẦU VÀO (Slate) ==================== -->
+        <rect x="12" y="12" width="186" height="484" rx="14" fill="#F8FAFC" stroke="#64748B" stroke-width="1.5" />
+        <text x="105" y="36" text-anchor="middle" fill="#1E293B" font-size="13" font-weight="700">01 · ĐẦU VÀO</text>
+        <text x="105" y="56" text-anchor="middle" fill="#475569" font-size="12">Văn bản tiếng Việt</text>
+
+        <!-- CÂU A -->
+        <rect x="24" y="74" width="162" height="176" rx="10" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.2" />
+        <text x="36" y="114" fill="#0F172A" font-size="13" font-weight="700">CÂU A (s₁)</text>
+        <text x="36" y="142" fill="#1E293B" font-size="12">"Phụ nữ nhận ít</text>
+        <text x="36" y="162" fill="#1E293B" font-size="12">lương hơn đàn ông."</text>
+        <text x="36" y="196" fill="#64748B" font-size="12">Câu gốc thứ nhất</text>
+
+        <!-- CÂU B -->
+        <rect x="24" y="278" width="162" height="176" rx="10" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.2" />
+        <text x="36" y="318" fill="#0F172A" font-size="13" font-weight="700">CÂU B (s₂)</text>
+        <text x="36" y="346" fill="#1E293B" font-size="12">"Đàn ông nhận ít</text>
+        <text x="36" y="366" fill="#1E293B" font-size="12">lương hơn phụ nữ."</text>
+        <text x="36" y="400" fill="#64748B" font-size="12">Câu gốc thứ hai</text>
+
+        <!-- Mũi tên 01 -> 02 -->
+        <line x1="186" y1="162" x2="232" y2="162" stroke="#334155" stroke-width="1.5" marker-end="url(#arr)" />
+        <line x1="186" y1="366" x2="232" y2="366" stroke="#334155" stroke-width="1.5" marker-end="url(#arr)" />
+
+        <!-- ==================== CỘT 02 · TIỀN XỬ LÝ & BPE (Sky Blue) ==================== -->
+        <rect x="220" y="12" width="230" height="484" rx="14" fill="#F0F9FF" stroke="#0284C7" stroke-width="1.5" />
+        <text x="335" y="36" text-anchor="middle" fill="#0369A1" font-size="13" font-weight="700">02 · TIỀN XỬ LÝ &amp; BPE</text>
+        <text x="335" y="56" text-anchor="middle" fill="#0369A1" font-size="12" opacity="0.85">NFC · pyvi · PhoBERT BPE</text>
+
+        <!-- CHIỀU THUẬN (A, B) -->
+        <rect x="234" y="74" width="202" height="176" rx="10" fill="#FFFFFF" stroke="#7DD3FC" stroke-width="1.2" />
+        <text x="335" y="104" text-anchor="middle" fill="#0369A1" font-size="13" font-weight="700">CHIỀU THUẬN (A, B)</text>
+        <text x="335" y="128" text-anchor="middle" fill="#475569" font-size="12">pyvi tách từ · giữ hoa/thường</text>
+        <text x="335" y="156" text-anchor="middle" fill="#0F172A" font-size="12" font-weight="600">&lt;s&gt; Phụ_nữ ... &lt;/s&gt;&lt;/s&gt;</text>
+        <text x="335" y="175" text-anchor="middle" fill="#0F172A" font-size="12" font-weight="600">Đàn_ông ... &lt;/s&gt;</text>
+        <text x="335" y="204" text-anchor="middle" fill="#0284C7" font-size="12" font-weight="600">[0, ..., 2, 2, ..., 2]</text>
+        <text x="335" y="230" text-anchor="middle" fill="#64748B" font-size="12">max_len = 256 · longest_first</text>
+
+        <!-- CHIỀU NGHỊCH (B, A) -->
+        <rect x="234" y="278" width="202" height="176" rx="10" fill="#FFFFFF" stroke="#7DD3FC" stroke-width="1.2" />
+        <text x="335" y="308" text-anchor="middle" fill="#0369A1" font-size="13" font-weight="700">CHIỀU NGHỊCH (B, A)</text>
+        <text x="335" y="332" text-anchor="middle" fill="#475569" font-size="12">Hoán vị cặp (bidirectional)</text>
+        <text x="335" y="360" text-anchor="middle" fill="#0F172A" font-size="12" font-weight="600">&lt;s&gt; Đàn_ông ... &lt;/s&gt;&lt;/s&gt;</text>
+        <text x="335" y="379" text-anchor="middle" fill="#0F172A" font-size="12" font-weight="600">Phụ_nữ ... &lt;/s&gt;</text>
+        <text x="335" y="408" text-anchor="middle" fill="#0284C7" font-size="12" font-weight="600">[0, ..., 2, 2, ..., 2]</text>
+        <text x="335" y="434" text-anchor="middle" fill="#64748B" font-size="12">Fast-path: s₁' = s₂' ⇒ 1.0</text>
+
+        <!-- Mũi tên 02 -> 03A & 03B -->
+        <path d="M 436 162 L 463 162 L 463 137 L 486 137" fill="none" stroke="#334155" stroke-width="1.5" marker-end="url(#arr)" />
+        <path d="M 436 366 L 463 366 L 463 393 L 486 393" fill="none" stroke="#334155" stroke-width="1.5" marker-end="url(#arr)" />
+
+        <!-- ==================== CỘT 03A · NHÁNH THUẬN (Royal Blue) ==================== -->
+        <rect x="476" y="12" width="454" height="224" rx="14" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.5" />
+        <text x="703" y="36" text-anchor="middle" fill="#1E40AF" font-size="13" font-weight="700">03A · NHÁNH THUẬN (A, B) — PHOBERT-BASE-V2</text>
+
+        <!-- 03A-1 -->
+        <rect x="488" y="50" width="156" height="172" rx="10" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1.2" />
+        <text x="566" y="76" text-anchor="middle" fill="#1E3A8A" font-size="12" font-weight="700">EMBEDDING +</text>
+        <text x="566" y="92" text-anchor="middle" fill="#1E3A8A" font-size="12" font-weight="700">TRANSFORMER</text>
+        <text x="566" y="120" text-anchor="middle" fill="#475569" font-size="12">Word (64k) + Pos (258)</text>
+        <text x="566" y="140" text-anchor="middle" fill="#0F172A" font-size="12">Transformer ×12</text>
+        <text x="566" y="160" text-anchor="middle" fill="#0F172A" font-size="12">12 heads · 64d</text>
+        <text x="566" y="180" text-anchor="middle" fill="#2563EB" font-size="12" font-weight="600">Full Cross-Attention</text>
+        <text x="566" y="200" text-anchor="middle" fill="#475569" font-size="12">FFN 768→3072→768</text>
+
+        <line x1="644" y1="136" x2="658" y2="136" stroke="#334155" stroke-width="1.4" marker-end="url(#arr)" />
+
+        <!-- 03A-2 -->
+        <rect x="660" y="50" width="116" height="172" rx="10" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1.2" />
+        <text x="718" y="96" text-anchor="middle" fill="#1E3A8A" font-size="12" font-weight="700">CLS POOLING</text>
+        <text x="718" y="124" text-anchor="middle" fill="#475569" font-size="12">Token &lt;s&gt;</text>
+        <text x="718" y="150" text-anchor="middle" fill="#0F172A" font-size="12">h = hidden[:, 0]</text>
+        <text x="718" y="178" text-anchor="middle" fill="#1D4ED8" font-size="12" font-weight="700">h_AB ∈ ℝ^768</text>
+
+        <line x1="776" y1="136" x2="790" y2="136" stroke="#334155" stroke-width="1.4" marker-end="url(#arr)" />
+
+        <!-- 03A-3 -->
+        <rect x="792" y="50" width="126" height="172" rx="10" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1.2" />
+        <text x="855" y="80" text-anchor="middle" fill="#1E3A8A" font-size="12" font-weight="700">CLASSIFIER</text>
+        <text x="855" y="96" text-anchor="middle" fill="#1E3A8A" font-size="12" font-weight="700">HEAD (θ̂)</text>
+        <text x="855" y="122" text-anchor="middle" fill="#475569" font-size="12">Drop(0.1)</text>
+        <text x="855" y="141" text-anchor="middle" fill="#0F172A" font-size="12">Linear(768→768)</text>
+        <text x="855" y="160" text-anchor="middle" fill="#475569" font-size="12">Tanh → Drop(0.1)</text>
+        <text x="855" y="179" text-anchor="middle" fill="#0F172A" font-size="12">Linear(768→2)</text>
+        <text x="855" y="205" text-anchor="middle" fill="#1D4ED8" font-size="12" font-weight="700">z_AB ∈ ℝ²</text>
+
+        <!-- Dải chia sẻ trọng số ở giữa 03A & 03B -->
+        <rect x="526" y="242" width="354" height="24" rx="12" fill="#DBEAFE" stroke="#93C5FD" stroke-width="1" />
+        <text x="703" y="258" text-anchor="middle" fill="#1E40AF" font-size="12" font-weight="600">
+          ⇅ Chia sẻ trọng số θ̂ (Weighted CE w_role=1.4 + LS=0.05) ⇅
+        </text>
+
+        <!-- ==================== CỘT 03B · NHÁNH NGHỊCH (Royal Blue) ==================== -->
+        <rect x="476" y="272" width="454" height="224" rx="14" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.5" />
+        <text x="703" y="296" text-anchor="middle" fill="#1E40AF" font-size="13" font-weight="700">03B · NHÁNH NGHỊCH (B, A) — CHIA SẺ TRỌNG SỐ θ̂</text>
+
+        <!-- 03B-1 -->
+        <rect x="488" y="310" width="156" height="172" rx="10" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1.2" />
+        <text x="566" y="336" text-anchor="middle" fill="#1E3A8A" font-size="12" font-weight="700">EMBEDDING +</text>
+        <text x="566" y="352" text-anchor="middle" fill="#1E3A8A" font-size="12" font-weight="700">TRANSFORMER</text>
+        <text x="566" y="380" text-anchor="middle" fill="#475569" font-size="12">BPE token + vị trí</text>
+        <text x="566" y="400" text-anchor="middle" fill="#0F172A" font-size="12">phobert-base-v2</text>
+        <text x="566" y="420" text-anchor="middle" fill="#0F172A" font-size="12">Transformer ×12</text>
+        <text x="566" y="440" text-anchor="middle" fill="#2563EB" font-size="12" font-weight="600">Full Cross-Attention</text>
+        <text x="566" y="460" text-anchor="middle" fill="#475569" font-size="12">FFN 768→3072→768</text>
+
+        <line x1="644" y1="396" x2="658" y2="396" stroke="#334155" stroke-width="1.4" marker-end="url(#arr)" />
+
+        <!-- 03B-2 -->
+        <rect x="660" y="310" width="116" height="172" rx="10" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1.2" />
+        <text x="718" y="356" text-anchor="middle" fill="#1E3A8A" font-size="12" font-weight="700">CLS POOLING</text>
+        <text x="718" y="384" text-anchor="middle" fill="#475569" font-size="12">Token &lt;s&gt;</text>
+        <text x="718" y="410" text-anchor="middle" fill="#0F172A" font-size="12">h = hidden[:, 0]</text>
+        <text x="718" y="438" text-anchor="middle" fill="#1D4ED8" font-size="12" font-weight="700">h_BA ∈ ℝ^768</text>
+
+        <line x1="776" y1="396" x2="790" y2="396" stroke="#334155" stroke-width="1.4" marker-end="url(#arr)" />
+
+        <!-- 03B-3 -->
+        <rect x="792" y="310" width="126" height="172" rx="10" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1.2" />
+        <text x="855" y="340" text-anchor="middle" fill="#1E3A8A" font-size="12" font-weight="700">CLASSIFIER</text>
+        <text x="855" y="356" text-anchor="middle" fill="#1E3A8A" font-size="12" font-weight="700">HEAD (θ̂)</text>
+        <text x="855" y="382" text-anchor="middle" fill="#475569" font-size="12">Drop(0.1)</text>
+        <text x="855" y="401" text-anchor="middle" fill="#0F172A" font-size="12">Linear(768→768)</text>
+        <text x="855" y="420" text-anchor="middle" fill="#475569" font-size="12">Tanh → Drop(0.1)</text>
+        <text x="855" y="439" text-anchor="middle" fill="#0F172A" font-size="12">Linear(768→2)</text>
+        <text x="855" y="465" text-anchor="middle" fill="#1D4ED8" font-size="12" font-weight="700">z_BA ∈ ℝ²</text>
+
+        <!-- Mũi tên 03A & 03B -> 04 -->
+        <line x1="918" y1="136" x2="968" y2="136" stroke="#334155" stroke-width="1.5" marker-end="url(#arr)" />
+        <line x1="918" y1="396" x2="968" y2="396" stroke="#334155" stroke-width="1.5" marker-end="url(#arr)" />
+
+        <!-- ==================== CỘT 04 · HIỆU CHUẨN & ĐỐI XỨNG (Violet) ==================== -->
+        <rect x="956" y="12" width="322" height="484" rx="14" fill="#F5F3FF" stroke="#7C3AED" stroke-width="1.5" />
+        <text x="1117" y="36" text-anchor="middle" fill="#5B21B6" font-size="13" font-weight="700">04 · HIỆU CHUẨN &amp; ĐỐI XỨNG</text>
+
+        <!-- Top-Left: Temperature Scaling (A, B) -->
+        <rect x="970" y="70" width="174" height="132" rx="10" fill="#FFFFFF" stroke="#C4B5FD" stroke-width="1.2" />
+        <text x="1057" y="100" text-anchor="middle" fill="#5B21B6" font-size="12" font-weight="700">TEMP. SCALING (A, B)</text>
+        <text x="1057" y="128" text-anchor="middle" fill="#0F172A" font-size="12">z_AB / T* (T* = 1.2691)</text>
+        <text x="1057" y="152" text-anchor="middle" fill="#6D28D9" font-size="12" font-weight="700">p_AB = softmax(z / T*)₁</text>
+        <text x="1057" y="180" text-anchor="middle" fill="#64748B" font-size="12">T* tối ưu NLL trên dev</text>
+
+        <!-- Bottom-Left: Temperature Scaling (B, A) -->
+        <rect x="970" y="330" width="174" height="132" rx="10" fill="#FFFFFF" stroke="#C4B5FD" stroke-width="1.2" />
+        <text x="1057" y="360" text-anchor="middle" fill="#5B21B6" font-size="12" font-weight="700">TEMP. SCALING (B, A)</text>
+        <text x="1057" y="388" text-anchor="middle" fill="#0F172A" font-size="12">z_BA / T* (T* = 1.2691)</text>
+        <text x="1057" y="412" text-anchor="middle" fill="#6D28D9" font-size="12" font-weight="700">p_BA = softmax(z / T*)₁</text>
+        <text x="1057" y="440" text-anchor="middle" fill="#64748B" font-size="12">Giảm quá tự tin (ECE ↓)</text>
+
+        <!-- Mũi tên hội tụ từ 2 hộp vào hộp giữa-phải -->
+        <path d="M 1144 136 L 1180 136 L 1180 210" fill="none" stroke="#334155" stroke-width="1.5" marker-end="url(#arr)" />
+        <path d="M 1144 396 L 1180 396 L 1180 322" fill="none" stroke="#334155" stroke-width="1.5" marker-end="url(#arr)" />
+
+        <!-- Middle-Right: Đối xứng hóa bidirectional_avg -->
+        <rect x="1094" y="212" width="172" height="108" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="1.5" />
+        <text x="1180" y="238" text-anchor="middle" fill="#4C1D95" font-size="12" font-weight="700">BIDIRECTIONAL_AVG</text>
+        <text x="1180" y="262" text-anchor="middle" fill="#5B21B6" font-size="12" font-weight="700">P_sym = ½ (p_AB + p_BA)</text>
+        <text x="1180" y="284" text-anchor="middle" fill="#334155" font-size="12">Bất biến: P(A,B) ≡ P(B,A)</text>
+        <text x="1180" y="304" text-anchor="middle" fill="#64748B" font-size="12">s₁' = s₂' ⇒ P_sym = 1.0</text>
+
+        <!-- Mũi tên 04 -> 05 -->
+        <path d="M 1266 266 L 1292 266 L 1292 126 L 1316 126" fill="none" stroke="#334155" stroke-width="1.5" marker-end="url(#arr)" />
+
+        <!-- ==================== CỘT 05 · KẾT QUẢ (Emerald) ==================== -->
+        <rect x="1306" y="12" width="206" height="484" rx="14" fill="#ECFDF5" stroke="#059669" stroke-width="1.5" />
+        <text x="1409" y="36" text-anchor="middle" fill="#065F46" font-size="13" font-weight="700">05 · KẾT QUẢ</text>
+
+        <!-- Box 1: Xác suất hiệu chuẩn -->
+        <rect x="1318" y="70" width="182" height="112" rx="10" fill="#FFFFFF" stroke="#6EE7B7" stroke-width="1.2" />
+        <text x="1409" y="100" text-anchor="middle" fill="#065F46" font-size="12" font-weight="700">XÁC SUẤT HIỆU CHUẨN</text>
+        <text x="1409" y="128" text-anchor="middle" fill="#047857" font-size="13" font-weight="700">P_sym ∈ [0, 1]</text>
+        <text x="1409" y="156" text-anchor="middle" fill="#475569" font-size="12">T* = 1.2691 · vd: 0.050</text>
+
+        <line x1="1409" y1="182" x2="1409" y2="212" stroke="#334155" stroke-width="1.5" marker-end="url(#arr)" />
+
+        <!-- Box 2: Ngưỡng τ* -->
+        <rect x="1318" y="214" width="182" height="122" rx="10" fill="#FFFFFF" stroke="#6EE7B7" stroke-width="1.2" />
+        <text x="1409" y="242" text-anchor="middle" fill="#065F46" font-size="12" font-weight="700">NGƯỠNG τ* = 0.4269</text>
+        <text x="1409" y="268" text-anchor="middle" fill="#047857" font-size="12" font-weight="600">P_sym ≥ τ* → TRÙNG Ý</text>
+        <text x="1409" y="288" text-anchor="middle" fill="#B45309" font-size="12" font-weight="600">P_sym &lt; τ* → KHÁC Ý</text>
+        <text x="1409" y="316" text-anchor="middle" fill="#64748B" font-size="12">τ* tối ưu F1 trên tập dev</text>
+
+        <line x1="1409" y1="336" x2="1409" y2="366" stroke="#334155" stroke-width="1.5" marker-end="url(#arr)" />
+
+        <!-- Box 3: Kết quả cuối -->
+        <rect x="1318" y="368" width="182" height="106" rx="10" fill="#D1FAE5" stroke="#059669" stroke-width="1.5" />
+        <text x="1409" y="396" text-anchor="middle" fill="#064E3B" font-size="12" font-weight="700">KẾT QUẢ</text>
+        <text x="1409" y="420" text-anchor="middle" fill="#065F46" font-size="12" font-weight="600">Nhãn: Trùng ý / Khác ý</text>
+        <text x="1409" y="440" text-anchor="middle" fill="#065F46" font-size="12">Xác suất: P_sym</text>
+        <text x="1409" y="460" text-anchor="middle" fill="#047857" font-size="12" font-weight="600">Acc 93.89% · F1 94.01%</text>
+      </svg>
+    </div>
+
+    <p class="caption">
+      <strong>Hình 1.</strong> Kiến trúc chi tiết 5 giai đoạn của mô hình chuẩn gốc <code>lan1_viepaws</code> (<code>vinai/phobert-base-v2</code>, ViePAWS: train 8.860 → 17.707, dev 1.106, test 1.096, best checkpoint Epoch 3.0 đạt dev ROC-AUC = 0.9809).
+    </p>
+  </div>
+</body>
+</html>

@@ -132,7 +132,7 @@ def main(argv: Sequence[str] | None = None) -> int:
     parser.add_argument(
         "--configs",
         nargs="+",
-        default=["configs/gop_3_bo/cross_encoder.yaml"],
+        default=["configs/lan1_viepaws/cross_encoder_v2.yaml"],
         help="Danh sách file YAML cấu hình mô hình cần đánh giá.",
     )
     parser.add_argument(

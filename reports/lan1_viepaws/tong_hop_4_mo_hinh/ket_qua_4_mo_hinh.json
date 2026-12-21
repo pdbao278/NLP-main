@@ -1,0 +1,243 @@
+{
+  "dataset": "data/lan1/test.json",
+  "n_samples": 1096,
+  "device": "cuda",
+  "models": [
+    {
+      "key": "tfidf",
+      "display_name": "TF-IDF + Cosine",
+      "artifact_path": "artifacts/lan1_viepaws/tfidf",
+      "infer_seconds": 0.3038,
+      "metrics": {
+        "n_samples": 1096,
+        "threshold": 0.713009,
+        "accuracy": 0.500912,
+        "precision": 0.499533,
+        "recall": 0.979853,
+        "f1": 0.661719,
+        "roc_auc": 0.596505,
+        "pr_auc": 0.61889,
+        "confusion_matrix": {
+          "tp": 535,
+          "fp": 536,
+          "tn": 14,
+          "fn": 11
+        },
+        "total_errors": 547,
+        "mean_score_pos": 0.903996,
+        "mean_score_neg": 0.881419,
+        "type_breakdown": {
+          "p": {
+            "label": 1,
+            "total": 546,
+            "correct": 535,
+            "wrong": 11,
+            "accuracy": 0.979853,
+            "mean_score": 0.903996
+          },
+          "np__role_permutation": {
+            "label": 0,
+            "total": 192,
+            "correct": 3,
+            "wrong": 189,
+            "accuracy": 0.015625,
+            "mean_score": 0.89283
+          },
+          "np__action_permutation": {
+            "label": 0,
+            "total": 179,
+            "correct": 4,
+            "wrong": 175,
+            "accuracy": 0.022346,
+            "mean_score": 0.877059
+          },
+          "np__context_permutation": {
+            "label": 0,
+            "total": 179,
+            "correct": 7,
+            "wrong": 172,
+            "accuracy": 0.039106,
+            "mean_score": 0.873539
+          }
+        }
+      }
+    },
+    {
+      "key": "phobert_goc",
+      "display_name": "PhoBERT gốc (chưa FT)",
+      "artifact_path": "artifacts/lan1_viepaws/phobert_goc/best",
+      "infer_seconds": 16.3327,
+      "metrics": {
+        "n_samples": 1096,
+        "threshold": 0.5,
+        "accuracy": 0.497263,
+        "precision": 0.49522,
+        "recall": 0.474359,
+        "f1": 0.484565,
+        "roc_auc": 0.488375,
+        "pr_auc": 0.505204,
+        "confusion_matrix": {
+          "tp": 259,
+          "fp": 264,
+          "tn": 286,
+          "fn": 287
+        },
+        "total_errors": 551,
+        "mean_score_pos": 0.501187,
+        "mean_score_neg": 0.499215,
+        "type_breakdown": {
+          "p": {
+            "label": 1,
+            "total": 546,
+            "correct": 259,
+            "wrong": 287,
+            "accuracy": 0.474359,
+            "mean_score": 0.501187
+          },
+          "np__role_permutation": {
+            "label": 0,
+            "total": 192,
+            "correct": 93,
+            "wrong": 99,
+            "accuracy": 0.484375,
+            "mean_score": 0.498733
+          },
+          "np__action_permutation": {
+            "label": 0,
+            "total": 179,
+            "correct": 94,
+            "wrong": 85,
+            "accuracy": 0.52514,
+            "mean_score": 0.499156
+          },
+          "np__context_permutation": {
+            "label": 0,
+            "total": 179,
+            "correct": 99,
+            "wrong": 80,
+            "accuracy": 0.553073,
+            "mean_score": 0.499792
+          }
+        }
+      }
+    },
+    {
+      "key": "bi_encoder",
+      "display_name": "Bi-Encoder (đã FT)",
+      "artifact_path": "artifacts/lan1_viepaws/bi_encoder/best",
+      "infer_seconds": 6.1819,
+      "metrics": {
+        "n_samples": 1096,
+        "threshold": 0.892346,
+        "accuracy": 0.869526,
+        "precision": 0.842105,
+        "recall": 0.908425,
+        "f1": 0.874009,
+        "roc_auc": 0.943014,
+        "pr_auc": 0.931303,
+        "confusion_matrix": {
+          "tp": 496,
+          "fp": 93,
+          "tn": 457,
+          "fn": 50
+        },
+        "total_errors": 143,
+        "mean_score_pos": 0.959711,
+        "mean_score_neg": 0.666107,
+        "type_breakdown": {
+          "p": {
+            "label": 1,
+            "total": 546,
+            "correct": 496,
+            "wrong": 50,
+            "accuracy": 0.908425,
+            "mean_score": 0.959711
+          },
+          "np__role_permutation": {
+            "label": 0,
+            "total": 192,
+            "correct": 164,
+            "wrong": 28,
+            "accuracy": 0.854167,
+            "mean_score": 0.707397
+          },
+          "np__action_permutation": {
+            "label": 0,
+            "total": 179,
+            "correct": 157,
+            "wrong": 22,
+            "accuracy": 0.877095,
+            "mean_score": 0.636235
+          },
+          "np__context_permutation": {
+            "label": 0,
+            "total": 179,
+            "correct": 136,
+            "wrong": 43,
+            "accuracy": 0.759777,
+            "mean_score": 0.65169
+          }
+        }
+      }
+    },
+    {
+      "key": "cross_encoder_v2",
+      "display_name": "Cross-Encoder (đã FT)",
+      "artifact_path": "artifacts/lan1_viepaws/cross_encoder_v2/best",
+      "infer_seconds": 7.2875,
+      "metrics": {
+        "n_samples": 1096,
+        "threshold": 0.426869,
+        "accuracy": 0.938869,
+        "precision": 0.917976,
+        "recall": 0.96337,
+        "f1": 0.940125,
+        "roc_auc": 0.981345,
+        "pr_auc": 0.98084,
+        "confusion_matrix": {
+          "tp": 526,
+          "fp": 47,
+          "tn": 503,
+          "fn": 20
+        },
+        "total_errors": 67,
+        "mean_score_pos": 0.912128,
+        "mean_score_neg": 0.123922,
+        "type_breakdown": {
+          "p": {
+            "label": 1,
+            "total": 546,
+            "correct": 526,
+            "wrong": 20,
+            "accuracy": 0.96337,
+            "mean_score": 0.912128
+          },
+          "np__role_permutation": {
+            "label": 0,
+            "total": 192,
+            "correct": 167,
+            "wrong": 25,
+            "accuracy": 0.869792,
+            "mean_score": 0.163226
+          },
+          "np__action_permutation": {
+            "label": 0,
+            "total": 179,
+            "correct": 166,
+            "wrong": 13,
+            "accuracy": 0.927374,
+            "mean_score": 0.110478
+          },
+          "np__context_permutation": {
+            "label": 0,
+            "total": 179,
+            "correct": 170,
+            "wrong": 9,
+            "accuracy": 0.949721,
+            "mean_score": 0.095208
+          }
+        }
+      }
+    }
+  ]
+}
