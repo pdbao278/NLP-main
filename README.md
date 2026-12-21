@@ -1,4 +1,4 @@
-# Hệ thống Phát hiện Câu hỏi Trùng lặp Tiếng Việt (`lan1_viepaws`)
+# Hệ thống phát hiện tương đồng ngữ nghĩa cặp câu tiếng Việt với PhoBERT Cross-Encoder
 
 Hệ thống phát hiện cặp câu trùng lặp / đồng nghĩa tiếng Việt sử dụng **PhoBERT Cross-Encoder** (`vinai/phobert-base-v2`) trên bộ dữ liệu đối kháng **ViePAWS** (`data/lan1/`), đối chiếu cùng các mô hình **TF-IDF**, **PhoBERT gốc** và **Bi-Encoder**, cung cấp REST API bằng **FastAPI** và giao diện thử nghiệm **Streamlit**.
 

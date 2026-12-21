@@ -73,17 +73,15 @@
 
         <!-- CÂU A -->
         <rect x="24" y="74" width="162" height="176" rx="10" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.2" />
-        <text x="36" y="114" fill="#0F172A" font-size="13" font-weight="700">CÂU A (s₁)</text>
-        <text x="36" y="142" fill="#1E293B" font-size="12">"Phụ nữ nhận ít</text>
-        <text x="36" y="162" fill="#1E293B" font-size="12">lương hơn đàn ông."</text>
-        <text x="36" y="196" fill="#64748B" font-size="12">Câu gốc thứ nhất</text>
+        <text x="36" y="134" fill="#0F172A" font-size="13" font-weight="700">CÂU A (s₁)</text>
+        <text x="36" y="162" fill="#1E293B" font-size="12">"Phụ nữ nhận ít</text>
+        <text x="36" y="184" fill="#1E293B" font-size="12">lương hơn đàn ông."</text>
 
         <!-- CÂU B -->
         <rect x="24" y="278" width="162" height="176" rx="10" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.2" />
-        <text x="36" y="318" fill="#0F172A" font-size="13" font-weight="700">CÂU B (s₂)</text>
-        <text x="36" y="346" fill="#1E293B" font-size="12">"Đàn ông nhận ít</text>
-        <text x="36" y="366" fill="#1E293B" font-size="12">lương hơn phụ nữ."</text>
-        <text x="36" y="400" fill="#64748B" font-size="12">Câu gốc thứ hai</text>
+        <text x="36" y="338" fill="#0F172A" font-size="13" font-weight="700">CÂU B (s₂)</text>
+        <text x="36" y="366" fill="#1E293B" font-size="12">"Đàn ông nhận ít</text>
+        <text x="36" y="388" fill="#1E293B" font-size="12">lương hơn phụ nữ."</text>
 
         <!-- Mũi tên 01 -> 02 -->
         <line x1="186" y1="162" x2="232" y2="162" stroke="#334155" stroke-width="1.5" marker-end="url(#arr)" />
@@ -110,7 +108,11 @@
         <text x="335" y="360" text-anchor="middle" fill="#0F172A" font-size="12" font-weight="600">&lt;s&gt; Đàn_ông ... &lt;/s&gt;&lt;/s&gt;</text>
         <text x="335" y="379" text-anchor="middle" fill="#0F172A" font-size="12" font-weight="600">Phụ_nữ ... &lt;/s&gt;</text>
         <text x="335" y="408" text-anchor="middle" fill="#0284C7" font-size="12" font-weight="600">[0, ..., 2, 2, ..., 2]</text>
-        <text x="335" y="434" text-anchor="middle" fill="#64748B" font-size="12">Fast-path: s₁' = s₂' ⇒ 1.0</text>
+        <text x="335" y="434" text-anchor="middle" fill="#64748B" font-size="12">max_len = 256 · longest_first</text>
+
+        <!-- Ghi chú Fast-path ngay cuối Cột 02 -->
+        <rect x="228" y="464" width="214" height="22" rx="11" fill="#E0F2FE" stroke="#7DD3FC" stroke-width="1" />
+        <text x="335" y="479" text-anchor="middle" fill="#0369A1" font-size="10.5" font-weight="600">Fast-path: s₁' = s₂' ⇒ 1.0 (bỏ qua 03–04)</text>
 
         <!-- Mũi tên 02 -> 03A & 03B -->
         <path d="M 436 162 L 463 162 L 463 137 L 486 137" fill="none" stroke="#334155" stroke-width="1.5" marker-end="url(#arr)" />
@@ -124,73 +126,71 @@
         <rect x="488" y="50" width="156" height="172" rx="10" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1.2" />
         <text x="566" y="76" text-anchor="middle" fill="#1E3A8A" font-size="12" font-weight="700">EMBEDDING +</text>
         <text x="566" y="92" text-anchor="middle" fill="#1E3A8A" font-size="12" font-weight="700">TRANSFORMER</text>
-        <text x="566" y="120" text-anchor="middle" fill="#475569" font-size="12">Word (64k) + Pos (258)</text>
-        <text x="566" y="140" text-anchor="middle" fill="#0F172A" font-size="12">Transformer ×12</text>
-        <text x="566" y="160" text-anchor="middle" fill="#0F172A" font-size="12">12 heads · 64d</text>
-        <text x="566" y="180" text-anchor="middle" fill="#2563EB" font-size="12" font-weight="600">Full Cross-Attention</text>
-        <text x="566" y="200" text-anchor="middle" fill="#475569" font-size="12">FFN 768→3072→768</text>
+        <text x="566" y="118" text-anchor="middle" fill="#475569" font-size="11.5">Token + Position embedding</text>
+        <text x="566" y="138" text-anchor="middle" fill="#0F172A" font-size="11.5">Transformer encoder ×12</text>
+        <text x="566" y="158" text-anchor="middle" fill="#0F172A" font-size="11.5">12 heads · 64d</text>
+        <text x="566" y="178" text-anchor="middle" fill="#2563EB" font-size="11.5" font-weight="600">Full Cross-Attention</text>
+        <text x="566" y="198" text-anchor="middle" fill="#475569" font-size="11.5">FFN 768→3072→768</text>
 
         <line x1="644" y1="136" x2="658" y2="136" stroke="#334155" stroke-width="1.4" marker-end="url(#arr)" />
 
         <!-- 03A-2 -->
         <rect x="660" y="50" width="116" height="172" rx="10" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1.2" />
-        <text x="718" y="96" text-anchor="middle" fill="#1E3A8A" font-size="12" font-weight="700">CLS POOLING</text>
-        <text x="718" y="124" text-anchor="middle" fill="#475569" font-size="12">Token &lt;s&gt;</text>
-        <text x="718" y="150" text-anchor="middle" fill="#0F172A" font-size="12">h = hidden[:, 0]</text>
-        <text x="718" y="178" text-anchor="middle" fill="#1D4ED8" font-size="12" font-weight="700">h_AB ∈ ℝ^768</text>
+        <text x="718" y="102" text-anchor="middle" fill="#1E3A8A" font-size="12" font-weight="700">CLS POOLING</text>
+        <text x="718" y="136" text-anchor="middle" fill="#0F172A" font-size="12">h = hidden[:, 0]</text>
+        <text x="718" y="168" text-anchor="middle" fill="#1D4ED8" font-size="12" font-weight="700">h_AB ∈ ℝ^768</text>
 
         <line x1="776" y1="136" x2="790" y2="136" stroke="#334155" stroke-width="1.4" marker-end="url(#arr)" />
 
         <!-- 03A-3 -->
         <rect x="792" y="50" width="126" height="172" rx="10" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1.2" />
-        <text x="855" y="80" text-anchor="middle" fill="#1E3A8A" font-size="12" font-weight="700">CLASSIFIER</text>
-        <text x="855" y="96" text-anchor="middle" fill="#1E3A8A" font-size="12" font-weight="700">HEAD (θ̂)</text>
-        <text x="855" y="122" text-anchor="middle" fill="#475569" font-size="12">Drop(0.1)</text>
-        <text x="855" y="141" text-anchor="middle" fill="#0F172A" font-size="12">Linear(768→768)</text>
-        <text x="855" y="160" text-anchor="middle" fill="#475569" font-size="12">Tanh → Drop(0.1)</text>
-        <text x="855" y="179" text-anchor="middle" fill="#0F172A" font-size="12">Linear(768→2)</text>
-        <text x="855" y="205" text-anchor="middle" fill="#1D4ED8" font-size="12" font-weight="700">z_AB ∈ ℝ²</text>
+        <text x="855" y="74" text-anchor="middle" fill="#1E3A8A" font-size="12" font-weight="700">CLASSIFIER</text>
+        <text x="855" y="90" text-anchor="middle" fill="#1E3A8A" font-size="12" font-weight="700">HEAD (θ̂)</text>
+        <text x="855" y="114" text-anchor="middle" fill="#475569" font-size="11">Drop(0.1)</text>
+        <text x="855" y="132" text-anchor="middle" fill="#0F172A" font-size="11">Linear(768→768)</text>
+        <text x="855" y="150" text-anchor="middle" fill="#475569" font-size="11">Tanh → Drop(0.1)</text>
+        <text x="855" y="168" text-anchor="middle" fill="#0F172A" font-size="11">Linear(768→2)</text>
+        <text x="855" y="198" text-anchor="middle" fill="#1D4ED8" font-size="12" font-weight="700">z_AB ∈ ℝ²</text>
 
-        <!-- Dải chia sẻ trọng số ở giữa 03A & 03B -->
-        <rect x="526" y="242" width="354" height="24" rx="12" fill="#DBEAFE" stroke="#93C5FD" stroke-width="1" />
+        <!-- Dải chia sẻ tham số ở giữa 03A & 03B -->
+        <rect x="613" y="242" width="180" height="24" rx="12" fill="#DBEAFE" stroke="#93C5FD" stroke-width="1" />
         <text x="703" y="258" text-anchor="middle" fill="#1E40AF" font-size="12" font-weight="600">
-          ⇅ Chia sẻ trọng số θ̂ (Weighted CE w_role=1.4 + LS=0.05) ⇅
+          ⇅ Chia sẻ tham số ⇅
         </text>
 
         <!-- ==================== CỘT 03B · NHÁNH NGHỊCH (Royal Blue) ==================== -->
         <rect x="476" y="272" width="454" height="224" rx="14" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.5" />
-        <text x="703" y="296" text-anchor="middle" fill="#1E40AF" font-size="13" font-weight="700">03B · NHÁNH NGHỊCH (B, A) — CHIA SẺ TRỌNG SỐ θ̂</text>
+        <text x="703" y="296" text-anchor="middle" fill="#1E40AF" font-size="13" font-weight="700">03B · NHÁNH NGHỊCH (B, A) — CHIA SẺ THAM SỐ θ̂</text>
 
         <!-- 03B-1 -->
         <rect x="488" y="310" width="156" height="172" rx="10" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1.2" />
         <text x="566" y="336" text-anchor="middle" fill="#1E3A8A" font-size="12" font-weight="700">EMBEDDING +</text>
         <text x="566" y="352" text-anchor="middle" fill="#1E3A8A" font-size="12" font-weight="700">TRANSFORMER</text>
-        <text x="566" y="380" text-anchor="middle" fill="#475569" font-size="12">BPE token + vị trí</text>
-        <text x="566" y="400" text-anchor="middle" fill="#0F172A" font-size="12">phobert-base-v2</text>
-        <text x="566" y="420" text-anchor="middle" fill="#0F172A" font-size="12">Transformer ×12</text>
-        <text x="566" y="440" text-anchor="middle" fill="#2563EB" font-size="12" font-weight="600">Full Cross-Attention</text>
-        <text x="566" y="460" text-anchor="middle" fill="#475569" font-size="12">FFN 768→3072→768</text>
+        <text x="566" y="378" text-anchor="middle" fill="#475569" font-size="11.5">Token + Position embedding</text>
+        <text x="566" y="398" text-anchor="middle" fill="#0F172A" font-size="11.5">Transformer encoder ×12</text>
+        <text x="566" y="418" text-anchor="middle" fill="#0F172A" font-size="11.5">12 heads · 64d</text>
+        <text x="566" y="438" text-anchor="middle" fill="#2563EB" font-size="11.5" font-weight="600">Full Cross-Attention</text>
+        <text x="566" y="458" text-anchor="middle" fill="#475569" font-size="11.5">FFN 768→3072→768</text>
 
         <line x1="644" y1="396" x2="658" y2="396" stroke="#334155" stroke-width="1.4" marker-end="url(#arr)" />
 
         <!-- 03B-2 -->
         <rect x="660" y="310" width="116" height="172" rx="10" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1.2" />
-        <text x="718" y="356" text-anchor="middle" fill="#1E3A8A" font-size="12" font-weight="700">CLS POOLING</text>
-        <text x="718" y="384" text-anchor="middle" fill="#475569" font-size="12">Token &lt;s&gt;</text>
-        <text x="718" y="410" text-anchor="middle" fill="#0F172A" font-size="12">h = hidden[:, 0]</text>
-        <text x="718" y="438" text-anchor="middle" fill="#1D4ED8" font-size="12" font-weight="700">h_BA ∈ ℝ^768</text>
+        <text x="718" y="362" text-anchor="middle" fill="#1E3A8A" font-size="12" font-weight="700">CLS POOLING</text>
+        <text x="718" y="396" text-anchor="middle" fill="#0F172A" font-size="12">h = hidden[:, 0]</text>
+        <text x="718" y="428" text-anchor="middle" fill="#1D4ED8" font-size="12" font-weight="700">h_BA ∈ ℝ^768</text>
 
         <line x1="776" y1="396" x2="790" y2="396" stroke="#334155" stroke-width="1.4" marker-end="url(#arr)" />
 
         <!-- 03B-3 -->
         <rect x="792" y="310" width="126" height="172" rx="10" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1.2" />
-        <text x="855" y="340" text-anchor="middle" fill="#1E3A8A" font-size="12" font-weight="700">CLASSIFIER</text>
-        <text x="855" y="356" text-anchor="middle" fill="#1E3A8A" font-size="12" font-weight="700">HEAD (θ̂)</text>
-        <text x="855" y="382" text-anchor="middle" fill="#475569" font-size="12">Drop(0.1)</text>
-        <text x="855" y="401" text-anchor="middle" fill="#0F172A" font-size="12">Linear(768→768)</text>
-        <text x="855" y="420" text-anchor="middle" fill="#475569" font-size="12">Tanh → Drop(0.1)</text>
-        <text x="855" y="439" text-anchor="middle" fill="#0F172A" font-size="12">Linear(768→2)</text>
-        <text x="855" y="465" text-anchor="middle" fill="#1D4ED8" font-size="12" font-weight="700">z_BA ∈ ℝ²</text>
+        <text x="855" y="334" text-anchor="middle" fill="#1E3A8A" font-size="12" font-weight="700">CLASSIFIER</text>
+        <text x="855" y="350" text-anchor="middle" fill="#1E3A8A" font-size="12" font-weight="700">HEAD (θ̂)</text>
+        <text x="855" y="374" text-anchor="middle" fill="#475569" font-size="11">Drop(0.1)</text>
+        <text x="855" y="392" text-anchor="middle" fill="#0F172A" font-size="11">Linear(768→768)</text>
+        <text x="855" y="410" text-anchor="middle" fill="#475569" font-size="11">Tanh → Drop(0.1)</text>
+        <text x="855" y="428" text-anchor="middle" fill="#0F172A" font-size="11">Linear(768→2)</text>
+        <text x="855" y="458" text-anchor="middle" fill="#1D4ED8" font-size="12" font-weight="700">z_BA ∈ ℝ²</text>
 
         <!-- Mũi tên 03A & 03B -> 04 -->
         <line x1="918" y1="136" x2="968" y2="136" stroke="#334155" stroke-width="1.5" marker-end="url(#arr)" />
@@ -212,7 +212,7 @@
         <text x="1057" y="360" text-anchor="middle" fill="#5B21B6" font-size="12" font-weight="700">TEMP. SCALING (B, A)</text>
         <text x="1057" y="388" text-anchor="middle" fill="#0F172A" font-size="12">z_BA / T* (T* = 1.2691)</text>
         <text x="1057" y="412" text-anchor="middle" fill="#6D28D9" font-size="12" font-weight="700">p_BA = softmax(z / T*)₁</text>
-        <text x="1057" y="440" text-anchor="middle" fill="#64748B" font-size="12">Giảm quá tự tin (ECE ↓)</text>
+        <text x="1057" y="440" text-anchor="middle" fill="#64748B" font-size="11">Giảm quá tự tin (dev NLL/ECE ↓)</text>
 
         <!-- Mũi tên hội tụ từ 2 hộp vào hộp giữa-phải -->
         <path d="M 1144 136 L 1180 136 L 1180 210" fill="none" stroke="#334155" stroke-width="1.5" marker-end="url(#arr)" />
@@ -220,10 +220,9 @@
 
         <!-- Middle-Right: Đối xứng hóa bidirectional_avg -->
         <rect x="1094" y="212" width="172" height="108" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="1.5" />
-        <text x="1180" y="238" text-anchor="middle" fill="#4C1D95" font-size="12" font-weight="700">BIDIRECTIONAL_AVG</text>
-        <text x="1180" y="262" text-anchor="middle" fill="#5B21B6" font-size="12" font-weight="700">P_sym = ½ (p_AB + p_BA)</text>
-        <text x="1180" y="284" text-anchor="middle" fill="#334155" font-size="12">Bất biến: P(A,B) ≡ P(B,A)</text>
-        <text x="1180" y="304" text-anchor="middle" fill="#64748B" font-size="12">s₁' = s₂' ⇒ P_sym = 1.0</text>
+        <text x="1180" y="242" text-anchor="middle" fill="#4C1D95" font-size="12" font-weight="700">BIDIRECTIONAL_AVG</text>
+        <text x="1180" y="268" text-anchor="middle" fill="#5B21B6" font-size="12" font-weight="700">P_sym = ½ (p_AB + p_BA)</text>
+        <text x="1180" y="294" text-anchor="middle" fill="#334155" font-size="12">Bất biến: P(A,B) ≡ P(B,A)</text>
 
         <!-- Mũi tên 04 -> 05 -->
         <path d="M 1266 266 L 1292 266 L 1292 126 L 1316 126" fill="none" stroke="#334155" stroke-width="1.5" marker-end="url(#arr)" />

@@ -102,6 +102,11 @@ Mọi dữ liệu ở cả lúc huấn luyện lẫn suy luận đều đi qua c
 - **Cách tìm $T^*$:** Tối ưu trên tập thẩm định `dev` (`1.106` cặp, không chạm tập `test`) bằng thuật toán `minimize_scalar` để cực tiểu hóa sai số logarit (NLL):
   $$T^* = \arg\min_{T \in [0.05,\, 20.0]} \operatorname{NLL}(\mathcal{D}_{\text{dev}}; T) = \mathbf{1.2691}$$
   *(Hiệu quả đo trên `dev`: `NLL` giảm `0.2438 → 0.2321`, `Brier` giảm `0.0648 → 0.0627`, `ECE` giảm `0.0406 → 0.0314`.)*
+- **Giải thích chỉ số hiệu chuẩn (càng nhỏ càng tốt):**
+  - **NLL (*Negative Log-Likelihood* — độ mất mát logarit âm):** Chính là *Binary Cross-Entropy / Log Loss* ([cross_encoder.py](file:///e:/NLP-main/src/cross_encoder.py#L148-L152), [eval_cross_encoder.py](file:///e:/NLP-main/src/eval_cross_encoder.py#L81)), dùng để phạt nặng các dự đoán sai nhưng lại gán xác suất quá tự tin:
+    $$\text{NLL} = -\frac{1}{N}\sum_{i=1}^{N}\Big[y_i \log(p_i) + (1 - y_i)\log(1 - p_i)\Big]$$
+  - **ECE (*Expected Calibration Error* — sai số hiệu chuẩn kỳ vọng):** Đo độ lệch giữa xác suất mô hình dự đoán và tỷ lệ nhãn `1` thực tế. Hàm `compute_ece` ([eval_cross_encoder.py](file:///e:/NLP-main/src/eval_cross_encoder.py#L26-L42)) chia `[0, 1]` thành `10` khoảng đều nhau (`[0.0–0.1), ..., [0.9–1.0]`) rồi tính trung bình có trọng số chênh lệch giữa tỷ lệ nhãn thật và xác suất trung bình ở mỗi khoảng:
+    $$\text{ECE} = \sum_{b=1}^{10} \frac{|B_b|}{N}\,\big|\text{rate}(B_b) - \text{conf}(B_b)\big|$$
 
 #### 4.2. Trung bình đối xứng hai chiều (`bidirectional_avg`)
 - **Công thức:**
