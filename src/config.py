@@ -175,6 +175,26 @@ def _require_section(raw: dict[str, Any], key: str) -> dict[str, Any]:
     return section
 
 
+def _load_yaml_root(path: str | Path, *, require_seed: bool = True) -> dict[str, Any]:
+    """Read a YAML config file and validate its mapping root and optional integer seed."""
+    cfg_path = Path(path)
+    if not cfg_path.is_file():
+        raise FileNotFoundError(f"Config file not found: {cfg_path}")
+
+    with cfg_path.open("r", encoding="utf-8") as fh:
+        raw = yaml.safe_load(fh)
+
+    if not isinstance(raw, dict):
+        raise ValueError(f"Config root must be a mapping, got {type(raw).__name__}")
+
+    if require_seed and (
+        "seed" not in raw or isinstance(raw["seed"], bool) or not isinstance(raw["seed"], int)
+    ):
+        raise ValueError("Config must specify an integer 'seed'")
+
+    return raw
+
+
 def load_config(path: str | Path) -> AppConfig:
     """Load and validate application configuration from a YAML file."""
     cfg_path = Path(path)
@@ -483,4 +503,152 @@ def load_cross_encoder_config(path: str | Path) -> CrossEncoderAppConfig:
         ),
         evaluation=CrossEncoderEvalConfig(**_require_section(raw, "evaluation")),
         serving=CrossEncoderServingConfig(**_require_section(raw, "serving")),
+    )
+
+
+def _require_non_empty_str(value: Any, field_name: str) -> str:
+    if not isinstance(value, str) or not value.strip():
+        raise ValueError(f"{field_name} must be a non-empty string")
+    return value
+
+
+@dataclass(frozen=True)
+class BiEncoderTrainingConfig:
+    """Training hyperparameters for fine-tuning Bi-Encoder on ViePAWS."""
+
+    epochs: int
+    batch_size: int
+    grad_accum_steps: int
+    learning_rate: float
+    warmup_ratio: float
+    weight_decay: float
+    loss: str
+    margin: float
+    selection_metric: str
+
+    def __post_init__(self) -> None:
+        if self.epochs <= 0:
+            raise ValueError(f"epochs must be > 0, got {self.epochs}")
+        if self.batch_size <= 0:
+            raise ValueError(f"batch_size must be > 0, got {self.batch_size}")
+        if self.grad_accum_steps <= 0:
+            raise ValueError(f"grad_accum_steps must be > 0, got {self.grad_accum_steps}")
+        if self.learning_rate <= 0.0:
+            raise ValueError(f"learning_rate must be > 0, got {self.learning_rate}")
+        if not (0.0 <= self.warmup_ratio <= 1.0):
+            raise ValueError(f"warmup_ratio must be in [0, 1], got {self.warmup_ratio}")
+        if self.weight_decay < 0.0:
+            raise ValueError(f"weight_decay must be >= 0, got {self.weight_decay}")
+        _require_non_empty_str(self.loss, "loss")
+        if self.margin <= 0.0:
+            raise ValueError(f"margin must be > 0, got {self.margin}")
+        _require_non_empty_str(self.selection_metric, "selection_metric")
+
+
+@dataclass(frozen=True)
+class BiEncoderEvaluationConfig:
+    """Evaluation settings for Bi-Encoder on ViePAWS."""
+
+    batch_size: int
+    reports_dir: str
+
+    def __post_init__(self) -> None:
+        if self.batch_size <= 0:
+            raise ValueError(f"evaluation.batch_size must be > 0, got {self.batch_size}")
+        _require_non_empty_str(self.reports_dir, "evaluation.reports_dir")
+
+
+@dataclass(frozen=True)
+class BiEncoderConfig:
+    """Top-level configuration for ViePAWS Bi-Encoder training and evaluation."""
+
+    seed: int
+    preprocessing: PreprocessingConfig
+    model: ModelConfig
+    data_dir: str
+    training: BiEncoderTrainingConfig
+    evaluation: BiEncoderEvaluationConfig
+
+    def __post_init__(self) -> None:
+        _require_non_empty_str(self.data_dir, "data.data_dir")
+
+
+def load_bi_encoder_config(path: str | Path) -> BiEncoderConfig:
+    """Load and validate ViePAWS Bi-Encoder configuration from a YAML file."""
+    raw = _load_yaml_root(path, require_seed=True)
+    data_raw = _require_section(raw, "data")
+    return BiEncoderConfig(
+        seed=raw["seed"],
+        preprocessing=PreprocessingConfig(**_require_section(raw, "preprocessing")),
+        model=ModelConfig(**_require_section(raw, "model")),
+        data_dir=data_raw.get("data_dir", ""),
+        training=BiEncoderTrainingConfig(**_require_section(raw, "training")),
+        evaluation=BiEncoderEvaluationConfig(**_require_section(raw, "evaluation")),
+    )
+
+
+@dataclass(frozen=True)
+class TfidfVectorizerConfig:
+    """TF-IDF vectorizer hyperparameters."""
+
+    ngram_range: tuple[int, int]
+    sublinear_tf: bool
+    lowercase: bool
+    token_pattern: str
+
+    def __post_init__(self) -> None:
+        if len(self.ngram_range) != 2:
+            raise ValueError(f"ngram_range must have 2 items, got {self.ngram_range}")
+        min_n, max_n = self.ngram_range
+        if min_n <= 0 or max_n < min_n:
+            raise ValueError(
+                f"ngram_range must satisfy 1 <= min_n <= max_n, got {self.ngram_range}"
+            )
+        _require_non_empty_str(self.token_pattern, "token_pattern")
+
+
+@dataclass(frozen=True)
+class TfidfModelConfig:
+    """Artifact paths for the fitted TF-IDF baseline."""
+
+    artifacts_dir: str
+    vectorizer_file: str
+
+    def __post_init__(self) -> None:
+        _require_non_empty_str(self.artifacts_dir, "model.artifacts_dir")
+        _require_non_empty_str(self.vectorizer_file, "model.vectorizer_file")
+
+
+@dataclass(frozen=True)
+class TfidfConfig:
+    """Top-level configuration for ViePAWS TF-IDF + Cosine baseline."""
+
+    seed: int
+    preprocessing: PreprocessingConfig
+    data_dir: str
+    tfidf: TfidfVectorizerConfig
+    model: TfidfModelConfig
+    reports_dir: str
+
+    def __post_init__(self) -> None:
+        _require_non_empty_str(self.data_dir, "data.data_dir")
+        _require_non_empty_str(self.reports_dir, "evaluation.reports_dir")
+
+
+def load_tfidf_config(path: str | Path) -> TfidfConfig:
+    """Load and validate ViePAWS TF-IDF configuration from a YAML file."""
+    raw = _load_yaml_root(path, require_seed=True)
+    data_raw = _require_section(raw, "data")
+    tfidf_raw = dict(_require_section(raw, "tfidf"))
+    raw_ngram = tfidf_raw.get("ngram_range")
+    if isinstance(raw_ngram, list):
+        tfidf_raw["ngram_range"] = tuple(raw_ngram)
+    eval_raw = _require_section(raw, "evaluation")
+    return TfidfConfig(
+        seed=raw["seed"],
+        preprocessing=PreprocessingConfig(**_require_section(raw, "preprocessing")),
+        data_dir=data_raw.get("data_dir", ""),
+        tfidf=TfidfVectorizerConfig(**tfidf_raw),
+        model=TfidfModelConfig(**_require_section(raw, "model")),
+        reports_dir=eval_raw.get("reports_dir", ""),
     )

@@ -1,0 +1,28 @@
+{
+  "data_dir": "data\\lan1",
+  "artifacts_dir": "artifacts\\lan1_viepaws\\tfidf",
+  "reports_dir": "reports\\lan1_viepaws\\so_sanh_4_mo_hinh",
+  "seed": 42,
+  "preprocessing": {
+    "use_word_segmentation": true,
+    "tokenizer_backend": "pyvi",
+    "lowercase": false
+  },
+  "tfidf": {
+    "ngram_range": [
+      1,
+      2
+    ],
+    "sublinear_tf": true,
+    "lowercase": true,
+    "token_pattern": "(?u)\\b\\w+\\b"
+  },
+  "n_train_pairs": 8860,
+  "n_train_unique_sentences": 15580,
+  "n_dev_pairs": 1106,
+  "vocab_size": 123678,
+  "fit_seconds": 1.1879,
+  "best_dev_threshold": 0.713009,
+  "best_dev_f1": 0.660859,
+  "total_runtime_seconds": 20.3587
+}

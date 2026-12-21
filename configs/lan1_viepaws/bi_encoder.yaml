@@ -1,0 +1,31 @@
+seed: 42
+
+preprocessing:
+  use_word_segmentation: true
+  lowercase: false
+  prefix: ""
+  tokenizer_backend: "pyvi"
+
+model:
+  backbone_name: "bkai-foundation-models/vietnamese-bi-encoder"
+  max_seq_length: 256
+  output_dir: "artifacts/lan1_viepaws/bi_encoder"
+  best_model_dir: "artifacts/lan1_viepaws/bi_encoder/best"
+
+data:
+  data_dir: "data/lan1"
+
+training:
+  epochs: 4
+  batch_size: 8
+  grad_accum_steps: 4
+  learning_rate: 2.0e-5
+  warmup_ratio: 0.1
+  weight_decay: 0.01
+  loss: "cosine_contrastive_loss"
+  margin: 0.5
+  selection_metric: "roc_auc"
+
+evaluation:
+  batch_size: 32
+  reports_dir: "reports/lan1_viepaws/so_sanh_4_mo_hinh"
